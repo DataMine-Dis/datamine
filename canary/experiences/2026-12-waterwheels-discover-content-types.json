@@ -1,0 +1,26 @@
+{
+  "id": "2026-12-waterwheels-discover-content-types",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "contentTypes": []
+  },
+  "variants": [
+    {
+      "id": 0,
+      "label": "",
+      "config": {
+        "contentTypes": []
+      }
+    },
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "contentTypes": [
+          "announcement"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "2026-11-three-month-nitro-gifting-no-copy-change",
+  "scope": "user",
+  "name": "",
+  "defaults": false,
+  "variants": [
+    {
+      "id": 0,
+      "label": "",
+      "config": false
+    },
+    {
+      "id": 1,
+      "label": "",
+      "config": true
+    }
+  ]
+}

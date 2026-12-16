@@ -1,0 +1,17 @@
+{
+  "id": "2026-09-automod-application-rules",
+  "scope": "guild",
+  "name": "",
+  "defaults": {
+    "enabled": false
+  },
+  "variants": [
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "enabled": true
+      }
+    }
+  ]
+}

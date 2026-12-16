@@ -1,0 +1,24 @@
+{
+  "id": "2026-05-ios-video-stabilization",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "mode": "off"
+  },
+  "variants": [
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "mode": "standard"
+      }
+    },
+    {
+      "id": 2,
+      "label": "",
+      "config": {
+        "mode": "low_latency"
+      }
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "2026-04-http-request-sample",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "sampleRate": 0
+  },
+  "variants": [
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "sampleRate": 0.0001
+      }
+    }
+  ]
+}

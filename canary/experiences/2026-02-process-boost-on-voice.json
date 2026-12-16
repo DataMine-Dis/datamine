@@ -1,0 +1,43 @@
+{
+  "id": "2026-02-process-boost-on-voice",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "processPriority": "HIGH",
+    "threadPriorityConfiguration": 0
+  },
+  "variants": [
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "processPriority": 0,
+        "threadPriorityConfiguration": 0
+      }
+    },
+    {
+      "id": 2,
+      "label": "",
+      "config": {
+        "processPriority": 0,
+        "threadPriorityConfiguration": 1
+      }
+    },
+    {
+      "id": 3,
+      "label": "",
+      "config": {
+        "processPriority": 0,
+        "threadPriorityConfiguration": 2
+      }
+    },
+    {
+      "id": 4,
+      "label": "",
+      "config": {
+        "processPriority": 0,
+        "threadPriorityConfiguration": 3
+      }
+    }
+  ]
+}

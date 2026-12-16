@@ -1,0 +1,17 @@
+{
+  "id": "2025-08_portkey_enabled",
+  "scope": "guild",
+  "name": "GameServer Enabled",
+  "defaults": {
+    "enabled": false
+  },
+  "variants": [
+    {
+      "id": 1,
+      "label": "Enable GameServer",
+      "config": {
+        "enabled": true
+      }
+    }
+  ]
+}

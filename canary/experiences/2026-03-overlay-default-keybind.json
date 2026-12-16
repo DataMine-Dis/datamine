@@ -1,0 +1,31 @@
+{
+  "id": "2026-03-overlay-default-keybind",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "keybindOverride": null
+  },
+  "variants": [
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "keybindOverride": "ctrl+tab"
+      }
+    },
+    {
+      "id": 2,
+      "label": "",
+      "config": {
+        "keybindOverride": "alt+x"
+      }
+    },
+    {
+      "id": 3,
+      "label": "",
+      "config": {
+        "keybindOverride": "ctrl+l"
+      }
+    }
+  ]
+}

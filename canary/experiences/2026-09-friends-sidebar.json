@@ -1,0 +1,35 @@
+{
+  "id": "2026-09-friends-sidebar",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "sidebarEnabled": false,
+    "appBarToggleEnabled": false
+  },
+  "variants": [
+    {
+      "id": 0,
+      "label": "",
+      "config": {
+        "sidebarEnabled": false,
+        "appBarToggleEnabled": false
+      }
+    },
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "sidebarEnabled": true,
+        "appBarToggleEnabled": false
+      }
+    },
+    {
+      "id": 2,
+      "label": "",
+      "config": {
+        "sidebarEnabled": true,
+        "appBarToggleEnabled": true
+      }
+    }
+  ]
+}

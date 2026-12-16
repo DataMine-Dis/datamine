@@ -1,0 +1,24 @@
+{
+  "id": "2026-03_voice_badge",
+  "scope": "guild",
+  "name": "Display Voice Channel Badge",
+  "defaults": {
+    "enabled": false
+  },
+  "variants": [
+    {
+      "id": 0,
+      "label": "Control",
+      "config": {
+        "enabled": false
+      }
+    },
+    {
+      "id": 1,
+      "label": "Show voice badges",
+      "config": {
+        "enabled": true
+      }
+    }
+  ]
+}

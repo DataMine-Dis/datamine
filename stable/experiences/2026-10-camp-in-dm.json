@@ -1,0 +1,17 @@
+{
+  "id": "2026-10-camp-in-dm",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "disableIdleDisconnect": false
+  },
+  "variants": [
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "disableIdleDisconnect": true
+      }
+    }
+  ]
+}

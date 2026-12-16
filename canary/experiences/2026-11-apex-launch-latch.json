@@ -1,0 +1,97 @@
+{
+  "id": "2026-11-apex-launch-latch",
+  "scope": "installation",
+  "name": "",
+  "defaults": {
+    "writer": true,
+    "reads": false,
+    "exposures": false,
+    "suppressions": false,
+    "libdiscoreBackend": false
+  },
+  "variants": [
+    {
+      "id": 0,
+      "label": "",
+      "config": {
+        "writer": true,
+        "reads": false,
+        "exposures": false,
+        "suppressions": false,
+        "libdiscoreBackend": false
+      }
+    },
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "writer": false
+      }
+    },
+    {
+      "id": 2,
+      "label": "",
+      "config": {
+        "reads": true
+      }
+    },
+    {
+      "id": 3,
+      "label": "",
+      "config": {
+        "reads": true,
+        "exposures": true
+      }
+    },
+    {
+      "id": 4,
+      "label": "",
+      "config": {
+        "reads": true,
+        "exposures": true,
+        "suppressions": true
+      }
+    },
+    {
+      "id": 5,
+      "label": "",
+      "config": {
+        "suppressions": true
+      }
+    },
+    {
+      "id": 6,
+      "label": "",
+      "config": {
+        "libdiscoreBackend": true
+      }
+    },
+    {
+      "id": 7,
+      "label": "",
+      "config": {
+        "libdiscoreBackend": true,
+        "reads": true,
+        "exposures": true,
+        "suppressions": true
+      }
+    },
+    {
+      "id": 8,
+      "label": "",
+      "config": {
+        "libdiscoreBackend": true,
+        "reads": true
+      }
+    },
+    {
+      "id": 9,
+      "label": "",
+      "config": {
+        "libdiscoreBackend": true,
+        "reads": true,
+        "exposures": true
+      }
+    }
+  ]
+}

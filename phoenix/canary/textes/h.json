@@ -1,0 +1,19 @@
+{
+  "HARMFUL_LINK_MESSAGE_BLOCKED_ERROR": "Your message could not be delivered because this message contains a link blocked by Discord. You can learn more here: {helpUrl}.",
+  "HARMFUL_URL_BLOCKED_ERROR": "Your message could not be delivered because this message contains a link blocked by Discord.",
+  "HELP_DESK": "Help Desk",
+  "HEXAGON_CAMPAIGN_LIMITED_TIME_APP_ICON": "Limited Time App Icon",
+  "HEXAGON_CAMPAIGN_LIMITED_TIME_COLOR_THEME": "Limited Time Color Theme",
+  "HIDE_WINDOW_FROM_STREAM_LABEL": "Hide Discord Window from Screen Capture",
+  "HOLD_UP": "Hold Up",
+  "HOLIDAY_SOUNDPACK_LABEL": "Event Sound Pack",
+  "HOW_TO_INVITE_OTHERS": "Hello. Beep. Boop. If you wanna invite friends to this server, click the server name in the top left and select \"{invitePeople}\". Beep!",
+  "HUB_DIRECTORY_CHANNEL_TITLE": "Student Hub for {guildName}",
+  "HUB_DISCORD_HUB": "Student Hub",
+  "HUB_ENTRY_REMOVE": "Remove from Hub",
+  "HUB_ENTRY_REMOVE_BODY": "Are you sure you want to remove {guildName} from this Student Hub?",
+  "HUB_INVITE_HEADER": "Invite friends to the Student Hub for your school",
+  "HUB_INVITE_SUBHEADER": "A student email address is required to join.",
+  "HUB_VERIFIED_DISCORD_HUB": "Verified Student Hub",
+  "HUF_NAME": "Hungarian Forint"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "2026-12-desktop-channel-tabs",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "enabled": false,
+    "newTabExperience": "popout"
+  },
+  "variants": [
+    {
+      "id": 0,
+      "label": "",
+      "config": {
+        "enabled": false,
+        "newTabExperience": "popout"
+      }
+    },
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "enabled": true,
+        "newTabExperience": "popout"
+      }
+    },
+    {
+      "id": 2,
+      "label": "",
+      "config": {
+        "enabled": true,
+        "newTabExperience": "friends"
+      }
+    }
+  ]
+}

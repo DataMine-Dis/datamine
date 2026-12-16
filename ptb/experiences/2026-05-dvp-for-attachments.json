@@ -1,0 +1,24 @@
+{
+  "id": "2026-05-dvp-for-attachments",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "useDiscordVideoPlayer": false
+  },
+  "variants": [
+    {
+      "id": 0,
+      "label": "",
+      "config": {
+        "useDiscordVideoPlayer": false
+      }
+    },
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "useDiscordVideoPlayer": true
+      }
+    }
+  ]
+}

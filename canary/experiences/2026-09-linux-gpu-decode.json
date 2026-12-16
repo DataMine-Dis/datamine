@@ -1,0 +1,31 @@
+{
+  "id": "2026-09-linux-gpu-decode",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "mode": "all"
+  },
+  "variants": [
+    {
+      "id": 0,
+      "label": "",
+      "config": {
+        "mode": "all"
+      }
+    },
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "mode": "disable_nvidia"
+      }
+    },
+    {
+      "id": 2,
+      "label": "",
+      "config": {
+        "mode": "disable_all"
+      }
+    }
+  ]
+}

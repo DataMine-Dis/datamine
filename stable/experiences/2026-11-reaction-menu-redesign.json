@@ -1,0 +1,27 @@
+{
+  "id": "2026-11-reaction-menu-redesign",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "enabled": false,
+    "unifiedSearch": true
+  },
+  "variants": [
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "enabled": true,
+        "unifiedSearch": true
+      }
+    },
+    {
+      "id": 2,
+      "label": "",
+      "config": {
+        "enabled": true,
+        "unifiedSearch": false
+      }
+    }
+  ]
+}

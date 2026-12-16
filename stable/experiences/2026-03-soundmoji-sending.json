@@ -1,0 +1,17 @@
+{
+  "id": "2026-03-soundmoji-sending",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "enabled": false
+  },
+  "variants": [
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "enabled": true
+      }
+    }
+  ]
+}

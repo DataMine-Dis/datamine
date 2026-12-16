@@ -1,0 +1,35 @@
+{
+  "id": "2026-03-muted-video-quest-new-defaults",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "enabled": false,
+    "variant": 0
+  },
+  "variants": [
+    {
+      "id": 0,
+      "label": "",
+      "config": {
+        "enabled": false,
+        "variant": 0
+      }
+    },
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "enabled": true,
+        "variant": 1
+      }
+    },
+    {
+      "id": 2,
+      "label": "",
+      "config": {
+        "enabled": true,
+        "variant": 2
+      }
+    }
+  ]
+}

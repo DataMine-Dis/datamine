@@ -1,0 +1,17 @@
+{
+  "id": "2026-01-bug-reporter",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "hasBugReporterAccess": false
+  },
+  "variants": [
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "hasBugReporterAccess": true
+      }
+    }
+  ]
+}

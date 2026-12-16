@@ -1,0 +1,17 @@
+{
+  "id": "2026-03-video-capture-device-no-reuse",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "overrideDeviceReuse": false
+  },
+  "variants": [
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "overrideDeviceReuse": true
+      }
+    }
+  ]
+}

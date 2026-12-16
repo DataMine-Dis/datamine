@@ -1,0 +1,80 @@
+{
+  "id": "2026-11-quest-home-tile-single-elements-pt-2",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "newLayoutWithSearch": false,
+    "iconOnlyCTA": false,
+    "badge": {
+      "duration": false,
+      "new": false,
+      "countdown": false
+    },
+    "showGameLogo": true,
+    "showQuestTitle": true,
+    "compactReward": false,
+    "shorterHeight": false,
+    "gameIconReward": false,
+    "underlinedMultiplier": false
+  },
+  "variants": [
+    {
+      "id": 0,
+      "label": "",
+      "config": {
+        "newLayoutWithSearch": false,
+        "iconOnlyCTA": false,
+        "badge": {
+          "duration": false,
+          "new": false,
+          "countdown": false
+        },
+        "showGameLogo": true,
+        "showQuestTitle": true,
+        "compactReward": false,
+        "shorterHeight": false,
+        "gameIconReward": false,
+        "underlinedMultiplier": false
+      }
+    },
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "newLayoutWithSearch": true
+      }
+    },
+    {
+      "id": 2,
+      "label": "",
+      "config": {
+        "newLayoutWithSearch": true,
+        "showGameLogo": false
+      }
+    },
+    {
+      "id": 3,
+      "label": "",
+      "config": {
+        "newLayoutWithSearch": true,
+        "showQuestTitle": false
+      }
+    },
+    {
+      "id": 4,
+      "label": "",
+      "config": {
+        "newLayoutWithSearch": true,
+        "compactReward": true
+      }
+    },
+    {
+      "id": 5,
+      "label": "",
+      "config": {
+        "newLayoutWithSearch": true,
+        "shorterHeight": true
+      }
+    }
+  ]
+}

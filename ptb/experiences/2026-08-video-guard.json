@@ -1,0 +1,24 @@
+{
+  "id": "2026-08-video-guard",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "videoEnabled": true
+  },
+  "variants": [
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "videoEnabled": false
+      }
+    },
+    {
+      "id": 2,
+      "label": "",
+      "config": {
+        "videoEnabled": false
+      }
+    }
+  ]
+}

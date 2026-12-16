@@ -1,0 +1,24 @@
+{
+  "id": "2026-08-user-bio-max-length",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "maxLength": 190
+  },
+  "variants": [
+    {
+      "id": 0,
+      "label": "",
+      "config": {
+        "maxLength": 190
+      }
+    },
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "maxLength": 300
+      }
+    }
+  ]
+}

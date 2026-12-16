@@ -1,0 +1,43 @@
+{
+  "id": "2025-12-proportional-vad-indicator",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "enabled": false
+  },
+  "variants": [
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "enabled": true
+      }
+    },
+    {
+      "id": 2,
+      "label": "",
+      "config": {
+        "enabled": true,
+        "disableUI": true
+      }
+    },
+    {
+      "id": 3,
+      "label": "",
+      "config": {
+        "enabled": true,
+        "disableUI": true,
+        "swallowVolumeOnlySpeakingEvents": true
+      }
+    },
+    {
+      "id": 4,
+      "label": "",
+      "config": {
+        "enabled": true,
+        "disableUI": true,
+        "dontEmitVolumeOnlySpeakingEvents": true
+      }
+    }
+  ]
+}

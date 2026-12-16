@@ -1,0 +1,87 @@
+{
+  "id": "2026-12-mega-lettuce",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "tc": null
+  },
+  "variants": [
+    {
+      "id": 0,
+      "label": "",
+      "config": {
+        "tc": null
+      }
+    },
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "tc": null
+      }
+    },
+    {
+      "id": 2,
+      "label": "",
+      "config": {
+        "tc": "sl-v1"
+      }
+    },
+    {
+      "id": 3,
+      "label": "",
+      "config": {
+        "tc": "sl-v1"
+      }
+    },
+    {
+      "id": 4,
+      "label": "",
+      "config": {
+        "tc": "sl-v1"
+      }
+    },
+    {
+      "id": 5,
+      "label": "",
+      "config": {
+        "tc": "sl-v1"
+      }
+    },
+    {
+      "id": 6,
+      "label": "",
+      "config": {
+        "tc": "sl-v1"
+      }
+    },
+    {
+      "id": 7,
+      "label": "",
+      "config": {
+        "tc": "sl-v1"
+      }
+    },
+    {
+      "id": 8,
+      "label": "",
+      "config": {
+        "tc": "sl-v1"
+      }
+    },
+    {
+      "id": 9,
+      "label": "",
+      "config": {
+        "tc": "sl-v1"
+      }
+    },
+    {
+      "id": 10,
+      "label": "",
+      "config": {
+        "tc": "sl-v1"
+      }
+    }
+  ]
+}

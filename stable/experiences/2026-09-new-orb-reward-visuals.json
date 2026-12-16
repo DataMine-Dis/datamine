@@ -1,0 +1,45 @@
+{
+  "id": "2026-09-new-orb-reward-visuals",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "variant": 0
+  },
+  "variants": [
+    {
+      "id": 0,
+      "label": "",
+      "config": {
+        "variant": 0
+      }
+    },
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "variant": 1
+      }
+    },
+    {
+      "id": 2,
+      "label": "",
+      "config": {
+        "variant": 3
+      }
+    },
+    {
+      "id": 3,
+      "label": "",
+      "config": {
+        "variant": 4
+      }
+    },
+    {
+      "id": 4,
+      "label": "",
+      "config": {
+        "variant": 2
+      }
+    }
+  ]
+}

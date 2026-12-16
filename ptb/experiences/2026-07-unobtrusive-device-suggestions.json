@@ -1,0 +1,17 @@
+{
+  "id": "2026-07-unobtrusive-device-suggestions",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "showDeviceDetectedPanel": false
+  },
+  "variants": [
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "showDeviceDetectedPanel": true
+      }
+    }
+  ]
+}

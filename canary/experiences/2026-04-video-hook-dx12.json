@@ -1,0 +1,17 @@
+{
+  "id": "2026-04-video-hook-dx12",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "enabled": false
+  },
+  "variants": [
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "enabled": true
+      }
+    }
+  ]
+}

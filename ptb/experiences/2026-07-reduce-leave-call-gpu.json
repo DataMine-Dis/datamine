@@ -1,0 +1,17 @@
+{
+  "id": "2026-07-reduce-leave-call-gpu",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "useStaticGradient": false
+  },
+  "variants": [
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "useStaticGradient": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "2026-02-announcement-composer",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "announcementComposer": false
+  },
+  "variants": [
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "announcementComposer": true
+      }
+    }
+  ]
+}

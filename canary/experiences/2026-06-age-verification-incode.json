@@ -1,0 +1,17 @@
+{
+  "id": "2026-06-age-verification-incode",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "enabled": false
+  },
+  "variants": [
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "enabled": true
+      }
+    }
+  ]
+}

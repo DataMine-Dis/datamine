@@ -1,0 +1,45 @@
+{
+  "id": "2026-10-collectibles-marketing-client-cache",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "ttlMs": null
+  },
+  "variants": [
+    {
+      "id": 0,
+      "label": "",
+      "config": {
+        "ttlMs": null
+      }
+    },
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "ttlMs": 3600000
+      }
+    },
+    {
+      "id": 2,
+      "label": "",
+      "config": {
+        "ttlMs": 10800000
+      }
+    },
+    {
+      "id": 3,
+      "label": "",
+      "config": {
+        "ttlMs": 21600000
+      }
+    },
+    {
+      "id": 4,
+      "label": "",
+      "config": {
+        "ttlMs": 86400000
+      }
+    }
+  ]
+}

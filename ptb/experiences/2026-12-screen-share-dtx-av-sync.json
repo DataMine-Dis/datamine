@@ -1,0 +1,43 @@
+{
+  "id": "2026-12-screen-share-dtx-av-sync",
+  "scope": "guild",
+  "name": "",
+  "defaults": {
+    "dtxEnabled": false,
+    "avSyncDisabled": false
+  },
+  "variants": [
+    {
+      "id": 0,
+      "label": "",
+      "config": {
+        "dtxEnabled": false,
+        "avSyncDisabled": false
+      }
+    },
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "dtxEnabled": true,
+        "avSyncDisabled": false
+      }
+    },
+    {
+      "id": 2,
+      "label": "",
+      "config": {
+        "dtxEnabled": true,
+        "avSyncDisabled": true
+      }
+    },
+    {
+      "id": 3,
+      "label": "",
+      "config": {
+        "dtxEnabled": false,
+        "avSyncDisabled": true
+      }
+    }
+  ]
+}

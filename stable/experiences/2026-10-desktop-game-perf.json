@@ -1,0 +1,39 @@
+{
+  "id": "2026-10-desktop-game-perf",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "nativeSystemCpuTimes": false,
+    "overlayOnlyAnimatesItself": false,
+    "fullscreenPopupOcclusion": false,
+    "overlayHiddenWavePaused": false,
+    "renderOverlayWhileMinimized": false,
+    "notificationIconCpuCanvas": false
+  },
+  "variants": [
+    {
+      "id": 0,
+      "label": "",
+      "config": {
+        "nativeSystemCpuTimes": false,
+        "overlayOnlyAnimatesItself": false,
+        "fullscreenPopupOcclusion": false,
+        "overlayHiddenWavePaused": false,
+        "renderOverlayWhileMinimized": false,
+        "notificationIconCpuCanvas": false
+      }
+    },
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "nativeSystemCpuTimes": true,
+        "overlayOnlyAnimatesItself": true,
+        "fullscreenPopupOcclusion": true,
+        "overlayHiddenWavePaused": true,
+        "renderOverlayWhileMinimized": true,
+        "notificationIconCpuCanvas": true
+      }
+    }
+  ]
+}

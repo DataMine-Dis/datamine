@@ -1,0 +1,43 @@
+{
+  "id": "2026-10-sfp-bloons-orb-split-tender",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "discountPercent": null,
+    "offerSkuId": null
+  },
+  "variants": [
+    {
+      "id": 0,
+      "label": "",
+      "config": {
+        "discountPercent": null,
+        "offerSkuId": null
+      }
+    },
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "discountPercent": 10,
+        "offerSkuId": "1560340689907089505"
+      }
+    },
+    {
+      "id": 2,
+      "label": "",
+      "config": {
+        "discountPercent": 15,
+        "offerSkuId": "1560711732412940429"
+      }
+    },
+    {
+      "id": 3,
+      "label": "",
+      "config": {
+        "discountPercent": 20,
+        "offerSkuId": "1560711810007699506"
+      }
+    }
+  ]
+}

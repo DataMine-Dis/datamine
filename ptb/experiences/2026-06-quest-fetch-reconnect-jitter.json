@@ -1,0 +1,19 @@
+{
+  "id": "2026-06-quest-fetch-reconnect-jitter",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "questFetchJitterMs": 5000,
+    "questHomeHeroJitterMs": 5000
+  },
+  "variants": [
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "questFetchJitterMs": 60000,
+        "questHomeHeroJitterMs": 60000
+      }
+    }
+  ]
+}

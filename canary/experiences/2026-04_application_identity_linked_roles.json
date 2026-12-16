@@ -1,0 +1,17 @@
+{
+  "id": "2026-04_application_identity_linked_roles",
+  "scope": "guild",
+  "name": "Application Identity Linked Roles",
+  "defaults": {
+    "enabled": false
+  },
+  "variants": [
+    {
+      "id": 1,
+      "label": "Enable Application Identity Linked Roles",
+      "config": {
+        "enabled": true
+      }
+    }
+  ]
+}

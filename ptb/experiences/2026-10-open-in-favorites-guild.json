@@ -1,0 +1,17 @@
+{
+  "id": "2026-10-open-in-favorites-guild",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "openInFavoritesGuild": false
+  },
+  "variants": [
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "openInFavoritesGuild": true
+      }
+    }
+  ]
+}

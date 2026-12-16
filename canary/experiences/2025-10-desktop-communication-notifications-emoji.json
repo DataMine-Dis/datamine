@@ -1,0 +1,17 @@
+{
+  "id": "2025-10-desktop-communication-notifications-emoji",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "enabled": false
+  },
+  "variants": [
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "enabled": true
+      }
+    }
+  ]
+}

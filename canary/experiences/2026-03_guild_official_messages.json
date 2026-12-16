@@ -1,0 +1,17 @@
+{
+  "id": "2026-03_guild_official_messages",
+  "scope": "guild",
+  "name": "Guild Official Messages",
+  "defaults": {
+    "enabled": false
+  },
+  "variants": [
+    {
+      "id": 1,
+      "label": "Enable official messages",
+      "config": {
+        "enabled": true
+      }
+    }
+  ]
+}

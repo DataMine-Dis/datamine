@@ -1,0 +1,39 @@
+{
+  "id": "2025-11-overlay-chat",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "hasChat": false,
+    "hasFriendList": false,
+    "showNowPlayingForDifferentGames": false
+  },
+  "variants": [
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "hasChat": true,
+        "hasFriendList": false,
+        "showNowPlayingForDifferentGames": false
+      }
+    },
+    {
+      "id": 2,
+      "label": "",
+      "config": {
+        "hasChat": true,
+        "hasFriendList": true,
+        "showNowPlayingForDifferentGames": false
+      }
+    },
+    {
+      "id": 3,
+      "label": "",
+      "config": {
+        "hasChat": true,
+        "hasFriendList": true,
+        "showNowPlayingForDifferentGames": true
+      }
+    }
+  ]
+}

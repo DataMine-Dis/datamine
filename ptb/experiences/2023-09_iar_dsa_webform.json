@@ -1,0 +1,24 @@
+{
+  "id": "2023-09_iar_dsa_webform",
+  "scope": "user",
+  "name": "Safety Experience Unauthenticated Report Form",
+  "defaults": {
+    "enabled": false
+  },
+  "variants": [
+    {
+      "id": 1,
+      "label": "EU user",
+      "config": {
+        "enabled": true
+      }
+    },
+    {
+      "id": 2,
+      "label": "DSA E2E testing user",
+      "config": {
+        "enabled": true
+      }
+    }
+  ]
+}

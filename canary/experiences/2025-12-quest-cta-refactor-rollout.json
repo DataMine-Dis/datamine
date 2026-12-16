@@ -1,0 +1,67 @@
+{
+  "id": "2025-12-quest-cta-refactor-rollout",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "enabled": false,
+    "enabledQuestStates": "?"
+  },
+  "variants": [
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "enabled": true,
+        "enabledQuestStates": "?"
+      }
+    },
+    {
+      "id": 2,
+      "label": "",
+      "config": {
+        "enabled": true,
+        "enabledQuestStates": "?"
+      }
+    },
+    {
+      "id": 3,
+      "label": "",
+      "config": {
+        "enabled": true,
+        "enabledQuestStates": "?"
+      }
+    },
+    {
+      "id": 4,
+      "label": "",
+      "config": {
+        "enabled": true,
+        "enabledQuestStates": "?"
+      }
+    },
+    {
+      "id": 5,
+      "label": "",
+      "config": {
+        "enabled": true,
+        "enabledQuestStates": "?"
+      }
+    },
+    {
+      "id": 6,
+      "label": "",
+      "config": {
+        "enabled": true,
+        "enabledQuestStates": "?"
+      }
+    },
+    {
+      "id": 7,
+      "label": "",
+      "config": {
+        "enabled": true,
+        "enabledQuestStates": "?"
+      }
+    }
+  ]
+}

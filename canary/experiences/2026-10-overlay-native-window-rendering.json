@@ -1,0 +1,27 @@
+{
+  "id": "2026-10-overlay-native-window-rendering",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "enabled": false,
+    "enableNVOverlay": false
+  },
+  "variants": [
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "enabled": true,
+        "enableNVOverlay": false
+      }
+    },
+    {
+      "id": 2,
+      "label": "",
+      "config": {
+        "enabled": true,
+        "enableNVOverlay": true
+      }
+    }
+  ]
+}

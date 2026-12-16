@@ -1,0 +1,18 @@
+{
+  "id": "2026-03-debug-experiment",
+  "scope": "user",
+  "name": "",
+  "defaults": {},
+  "variants": [
+    {
+      "id": 1,
+      "label": "",
+      "config": {}
+    },
+    {
+      "id": 2,
+      "label": "",
+      "config": {}
+    }
+  ]
+}

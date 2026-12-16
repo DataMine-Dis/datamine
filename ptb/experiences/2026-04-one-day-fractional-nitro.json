@@ -1,0 +1,13 @@
+{
+  "id": "2026-04-one-day-fractional-nitro",
+  "scope": "user",
+  "name": "",
+  "defaults": false,
+  "variants": [
+    {
+      "id": 1,
+      "label": "",
+      "config": true
+    }
+  ]
+}

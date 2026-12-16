@@ -1,0 +1,57 @@
+{
+  "id": "2025-04-desktop-refresh-fast-follows",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "largerGuildIcons": false,
+    "darkerGuildListBackground": false,
+    "distinctBorders": false
+  },
+  "variants": [
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "largerGuildIcons": true,
+        "darkerGuildListBackground": false,
+        "distinctBorders": false
+      }
+    },
+    {
+      "id": 2,
+      "label": "",
+      "config": {
+        "largerGuildIcons": false,
+        "darkerGuildListBackground": true,
+        "distinctBorders": false
+      }
+    },
+    {
+      "id": 3,
+      "label": "",
+      "config": {
+        "largerGuildIcons": true,
+        "darkerGuildListBackground": true,
+        "distinctBorders": false
+      }
+    },
+    {
+      "id": 4,
+      "label": "",
+      "config": {
+        "largerGuildIcons": false,
+        "darkerGuildListBackground": false,
+        "distinctBorders": true
+      }
+    },
+    {
+      "id": 5,
+      "label": "",
+      "config": {
+        "largerGuildIcons": true,
+        "darkerGuildListBackground": false,
+        "distinctBorders": true
+      }
+    }
+  ]
+}

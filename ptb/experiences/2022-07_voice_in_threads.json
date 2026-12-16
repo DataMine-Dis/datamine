@@ -1,0 +1,17 @@
+{
+  "id": "2022-07_voice_in_threads",
+  "scope": "guild",
+  "name": "Voice in Threads",
+  "defaults": {
+    "enabled": false
+  },
+  "variants": [
+    {
+      "id": 1,
+      "label": "On",
+      "config": {
+        "enabled": true
+      }
+    }
+  ]
+}

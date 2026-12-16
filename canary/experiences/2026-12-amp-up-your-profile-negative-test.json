@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-amp-up-your-profile-negative-test",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "dismissOnNavigation": false
+  },
+  "variants": [
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "dismissOnNavigation": true
+      }
+    }
+  ]
+}

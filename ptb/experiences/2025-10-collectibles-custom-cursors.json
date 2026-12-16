@@ -1,0 +1,24 @@
+{
+  "id": "2025-10-collectibles-custom-cursors",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "enableCustomCursors": false
+  },
+  "variants": [
+    {
+      "id": 0,
+      "label": "",
+      "config": {
+        "enableCustomCursors": false
+      }
+    },
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "enableCustomCursors": true
+      }
+    }
+  ]
+}

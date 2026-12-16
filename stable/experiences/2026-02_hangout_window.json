@@ -1,0 +1,17 @@
+{
+  "id": "2026-02_hangout_window",
+  "scope": "guild",
+  "name": "Hangout Window",
+  "defaults": {
+    "enableHangoutWindow": false
+  },
+  "variants": [
+    {
+      "id": 1,
+      "label": "Enable Hangout Window",
+      "config": {
+        "enableHangoutWindow": true
+      }
+    }
+  ]
+}

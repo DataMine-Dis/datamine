@@ -1,0 +1,28 @@
+{
+  "id": "2026-07-attachment-image-ladder",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "enabled": false,
+    "ladder": "t0",
+    "maxUpscale": 1.1,
+    "minSnapDownDpr": 2
+  },
+  "variants": [
+    {
+      "id": 0,
+      "label": "",
+      "config": {
+        "enabled": false,
+        "ladder": "t0",
+        "maxUpscale": 1.1,
+        "minSnapDownDpr": 2
+      }
+    },
+    {
+      "id": 1,
+      "label": "",
+      "config": "?"
+    }
+  ]
+}

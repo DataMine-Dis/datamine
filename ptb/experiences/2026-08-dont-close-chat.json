@@ -1,0 +1,17 @@
+{
+  "id": "2026-08-dont-close-chat",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "closeChatOnLeave": true
+  },
+  "variants": [
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "closeChatOnLeave": false
+      }
+    }
+  ]
+}

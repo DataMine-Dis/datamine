@@ -1,0 +1,53 @@
+{
+  "id": "2026-09-safety-flows-legacy-required-actions",
+  "scope": "user",
+  "name": "",
+  "defaults": "?",
+  "variants": [
+    {
+      "id": 0,
+      "label": "",
+      "config": "?"
+    },
+    {
+      "id": 1,
+      "label": "",
+      "config": "?"
+    },
+    {
+      "id": 2,
+      "label": "",
+      "config": "?"
+    },
+    {
+      "id": 3,
+      "label": "",
+      "config": "?"
+    },
+    {
+      "id": 4,
+      "label": "",
+      "config": "?"
+    },
+    {
+      "id": 5,
+      "label": "",
+      "config": "?"
+    },
+    {
+      "id": 6,
+      "label": "",
+      "config": "?"
+    },
+    {
+      "id": 7,
+      "label": "",
+      "config": "?"
+    },
+    {
+      "id": 8,
+      "label": "",
+      "config": "?"
+    }
+  ]
+}

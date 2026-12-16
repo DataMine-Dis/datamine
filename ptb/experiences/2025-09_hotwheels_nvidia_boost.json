@@ -1,0 +1,18 @@
+{
+  "id": "2025-09_hotwheels_nvidia_boost",
+  "scope": "user",
+  "name": "Next iteration of the activity feed ranking model.",
+  "defaults": {},
+  "variants": [
+    {
+      "id": 16,
+      "label": "ML model V3 - Nvidia small boost",
+      "config": {}
+    },
+    {
+      "id": 17,
+      "label": "ML model V3 - Nvidia big boost",
+      "config": {}
+    }
+  ]
+}

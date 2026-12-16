@@ -1,0 +1,24 @@
+{
+  "id": "2026-09-non-nitro-file-upload-marketing",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "enabled": false
+  },
+  "variants": [
+    {
+      "id": 0,
+      "label": "",
+      "config": {
+        "enabled": false
+      }
+    },
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "enabled": true
+      }
+    }
+  ]
+}

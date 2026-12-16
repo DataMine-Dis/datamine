@@ -1,0 +1,24 @@
+{
+  "id": "2026-05-av1-bitrate-tuning",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "bitrate": 3500000
+  },
+  "variants": [
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "bitrate": 3000000
+      }
+    },
+    {
+      "id": 2,
+      "label": "",
+      "config": {
+        "bitrate": 2500000
+      }
+    }
+  ]
+}

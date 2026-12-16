@@ -1,0 +1,31 @@
+{
+  "id": "2026-09-silp-app-opened-direct-to-discoverable",
+  "scope": "installation",
+  "name": "",
+  "defaults": {
+    "placement": null
+  },
+  "variants": [
+    {
+      "id": 0,
+      "label": "",
+      "config": {
+        "placement": null
+      }
+    },
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "placement": "in_content"
+      }
+    },
+    {
+      "id": 2,
+      "label": "",
+      "config": {
+        "placement": "below_content"
+      }
+    }
+  ]
+}

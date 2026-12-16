@@ -1,0 +1,27 @@
+{
+  "id": "2026-09-autoclips",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "enabled": false,
+    "marketingEnabled": false
+  },
+  "variants": [
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "enabled": true,
+        "marketingEnabled": false
+      }
+    },
+    {
+      "id": 2,
+      "label": "",
+      "config": {
+        "enabled": true,
+        "marketingEnabled": true
+      }
+    }
+  ]
+}

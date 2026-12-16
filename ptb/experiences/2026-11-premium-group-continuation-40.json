@@ -1,0 +1,18 @@
+{
+  "id": "2026-11-premium-group-continuation-40",
+  "scope": "user",
+  "name": "",
+  "defaults": false,
+  "variants": [
+    {
+      "id": 0,
+      "label": "",
+      "config": false
+    },
+    {
+      "id": 1,
+      "label": "",
+      "config": true
+    }
+  ]
+}

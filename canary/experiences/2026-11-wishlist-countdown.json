@@ -1,0 +1,27 @@
+{
+  "id": "2026-11-wishlist-countdown",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "labelsEnabled": false,
+    "reorderEnabled": false
+  },
+  "variants": [
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "labelsEnabled": true,
+        "reorderEnabled": false
+      }
+    },
+    {
+      "id": 2,
+      "label": "",
+      "config": {
+        "labelsEnabled": true,
+        "reorderEnabled": true
+      }
+    }
+  ]
+}

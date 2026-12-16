@@ -1,0 +1,17 @@
+{
+  "id": "2026-10-shop-marketing-fatigue",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "enforceFatigue": false
+  },
+  "variants": [
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "enforceFatigue": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "2026-03-audio-effects-probe",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "probeAudioEffects": false
+  },
+  "variants": [
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "probeAudioEffects": true
+      }
+    }
+  ]
+}

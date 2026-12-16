@@ -1,0 +1,31 @@
+{
+  "id": "2026-03-image-load-metrics",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "enabled": false
+  },
+  "variants": [
+    {
+      "id": 0,
+      "label": "",
+      "config": {
+        "enabled": false
+      }
+    },
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "enabled": false
+      }
+    },
+    {
+      "id": 2,
+      "label": "",
+      "config": {
+        "enabled": true
+      }
+    }
+  ]
+}

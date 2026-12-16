@@ -1,0 +1,35 @@
+{
+  "id": "2026-12-contextual-mention-badge-colors",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "enabled": false,
+    "colorUnreadBar": false
+  },
+  "variants": [
+    {
+      "id": 0,
+      "label": "",
+      "config": {
+        "enabled": false,
+        "colorUnreadBar": false
+      }
+    },
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "enabled": true,
+        "colorUnreadBar": true
+      }
+    },
+    {
+      "id": 2,
+      "label": "",
+      "config": {
+        "enabled": true,
+        "colorUnreadBar": true
+      }
+    }
+  ]
+}

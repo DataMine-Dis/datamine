@@ -1,0 +1,19 @@
+{
+  "id": "2026-10-express-checkout",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "enabled": false,
+    "variation": 0
+  },
+  "variants": [
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "enabled": true,
+        "variation": 1
+      }
+    }
+  ]
+}

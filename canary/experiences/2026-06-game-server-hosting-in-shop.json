@@ -1,0 +1,31 @@
+{
+  "id": "2026-06-game-server-hosting-in-shop",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "enabled": false
+  },
+  "variants": [
+    {
+      "id": 0,
+      "label": "",
+      "config": {
+        "enabled": false
+      }
+    },
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "enabled": true
+      }
+    },
+    {
+      "id": 2,
+      "label": "",
+      "config": {
+        "enabled": true
+      }
+    }
+  ]
+}

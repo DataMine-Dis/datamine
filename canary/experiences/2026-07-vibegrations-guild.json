@@ -1,0 +1,35 @@
+{
+  "id": "2026-07-vibegrations-guild",
+  "scope": "guild",
+  "name": "",
+  "defaults": {
+    "enabled": false,
+    "requiresUserExperiment": false
+  },
+  "variants": [
+    {
+      "id": 0,
+      "label": "",
+      "config": {
+        "enabled": false,
+        "requiresUserExperiment": false
+      }
+    },
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "enabled": true,
+        "requiresUserExperiment": false
+      }
+    },
+    {
+      "id": 2,
+      "label": "",
+      "config": {
+        "enabled": true,
+        "requiresUserExperiment": true
+      }
+    }
+  ]
+}

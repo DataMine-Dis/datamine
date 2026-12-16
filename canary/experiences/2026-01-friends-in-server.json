@@ -1,0 +1,17 @@
+{
+  "id": "2026-01-friends-in-server",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "guildFriendsEnabled": false
+  },
+  "variants": [
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "guildFriendsEnabled": true
+      }
+    }
+  ]
+}

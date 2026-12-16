@@ -1,0 +1,24 @@
+{
+  "id": "2026-08-vq-remaining-time-truncation",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "truncateMoreThanSeconds": null
+  },
+  "variants": [
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "truncateMoreThanSeconds": 30
+      }
+    },
+    {
+      "id": 2,
+      "label": "",
+      "config": {
+        "truncateMoreThanSeconds": 60
+      }
+    }
+  ]
+}

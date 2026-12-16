@@ -1,0 +1,27 @@
+{
+  "id": "2026-11-pass-the-controller",
+  "scope": "guild",
+  "name": "",
+  "defaults": {
+    "enabled": false,
+    "allowWrestling": false
+  },
+  "variants": [
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "enabled": true,
+        "allowWrestling": false
+      }
+    },
+    {
+      "id": 2,
+      "label": "",
+      "config": {
+        "enabled": true,
+        "allowWrestling": true
+      }
+    }
+  ]
+}

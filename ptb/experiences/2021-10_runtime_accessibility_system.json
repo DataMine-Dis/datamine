@@ -1,0 +1,27 @@
+{
+  "id": "2021-10_runtime_accessibility_system",
+  "scope": "user",
+  "name": "Runtime Accessibility System",
+  "defaults": {
+    "enabled": false,
+    "reporting": false
+  },
+  "variants": [
+    {
+      "id": 1,
+      "label": "Enabled but silent",
+      "config": {
+        "enabled": true,
+        "reporting": false
+      }
+    },
+    {
+      "id": 2,
+      "label": "Enabled and reporting",
+      "config": {
+        "enabled": true,
+        "reporting": true
+      }
+    }
+  ]
+}

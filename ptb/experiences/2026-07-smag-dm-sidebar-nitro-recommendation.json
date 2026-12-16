@@ -1,0 +1,24 @@
+{
+  "id": "2026-07-smag-dm-sidebar-nitro-recommendation",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "isEnabled": false
+  },
+  "variants": [
+    {
+      "id": 0,
+      "label": "",
+      "config": {
+        "isEnabled": false
+      }
+    },
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "isEnabled": true
+      }
+    }
+  ]
+}

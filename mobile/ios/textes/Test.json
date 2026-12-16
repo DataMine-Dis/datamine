@@ -1,0 +1,7 @@
+{
+  "HMvEC5": "All of this is managed locally and has not yet replaced the global i18n system.",
+  "uczI4g": "This link uses a variable link provided at runtime.",
+  "rmps8y": "This string has a static link, with the url defined in the string.",
+  "XOdbAy": "Use hooks like {username} for special content.",
+  "rdfRyh": "We have a const static codeSpan = 2; here."
+}

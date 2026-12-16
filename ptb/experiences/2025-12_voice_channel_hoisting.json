@@ -1,0 +1,27 @@
+{
+  "id": "2025-12_voice_channel_hoisting",
+  "scope": "guild",
+  "name": "Voice Channel Hoisting",
+  "defaults": {
+    "enableWaveformIcon": false,
+    "enableHighlight": false
+  },
+  "variants": [
+    {
+      "id": 1,
+      "label": "Both waveform and highlight",
+      "config": {
+        "enableWaveformIcon": true,
+        "enableHighlight": true
+      }
+    },
+    {
+      "id": 2,
+      "label": "Waveform icon only",
+      "config": {
+        "enableWaveformIcon": true,
+        "enableHighlight": false
+      }
+    }
+  ]
+}

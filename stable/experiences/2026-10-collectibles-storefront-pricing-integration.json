@@ -1,0 +1,35 @@
+{
+  "id": "2026-10-collectibles-storefront-pricing-integration",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "enabled": false,
+    "fetchOnShopButtonPrefetch": false
+  },
+  "variants": [
+    {
+      "id": 0,
+      "label": "",
+      "config": {
+        "enabled": false,
+        "fetchOnShopButtonPrefetch": false
+      }
+    },
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "enabled": true,
+        "fetchOnShopButtonPrefetch": true
+      }
+    },
+    {
+      "id": 2,
+      "label": "",
+      "config": {
+        "enabled": true,
+        "fetchOnShopButtonPrefetch": false
+      }
+    }
+  ]
+}

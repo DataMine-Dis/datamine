@@ -1,0 +1,24 @@
+{
+  "id": "2026-11-nitro-upload-badge",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "showNitroUploadBadge": false
+  },
+  "variants": [
+    {
+      "id": 0,
+      "label": "",
+      "config": {
+        "showNitroUploadBadge": false
+      }
+    },
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "showNitroUploadBadge": true
+      }
+    }
+  ]
+}

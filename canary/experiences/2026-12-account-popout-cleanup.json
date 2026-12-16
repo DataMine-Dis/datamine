@@ -1,0 +1,35 @@
+{
+  "id": "2026-12-account-popout-cleanup",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "enabled": false,
+    "hideActivity": false
+  },
+  "variants": [
+    {
+      "id": 0,
+      "label": "",
+      "config": {
+        "enabled": false,
+        "hideActivity": false
+      }
+    },
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "enabled": true,
+        "hideActivity": false
+      }
+    },
+    {
+      "id": 2,
+      "label": "",
+      "config": {
+        "enabled": true,
+        "hideActivity": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "2026-03-surface-direct-renderer",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "enableSurfaceDirectRenderer": false
+  },
+  "variants": [
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "enableSurfaceDirectRenderer": true
+      }
+    }
+  ]
+}

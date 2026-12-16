@@ -1,0 +1,17 @@
+{
+  "id": "2026-05-electron-multilang-spellcheck",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "enableElectronMultilangSpellcheck": false
+  },
+  "variants": [
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "enableElectronMultilangSpellcheck": true
+      }
+    }
+  ]
+}

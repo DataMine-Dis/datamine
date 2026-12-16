@@ -1,0 +1,28 @@
+{
+  "id": "2025-10-go-live-auto-quality",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "allowAutoQuality": false,
+    "defaultAutoQuality": false,
+    "migrateAutoQuality": false
+  },
+  "variants": [
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "allowAutoQuality": true,
+        "migrateAutoQuality": true
+      }
+    },
+    {
+      "id": 2,
+      "label": "",
+      "config": {
+        "allowAutoQuality": true,
+        "defaultAutoQuality": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "2026-06-web-vitals-monitoring",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "enabled": false,
+    "sampleRate": 0
+  },
+  "variants": [
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "enabled": true,
+        "sampleRate": 0.05
+      }
+    },
+    {
+      "id": 2,
+      "label": "",
+      "config": {
+        "enabled": true,
+        "sampleRate": 1
+      }
+    }
+  ]
+}

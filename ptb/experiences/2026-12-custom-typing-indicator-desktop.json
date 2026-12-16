@@ -1,0 +1,35 @@
+{
+  "id": "2026-12-custom-typing-indicator-desktop",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "canSet": false,
+    "canView": false
+  },
+  "variants": [
+    {
+      "id": 0,
+      "label": "",
+      "config": {
+        "canSet": false,
+        "canView": false
+      }
+    },
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "canSet": true,
+        "canView": true
+      }
+    },
+    {
+      "id": 2,
+      "label": "",
+      "config": {
+        "canSet": false,
+        "canView": true
+      }
+    }
+  ]
+}

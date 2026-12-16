@@ -1,0 +1,53 @@
+{
+  "id": "2026-11-copy-refresh-v2",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "enabled": false,
+    "highlightChanges": false
+  },
+  "variants": [
+    {
+      "id": 0,
+      "label": "",
+      "config": {
+        "enabled": false,
+        "highlightChanges": false
+      }
+    },
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "enabled": true,
+        "highlightChanges": false
+      }
+    },
+    {
+      "id": 2,
+      "label": "",
+      "config": {
+        "enabled": true,
+        "highlightChanges": true
+      }
+    },
+    {
+      "id": 3,
+      "label": "",
+      "config": {
+        "enabled": true,
+        "highlightChanges": false,
+        "useV3Copy": true
+      }
+    },
+    {
+      "id": 4,
+      "label": "",
+      "config": {
+        "enabled": true,
+        "highlightChanges": true,
+        "useV3Copy": true
+      }
+    }
+  ]
+}

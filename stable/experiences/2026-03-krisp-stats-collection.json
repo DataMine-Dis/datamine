@@ -1,0 +1,17 @@
+{
+  "id": "2026-03-krisp-stats-collection",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "enableStats": false
+  },
+  "variants": [
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "enableStats": true
+      }
+    }
+  ]
+}

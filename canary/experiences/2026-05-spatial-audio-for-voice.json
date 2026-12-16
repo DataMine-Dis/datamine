@@ -1,0 +1,30 @@
+{
+  "id": "2026-05-spatial-audio-for-voice",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "enabled": false,
+    "defaultOn": false,
+    "positioningModel": ""
+  },
+  "variants": [
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "enabled": true,
+        "defaultOn": true,
+        "positioningModel": ""
+      }
+    },
+    {
+      "id": 2,
+      "label": "",
+      "config": {
+        "enabled": true,
+        "defaultOn": true,
+        "positioningModel": "conversation"
+      }
+    }
+  ]
+}

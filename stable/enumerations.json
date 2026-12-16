@@ -1,0 +1,1236 @@
+[
+  {
+    "name": "*_CARD_ID",
+    "values": {
+      "AUTOCLIPS_CARD_ID": "autoclips",
+      "BADGE_CARD_ID": "badge",
+      "CLIENT_THEMES_CARD_ID": "clientThemes",
+      "CODE_BLURPLE_CARD_ID": "callOfDutyBlueprint",
+      "CUSTOM_APP_ICONS_CARD_ID": "customAppIcons",
+      "CUSTOM_SOUNDS_CARD_ID": "customSounds",
+      "DISPLAY_NAME_STYLES_CARD_ID": "displayNameStyles",
+      "EARLY_ACCESS_CARD_ID": "earlyAccess",
+      "ENTRANCE_SOUNDS_CARD_ID": "entranceSounds",
+      "HD_VIDEO_CARD_ID": "hdVideo",
+      "HEXAGON_CAMPAIGN_CARD_ID": "hexagonCampaign",
+      "LARGE_UPLOADS_CARD_ID": "largeUploads",
+      "LOGITECH_3PP_CARD_ID": "logitech3PP",
+      "MORE_EMOJIS_CARD_ID": "moreEmojis",
+      "NITRO_FILE_UPLOAD_WHATS_NEW_CARD_ID": "nitroFileUpload1gb",
+      "NITRO_ORBS_REWARDS_CARD_ID": "nitroOrbsRewards",
+      "PERMADECOS_CARD_ID": "permadecos",
+      "PHOENIX_CARD_ID": "phoenix",
+      "PROFILES_CARD_ID": "profiles",
+      "QUEST_ORB_MULTIPLIER_CARD_ID": "orbMultiplier",
+      "RECURRING_3P_PROMOTIONS_CARD_ID": "3p",
+      "SERVER_BOOSTS_CARD_ID": "serverBoosts",
+      "SPECIAL_MEMBER_PRICING_CARD_ID": "memberPricing",
+      "SPECIAL_STICKERS_CARD_ID": "specialStickers",
+      "SUPER_REACTIONS_CARD_ID": "superReactions",
+      "TENURE_BADGE_CARD_ID": "tenureBadge",
+      "VIDEO_BACKGROUNDS_CARD_ID": "videoBackgrounds",
+      "VOICEMOD_3PP_CARD_ID": "voicemod3PP",
+      "XBOX_PREMIUM_PERK_CARD_ID": "xgppPerk",
+      "XBOX_PREMIUM_PERK_HERO_ID": "xgppHero",
+      "YOUTUBE_3PP_CARD_ID": "youtube3PP"
+    }
+  },
+  {
+    "name": "*_SYSTEM_MESSAGES",
+    "values": {
+      "ALL_SYSTEM_MESSAGES": "all_system_messages",
+      "LEADERBOARD_SYSTEM_MESSAGES": "leaderboard_system_messages",
+      "WHITEBOARD_SYSTEM_MESSAGES": "whiteboard_system_messages",
+      "MUSIC_SYSTEM_MESSAGES": "music_system_messages"
+    }
+  },
+  {
+    "name": "AMERICAN_EXPRESS, DINERS, DISCOVER",
+    "values": {
+      "AMERICAN_EXPRESS": "American Express",
+      "DINERS": "Discover",
+      "DISCOVER": "Discover",
+      "ELO": "Elo",
+      "HIPER": "Hiper",
+      "HIPERCARD": "Hipercard",
+      "INTERNATIONAL_MAESTRO": "Maestro",
+      "JCB": "JCB",
+      "MASTERCARD": "MasterCard",
+      "UK_MAESTRO": "Maestro",
+      "UNION_PAY": "UnionPay",
+      "VISA": "Visa"
+    }
+  },
+  {
+    "name": "AMERICAN_EXPRESS, DISCOVER, INTERNATIONAL_MAESTRO",
+    "values": {
+      "AMERICAN_EXPRESS": "American Express",
+      "DISCOVER": "Discover",
+      "INTERNATIONAL_MAESTRO": "Maestro",
+      "JCB": "JCB",
+      "MASTERCARD": "MasterCard",
+      "SOLO": "Solo",
+      "UK_MAESTRO": "UK Maestro",
+      "UNION_PAY": "UnionPay",
+      "VISA": "Visa",
+      "ELO": "Elo",
+      "HIPER": "Hiper",
+      "HIPERCARD": "Hipercard"
+    }
+  },
+  {
+    "name": "APP_CHANNEL, VOICE_CHANNEL, PROFILE_WIDGET",
+    "values": {
+      "APP_CHANNEL": 1,
+      "VOICE_CHANNEL": 2,
+      "PROFILE_WIDGET": 3,
+      "AUTOMOD": 4,
+      "BOT": 5,
+      "APPLICATION_COMMANDS": 6,
+      "OVERLAY": 7,
+      "ACTIVITY": 8
+    }
+  },
+  {
+    "name": "ASH, LIGHT, ONYX",
+    "values": {
+      "ASH": "dark",
+      "LIGHT": "light",
+      "ONYX": "midnight",
+      "DARK": "darker"
+    }
+  },
+  {
+    "name": "BASE, BODY, HEAD",
+    "values": {
+      "BASE": "base",
+      "BODY": "body",
+      "HEAD": "head",
+      "HTML": "html",
+      "LINK": "link",
+      "META": "meta",
+      "NOSCRIPT": "noscript",
+      "SCRIPT": "script",
+      "STYLE": "style",
+      "TITLE": "title",
+      "FRAGMENT": "Symbol(react.fragment)"
+    }
+  },
+  {
+    "name": "BOTTOM, LOWER, UPPER",
+    "values": {
+      "BOTTOM": 0,
+      "LOWER": 0.25,
+      "UPPER": 0.75,
+      "TOP": 1
+    }
+  },
+  {
+    "name": "BUILD_FAILED, HEALTHCHECK_FAILED, AGENT_ERROR",
+    "values": {
+      "BUILD_FAILED": "BUILD_FAILED",
+      "HEALTHCHECK_FAILED": "HEALTHCHECK_FAILED",
+      "AGENT_ERROR": "AGENT_ERROR",
+      "PUBLISH_FAILED": "PUBLISH_FAILED",
+      "WS_OPEN_FAILED": "WS_OPEN_FAILED",
+      "SEND_FAILED": "SEND_FAILED",
+      "RUNTIME_FRAME_ERROR": "RUNTIME_FRAME_ERROR",
+      "RUNTIME_WORKER_ERROR": "RUNTIME_WORKER_ERROR"
+    }
+  },
+  {
+    "name": "BYTE, ASCII, SHORT",
+    "values": {
+      "BYTE": 1,
+      "ASCII": 2,
+      "SHORT": 3,
+      "LONG": 4,
+      "RATIONAL": 5,
+      "UNDEFINED": 7,
+      "SLONG": 9,
+      "SRATIONAL": 10,
+      "IFD": 13
+    }
+  },
+  {
+    "name": "CASE_SENSITIVE_EQUAL, EQUAL, STARTS_WITH",
+    "values": {
+      "CASE_SENSITIVE_EQUAL": 7,
+      "EQUAL": 6,
+      "STARTS_WITH": 5,
+      "WORD_STARTS_WITH": 4,
+      "CONTAINS": 3,
+      "ACRONYM": 2,
+      "MATCHES": 1,
+      "NO_MATCH": 0
+    }
+  },
+  {
+    "name": "CHANNEL_LIST, COACHMARK, WINNER_BADGE",
+    "values": {
+      "CHANNEL_LIST": "channel_list",
+      "COACHMARK": "coachmark",
+      "WINNER_BADGE": "winner_badge",
+      "LEADER_BADGE": "leader_badge",
+      "LEADERBOARD_SYSTEM_MESSAGE": "leaderboard_system_message",
+      "MUSIC_SYSTEM_MESSAGE": "music_system_message",
+      "WHITEBOARD_SYSTEM_MESSAGE": "whiteboard_system_message"
+    }
+  },
+  {
+    "name": "CUSTOM_EMOJI, COLON_EMOJI, UNICODE_EMOJI",
+    "values": {
+      "CUSTOM_EMOJI": 1,
+      "COLON_EMOJI": 2,
+      "UNICODE_EMOJI": 4,
+      "MASKED_LINK": 8,
+      "DETECTED_LINK": 16,
+      "AUTO_LINK": 32,
+      "CONTACT_LINK": 64,
+      "USER_MENTION": 128,
+      "CHANNEL_MENTION": 256,
+      "ROLE_MENTION": 512,
+      "GAME_MENTION": 1024,
+      "COMMAND_MENTION": 2048,
+      "EVERYONE_MENTION": 4096,
+      "HERE_MENTION": 8192,
+      "STATIC_MENTION": 16384,
+      "TIMESTAMP": 32768,
+      "CODE_BLOCK": 65536,
+      "CODE": 131072,
+      "DOUBLE_CODE": 262144,
+      "BOLD": 524288,
+      "ASTERISK_ITALIC": 1048576,
+      "UNDERSCORE_ITALIC": 2097152,
+      "UNDERLINE": 4194304,
+      "STRIKETHROUGH": 8388608,
+      "SPOILER": 16777216,
+      "HEADING": 33554432,
+      "LIST": 67108864,
+      "QUOTE": 134217728,
+      "MULTILINE_QUOTE": 268435456,
+      "SUBTEXT": 536870912,
+      "DEV_LINKS": 1073741824,
+      "EMOJI": 7,
+      "LINKS": 120,
+      "MENTIONS": 32640,
+      "CODE_SPANS": 393216,
+      "ITALIC": 3145728,
+      "QUOTES": 402653184,
+      "ALL": 2147483647
+    }
+  },
+  {
+    "name": "DATETIME_LOCAL, DATETIME_LOCAL_SECONDS, DATETIME_LOCAL_MS",
+    "values": {
+      "DATETIME_LOCAL": "YYYY-MM-DDTHH:mm",
+      "DATETIME_LOCAL_SECONDS": "YYYY-MM-DDTHH:mm:ss",
+      "DATETIME_LOCAL_MS": "YYYY-MM-DDTHH:mm:ss.SSS",
+      "DATE": "YYYY-MM-DD",
+      "TIME": "HH:mm",
+      "TIME_SECONDS": "HH:mm:ss",
+      "TIME_MS": "HH:mm:ss.SSS",
+      "WEEK": "GGGG-[W]WW",
+      "MONTH": "YYYY-MM"
+    }
+  },
+  {
+    "name": "DEFAULT, GPAY_FILTERED, APPLE_PAY_FILTERED",
+    "values": {
+      "DEFAULT": "Express Checkout Element - Default (No Config)",
+      "GPAY_FILTERED": "Express Checkout Element - Filtered for Google Pay",
+      "APPLE_PAY_FILTERED": "Express Checkout Element - Filtered for Apple Pay",
+      "APPLE_AND_GPAY_DISABLED": "Express Checkout Element - Google Pay and Apple Pay Disabled",
+      "CONFIGURABLE": "Express Checkout Element - Configurable"
+    }
+  },
+  {
+    "name": "DIGITAL_ID_REQUESTED_BUT_OTHER_PROVIDED, ID_TYPE_UNACCEPTABLE, FILE_CHANGED_ERROR",
+    "values": {
+      "DIGITAL_ID_REQUESTED_BUT_OTHER_PROVIDED": "idv2.digitalIdUpload.errorScreen.thisIdMustBeScanned",
+      "ID_TYPE_UNACCEPTABLE": "idv2.digitalIdUpload.wrongDocumentTypeScreen.errorTitle",
+      "FILE_CHANGED_ERROR": "idv2.digitalIdUpload.unknownDocumentTypeScreen.errorTitle",
+      "INVALID_FILE_TYPE": "idv2.digitalIdUpload.unknownDocumentTypeScreen.errorTitle",
+      "NETWORK_ERROR": "idv2.digitalIdUpload.unknownDocumentTypeScreen.errorTitle",
+      "GENERIC": "idv2.digitalIdUpload.unknownDocumentTypeScreen.errorTitle"
+    }
+  },
+  {
+    "name": "DISABLE, ENABLE, ENABLE_FORMS",
+    "values": {
+      "DISABLE": 0,
+      "ENABLE": 1,
+      "ENABLE_FORMS": 2,
+      "ENABLE_STORAGE": 3
+    }
+  },
+  {
+    "name": "DISABLE, NONE, FREETEXT",
+    "values": {
+      "DISABLE": -1,
+      "NONE": 0,
+      "FREETEXT": 3,
+      "HIGHLIGHT": 9,
+      "STAMP": 13,
+      "INK": 15,
+      "POPUP": 16,
+      "SIGNATURE": 101,
+      "COMMENT": 102
+    }
+  },
+  {
+    "name": "DISPATCH_FRAME_NAME, DISPATCH_FRAME_CLASS, POPUP_BASE_OPTIONS",
+    "values": {
+      "DISPATCH_FRAME_NAME": "dispatch",
+      "DISPATCH_FRAME_CLASS": "braintree-dispatch-frame",
+      "POPUP_BASE_OPTIONS": "resizable,scrollbars",
+      "DEFAULT_POPUP_WIDTH": 450,
+      "DEFAULT_POPUP_HEIGHT": 535,
+      "POPUP_POLL_INTERVAL": 100,
+      "POPUP_CLOSE_TIMEOUT": 100
+    }
+  },
+  {
+    "name": "DOCUMENT_VISIBILITY_CHANGE_EVENT_DELAY, DEFAULT_PROCESS_RESULTS_DELAY, VENMO_APP_OR_MOBILE_AUTH_URL",
+    "values": {
+      "DOCUMENT_VISIBILITY_CHANGE_EVENT_DELAY": 500,
+      "DEFAULT_PROCESS_RESULTS_DELAY": 1000,
+      "VENMO_APP_OR_MOBILE_AUTH_URL": "https://venmo.com/go/checkout",
+      "VENMO_MOBILE_APP_AUTH_ONLY_URL": "https://venmo.com/braintree/checkout",
+      "VENMO_WEB_LOGIN_URL": "https://account.venmo.com/go/web"
+    }
+  },
+  {
+    "name": "DURATION, Y_VALUE, SHAKE_COUNT",
+    "values": {
+      "DURATION": 500,
+      "Y_VALUE": 22,
+      "SHAKE_COUNT": 10,
+      "SHAKE_INTENSITY": 2,
+      "FIRE_COUNT": 4,
+      "FIRE_MIN_INTENSITY": 0.6,
+      "FIRE_MAX_INTENSITY": 1
+    }
+  },
+  {
+    "name": "EMAIL_VERIFICATION, PHONE_VERIFICATION, GENERIC_CALL_TO_ACTION",
+    "values": {
+      "EMAIL_VERIFICATION": "email_verification",
+      "PHONE_VERIFICATION": "phone_verification",
+      "GENERIC_CALL_TO_ACTION": "generic_call_to_action",
+      "REFRESH_APP": "refresh_app",
+      "AGE_VERIFICATION": "age_verification",
+      "PARENTAL_CONSENT_CONNECTION": "parental_consent_connection",
+      "APP_STORE_PARENTAL_REVOCATION": "app_store_parental_revocation"
+    }
+  },
+  {
+    "name": "FACEBOOK_URL, INSTAGRAM_URL, YOUTUBE_URL",
+    "values": {
+      "FACEBOOK_URL": "https://www.facebook.com/discord/",
+      "INSTAGRAM_URL": "https://www.instagram.com/discord/",
+      "YOUTUBE_URL": "https://www.youtube.com/discord/",
+      "TIKTOK_URL": "https://www.tiktok.com/@discord"
+    }
+  },
+  {
+    "name": "FACE_OCCLUDED, LIVENESS, BRIGHTNESS",
+    "values": {
+      "FACE_OCCLUDED": "FACE_OCCLUDED",
+      "LIVENESS": "LIVENESS_ERROR",
+      "BRIGHTNESS": "BRIGHTNESS_ERROR",
+      "LENSES": "LENSES_ERROR",
+      "MASK": "MASK_ERROR",
+      "CLOSED_EYES": "CLOSED_EYES_ERROR",
+      "HEAD_COVER": "HEAD_COVER_ERROR",
+      "SERVER": "SERVER_ERROR",
+      "FACE_NOT_FOUND": "FACE_NOT_FOUND",
+      "MULTIPLE_FACES": "MULTIPLE_FACES",
+      "TOO_BLURRY": "TOO_BLURRY_ERROR",
+      "TOO_DARK": "TOO_DARK_ERROR",
+      "USER_IS_NOT_RECOGNIZED": "USER_IS_NOT_RECOGNIZED",
+      "SPOOF_ATTEMPT_DETECTED": "SPOOF_ATTEMPT_DETECTED",
+      "FACE_TOO_DARK": "FACE_TOO_DARK",
+      "LENSES_DETECTED": "LENSES_DETECTED",
+      "FACE_MASK_DETECTED": "FACE_MASK_DETECTED",
+      "CLOSED_EYES_DETECTED": "CLOSED_EYES_DETECTED",
+      "HEAD_COVER_DETECTED": "HEAD_COVER_DETECTED",
+      "FACE_CROPPING_FAILED": "FACE_CROPPING_FAILED",
+      "FACE_TOO_SMALL": "FACE_TOO_SMALL",
+      "FACE_TOO_BLURRY": "FACE_TOO_BLURRY",
+      "BAD_PHOTO_QUALITY": "BAD_PHOTO_QUALITY",
+      "PROCESSING_ERROR": "PROCESSING_ERROR",
+      "BAD_REQUEST": "BAD_REQUEST",
+      "NONEXISTENT_CUSTOMER": "NONEXISTENT_CUSTOMER",
+      "HINT_NOT_PROVIDED": "HINT_NOT_PROVIDED",
+      "SELFIE_IMAGE_LOW_QUALITY": "SELFIE_IMAGE_LOW_QUALITY",
+      "NO_MORE_ATTEMPTS": "NO_MORE_ATTEMPTS"
+    }
+  },
+  {
+    "name": "FOCUS, BLUR, EMPTY",
+    "values": {
+      "FOCUS": "focus",
+      "BLUR": "blur",
+      "EMPTY": "empty",
+      "NOT_EMPTY": "notEmpty",
+      "VALIDITY_CHANGE": "validityChange",
+      "CARD_TYPE_CHANGE": "cardTypeChange"
+    }
+  },
+  {
+    "name": "GIFT_INVENTORY_SETTINGS_BADGE, QUEST_BAR, QUEST_BAR_V2",
+    "values": {
+      "GIFT_INVENTORY_SETTINGS_BADGE": 1,
+      "QUEST_BAR": 2,
+      "QUEST_BAR_V2": 2,
+      "QUEST_BAR_MOBILE": 2,
+      "ACTIVITY_PANEL": 4,
+      "QUEST_LIVE_STREAM": 8
+    }
+  },
+  {
+    "name": "GUILD_FEED_REMOVED, PINNED, ACTIVE_CHANNELS_REMOVED",
+    "values": {
+      "GUILD_FEED_REMOVED": 1,
+      "PINNED": 2,
+      "ACTIVE_CHANNELS_REMOVED": 4,
+      "REQUIRE_TAG": 16,
+      "IS_SPAM": 32,
+      "IS_GUILD_RESOURCE_CHANNEL": 128,
+      "CLYDE_AI": 256,
+      "IS_SCHEDULED_FOR_DELETION": 512,
+      "IS_MEDIA_CHANNEL": 1024,
+      "SUMMARIES_DISABLED": 2048,
+      "IS_ROLE_SUBSCRIPTION_TEMPLATE_PREVIEW_CHANNEL": 8192,
+      "IS_BROADCASTING": 16384,
+      "HIDE_MEDIA_DOWNLOAD_OPTIONS": 32768,
+      "IS_JOIN_REQUEST_INTERVIEW_CHANNEL": 65536,
+      "OBFUSCATED": 131072,
+      "IS_MODERATOR_REPORT_CHANNEL": 524288,
+      "IS_SPOILER_CHANNEL": 2097152,
+      "IS_GAME_INVITES_CHANNEL": 4194304,
+      "HAS_ONLY_SYSTEM_MESSAGES": 8388608,
+      "UNLISTED": 67108864
+    }
+  },
+  {
+    "name": "H264, H265, VP8",
+    "values": {
+      "H264": 0,
+      "H265": 0,
+      "VP8": 0,
+      "VP9": 0,
+      "AV1": 0,
+      "UNKNOWN": 0
+    }
+  },
+  {
+    "name": "HALF_SECOND, SECOND, MINUTE",
+    "values": {
+      "HALF_SECOND": 500,
+      "SECOND": 1000,
+      "MINUTE": 60000,
+      "HOUR": 3600000,
+      "DAY": 86400000,
+      "WEEK": 604800000,
+      "DAYS_30": 2592000000
+    }
+  },
+  {
+    "name": "HANDSHAKE, FRAME, CLOSE",
+    "values": {
+      "HANDSHAKE": 0,
+      "FRAME": 1,
+      "CLOSE": 2,
+      "HELLO": 3
+    }
+  },
+  {
+    "name": "HANDSHAKE, FRAME, CLOSE",
+    "values": {
+      "HANDSHAKE": 0,
+      "FRAME": 1,
+      "CLOSE": 2,
+      "PING": 3,
+      "PONG": 4
+    }
+  },
+  {
+    "name": "HAS_INTERACTED, ALL_MESSAGES, ONLY_MENTIONS",
+    "values": {
+      "HAS_INTERACTED": 1,
+      "ALL_MESSAGES": 2,
+      "ONLY_MENTIONS": 4,
+      "NO_MESSAGES": 8
+    }
+  },
+  {
+    "name": "HINT_PURPLE, DARK_PURPLE, MODAL_GREY",
+    "values": {
+      "HINT_PURPLE": "#c9d2f0",
+      "DARK_PURPLE": "#697ec4",
+      "MODAL_GREY": "#EFEFF4",
+      "ORANGE": "#f57731",
+      "GUILDS_GREY": "#1e2124",
+      "ACCOUNT_GREY": "#282b30",
+      "CHAT_GREY": "#36393e",
+      "UNREAD_GREY": "#8a8e94",
+      "HIGHLIGHT_GREY": "#25282c",
+      "AVATAR_GREY": "#747F8C",
+      "WHITE2": "#f3f3f3",
+      "WHITE3": "#f0f0f0",
+      "WHITE7": "#dbdde1",
+      "WHITE8": "#cdcdcd",
+      "GREY1": "#99aab5",
+      "GREY2": "#87909c",
+      "GREY3": "#737f8d",
+      "GREY4": "#949494",
+      "GREY5": "#535559",
+      "GREY6": "#4f545c",
+      "GREY7": "#1c242b",
+      "GREY9": "#202226"
+    }
+  },
+  {
+    "name": "IDR, JPY, KRW",
+    "values": {
+      "IDR": 1,
+      "JPY": 1,
+      "KRW": 1,
+      "VND": 1,
+      "BYR": 1,
+      "CVE": 1,
+      "DJF": 1,
+      "GHC": 1,
+      "GNF": 1,
+      "KMF": 1,
+      "PYG": 1,
+      "RWF": 1,
+      "UGX": 1,
+      "VUV": 1,
+      "XAF": 1,
+      "XOF": 1,
+      "XPF": 1,
+      "MRO": 10,
+      "BHD": 1000,
+      "IQD": 1000,
+      "JOD": 1000,
+      "KWD": 1000,
+      "OMR": 1000,
+      "LYD": 1000,
+      "TND": 1000
+    }
+  },
+  {
+    "name": "KHR_BINARY_GLTF, KHR_DRACO_MESH_COMPRESSION, KHR_LIGHTS_PUNCTUAL",
+    "values": {
+      "KHR_BINARY_GLTF": "KHR_binary_glTF",
+      "KHR_DRACO_MESH_COMPRESSION": "KHR_draco_mesh_compression",
+      "KHR_LIGHTS_PUNCTUAL": "KHR_lights_punctual",
+      "KHR_MATERIALS_CLEARCOAT": "KHR_materials_clearcoat",
+      "KHR_MATERIALS_DISPERSION": "KHR_materials_dispersion",
+      "KHR_MATERIALS_IOR": "KHR_materials_ior",
+      "KHR_MATERIALS_SHEEN": "KHR_materials_sheen",
+      "KHR_MATERIALS_SPECULAR": "KHR_materials_specular",
+      "KHR_MATERIALS_TRANSMISSION": "KHR_materials_transmission",
+      "KHR_MATERIALS_IRIDESCENCE": "KHR_materials_iridescence",
+      "KHR_MATERIALS_ANISOTROPY": "KHR_materials_anisotropy",
+      "KHR_MATERIALS_UNLIT": "KHR_materials_unlit",
+      "KHR_MATERIALS_VOLUME": "KHR_materials_volume",
+      "KHR_TEXTURE_BASISU": "KHR_texture_basisu",
+      "KHR_TEXTURE_TRANSFORM": "KHR_texture_transform",
+      "KHR_MESH_QUANTIZATION": "KHR_mesh_quantization",
+      "KHR_MATERIALS_EMISSIVE_STRENGTH": "KHR_materials_emissive_strength",
+      "EXT_MATERIALS_BUMP": "EXT_materials_bump",
+      "EXT_TEXTURE_WEBP": "EXT_texture_webp",
+      "EXT_TEXTURE_AVIF": "EXT_texture_avif",
+      "EXT_MESHOPT_COMPRESSION": "EXT_meshopt_compression",
+      "EXT_MESH_GPU_INSTANCING": "EXT_mesh_gpu_instancing"
+    }
+  },
+  {
+    "name": "LEAGUE_OF_LEGENDS, VALORANT, PEAK",
+    "values": {
+      "LEAGUE_OF_LEGENDS": "1402418696126992445",
+      "VALORANT": "700136079562375258",
+      "PEAK": "1384276457596911676",
+      "REPO": "1344368447928401961",
+      "BALDURS_GATE_3": "1137125502985961543",
+      "MARVEL_RIVALS": "1314395942253756416",
+      "WORLD_OF_WARCRAFT": "356875762940379136",
+      "RUST": "1402418594532298837",
+      "BATTLEFIELD_6": "1402692356343599254",
+      "SILKSONG": "1413176957381771337"
+    }
+  },
+  {
+    "name": "MEDIA_ERR_*",
+    "values": {
+      "MEDIA_ERR_ABORTED": 1,
+      "MEDIA_ERR_NETWORK": 2,
+      "MEDIA_ERR_DECODE": 3,
+      "MEDIA_ERR_SRC_NOT_SUPPORTED": 4
+    }
+  },
+  {
+    "name": "MINUTE, HOUR, DAY",
+    "values": {
+      "MINUTE": 1,
+      "HOUR": 60,
+      "DAY": 1440,
+      "WEEK": 10080,
+      "DAYS_30": 43200
+    }
+  },
+  {
+    "name": "MINUTES_30, HOURS_1, HOURS_4",
+    "values": {
+      "MINUTES_30": 1800000,
+      "HOURS_1": 3600000,
+      "HOURS_4": 14400000,
+      "TODAY": "TODAY",
+      "DONT_CLEAR": "DONT_CLEAR"
+    }
+  },
+  {
+    "name": "MODE_*",
+    "values": {
+      "MODE_NUMBER": 1,
+      "MODE_ALPHA_NUM": 2,
+      "MODE_8BIT_BYTE": 4,
+      "MODE_KANJI": 8
+    }
+  },
+  {
+    "name": "NETWORK_EMPTY, NETWORK_IDLE, NETWORK_LOADING",
+    "values": {
+      "NETWORK_EMPTY": 0,
+      "NETWORK_IDLE": 1,
+      "NETWORK_LOADING": 2,
+      "NETWORK_NO_SOURCE": 3,
+      "HAVE_NOTHING": 0,
+      "HAVE_METADATA": 1,
+      "HAVE_CURRENT_DATA": 2,
+      "HAVE_FUTURE_DATA": 3,
+      "HAVE_ENOUGH_DATA": 4
+    }
+  },
+  {
+    "name": "NETWORK_ERROR, CANCEL, IMPLEMENTATION_ERROR",
+    "values": {
+      "NETWORK_ERROR": "NETWORK_ERROR",
+      "CANCEL": "CANCEL",
+      "IMPLEMENTATION_ERROR": "IMPLEMENTATION_ERROR",
+      "ERROR": "ERROR"
+    }
+  },
+  {
+    "name": "NEW_FORUM_THREADS_ON, NEW_FORUM_THREADS_OFF, OPT_IN_ENABLED",
+    "values": {
+      "NEW_FORUM_THREADS_ON": 16384,
+      "NEW_FORUM_THREADS_OFF": 8192,
+      "OPT_IN_ENABLED": 4096,
+      "FAVORITED": 2048,
+      "UNREADS_ALL_MESSAGES": 1024,
+      "UNREADS_ONLY_MENTIONS": 512
+    }
+  },
+  {
+    "name": "NOT_SET, NONE, SMALL",
+    "values": {
+      "NOT_SET": "",
+      "NONE": "0",
+      "SMALL": "7px 10px",
+      "MEDIUM": "10px"
+    }
+  },
+  {
+    "name": "OFF, ACTION_BAR, PICKER_CAROUSEL",
+    "values": {
+      "OFF": "off",
+      "ACTION_BAR": "action_bar",
+      "PICKER_CAROUSEL": "picker_carousel",
+      "QUICK_ACCESS_TAKEOVER": "quick_access_takeover"
+    }
+  },
+  {
+    "name": "OPEN_*",
+    "values": {
+      "JOIN_GUILD": "join_guild",
+      "OPEN_CONNECTION": "open_connection",
+      "OPEN_GUILD": "open_guild",
+      "OPEN_GAME": "open_game",
+      "OPEN_URI": "open_uri",
+      "OPEN_NUDGE": "open_nudge"
+    }
+  },
+  {
+    "name": "OPT_IN_CHANNELS_ON, OPT_IN_CHANNELS_OFF, UNREADS_ONLY_MENTIONS",
+    "values": {
+      "OPT_IN_CHANNELS_ON": 16384,
+      "OPT_IN_CHANNELS_OFF": 8192,
+      "UNREADS_ONLY_MENTIONS": 4096,
+      "UNREADS_ALL_MESSAGES": 2048
+    }
+  },
+  {
+    "name": "PATTERN000, PATTERN001, PATTERN010",
+    "values": {
+      "PATTERN000": 0,
+      "PATTERN001": 1,
+      "PATTERN010": 2,
+      "PATTERN011": 3,
+      "PATTERN100": 4,
+      "PATTERN101": 5,
+      "PATTERN110": 6,
+      "PATTERN111": 7
+    }
+  },
+  {
+    "name": "PLAYER_READY, VIEW_INIT, VIDEO_CHANGE",
+    "values": {
+      "PLAYER_READY": "playerready",
+      "VIEW_INIT": "viewinit",
+      "VIDEO_CHANGE": "videochange",
+      "PLAY": "play",
+      "PAUSE": "pause",
+      "PLAYING": "playing",
+      "TIME_UPDATE": "timeupdate",
+      "SEEKING": "seeking",
+      "SEEKED": "seeked",
+      "REBUFFER_START": "rebufferstart",
+      "REBUFFER_END": "rebufferend",
+      "ERROR": "error",
+      "ENDED": "ended",
+      "RENDITION_CHANGE": "renditionchange",
+      "ORIENTATION_CHANGE": "orientationchange",
+      "PLAYBACK_MODE_CHANGE": "playbackmodechange",
+      "AD_REQUEST": "adrequest",
+      "AD_RESPONSE": "adresponse",
+      "AD_BREAK_START": "adbreakstart",
+      "AD_PLAY": "adplay",
+      "AD_PLAYING": "adplaying",
+      "AD_PAUSE": "adpause",
+      "AD_FIRST_QUARTILE": "adfirstquartile",
+      "AD_MID_POINT": "admidpoint",
+      "AD_THIRD_QUARTILE": "adthirdquartile",
+      "AD_ENDED": "adended",
+      "AD_BREAK_END": "adbreakend",
+      "AD_ERROR": "aderror",
+      "REQUEST_COMPLETED": "requestcompleted",
+      "REQUEST_FAILED": "requestfailed",
+      "REQUEST_CANCELLED": "requestcanceled",
+      "HEARTBEAT": "hb",
+      "DESTROY": "destroy"
+    }
+  },
+  {
+    "name": "POINTS, LINES, LINE_LOOP",
+    "values": {
+      "POINTS": 0,
+      "LINES": 1,
+      "LINE_LOOP": 2,
+      "LINE_STRIP": 3,
+      "TRIANGLES": 4,
+      "TRIANGLE_STRIP": 5,
+      "TRIANGLE_FAN": 6
+    }
+  },
+  {
+    "name": "POSITION, NORMAL, TANGENT",
+    "values": {
+      "POSITION": "position",
+      "NORMAL": "normal",
+      "TANGENT": "tangent",
+      "TEXCOORD_0": "uv",
+      "TEXCOORD_1": "uv1",
+      "TEXCOORD_2": "uv2",
+      "TEXCOORD_3": "uv3",
+      "COLOR_0": "color",
+      "WEIGHTS_0": "skinWeight",
+      "JOINTS_0": "skinIndex"
+    }
+  },
+  {
+    "name": "PREREQ_LOADING, CONFIRM_AGE, VERIFYING",
+    "values": {
+      "PREREQ_LOADING": "PREREQ_LOADING",
+      "CONFIRM_AGE": "CONFIRM_AGE",
+      "VERIFYING": "VERIFYING",
+      "REQUEST": "REQUEST",
+      "SENT": "SENT",
+      "ERROR": "ERROR",
+      "INVALID_CODE": "INVALID_CODE",
+      "MUST_BE_ADULT": "MUST_BE_ADULT"
+    }
+  },
+  {
+    "name": "PRINT, MODIFY_CONTENTS, COPY",
+    "values": {
+      "PRINT": 4,
+      "MODIFY_CONTENTS": 8,
+      "COPY": 16,
+      "MODIFY_ANNOTATIONS": 32,
+      "FILL_INTERACTIVE_FORMS": 256,
+      "COPY_FOR_ACCESSIBILITY": 512,
+      "ASSEMBLE": 1024,
+      "PRINT_HIGH_QUALITY": 2048
+    }
+  },
+  {
+    "name": "PX_0, PX_4, PX_6",
+    "values": {
+      "PX_0": 0,
+      "PX_4": 4,
+      "PX_6": 6,
+      "PX_8": 8,
+      "PX_10": 10,
+      "PX_12": 12,
+      "PX_16": 16,
+      "PX_20": 20,
+      "PX_24": 24,
+      "PX_26": 26,
+      "PX_30": 30,
+      "PX_32": 32,
+      "PX_40": 40,
+      "PX_48": 48,
+      "PX_64": 64,
+      "PX_80": 80,
+      "PX_96": 96,
+      "PX_128": 128,
+      "PX_160": 160,
+      "PX_192": 192
+    }
+  },
+  {
+    "name": "PX_4, PX_8, PX_12",
+    "values": {
+      "PX_4": 4,
+      "PX_8": 8,
+      "PX_12": 12,
+      "PX_16": 16,
+      "PX_24": 24,
+      "PX_32": 32,
+      "PX_40": 40,
+      "PX_48": 48,
+      "PX_56": 56,
+      "PX_64": 64,
+      "PX_72": 72,
+      "PX_80": 80,
+      "PX_96": 96
+    }
+  },
+  {
+    "name": "RESIZE, CREATE, FREETEXT_SIZE",
+    "values": {
+      "RESIZE": 1,
+      "CREATE": 2,
+      "FREETEXT_SIZE": 11,
+      "FREETEXT_COLOR": 12,
+      "FREETEXT_OPACITY": 13,
+      "INK_COLOR": 21,
+      "INK_THICKNESS": 22,
+      "INK_OPACITY": 23,
+      "HIGHLIGHT_COLOR": 31,
+      "HIGHLIGHT_THICKNESS": 32,
+      "HIGHLIGHT_FREE": 33,
+      "HIGHLIGHT_SHOW_ALL": 34,
+      "DRAW_STEP": 41
+    }
+  },
+  {
+    "name": "SCALAR, VEC2, VEC3",
+    "values": {
+      "SCALAR": 1,
+      "VEC2": 2,
+      "VEC3": 3,
+      "VEC4": 4,
+      "MAT2": 4,
+      "MAT3": 9,
+      "MAT4": 16
+    }
+  },
+  {
+    "name": "SEARCH, RECENT, INSTALLED",
+    "values": {
+      "SEARCH": "search",
+      "RECENT": "recent",
+      "INSTALLED": "installed",
+      "ACTIVITIES": "activities",
+      "RECENT_APPS": "recent_apps",
+      "RECENT_COMMANDS": "recent_commands",
+      "NEW_TO_APPS": "new_to_apps",
+      "APPS_IN_THIS_SERVER": "apps_in_this_server"
+    }
+  },
+  {
+    "name": "SECOND, MINUTE, HOUR",
+    "values": {
+      "SECOND": 1,
+      "MINUTE": 60,
+      "HOUR": 3600,
+      "DAY": 86400,
+      "WEEK": 604800,
+      "DAYS_30": 2592000
+    }
+  },
+  {
+    "name": "SIZE_*",
+    "values": {
+      "SIZE_16": 16,
+      "SIZE_24": 24,
+      "SIZE_32": 32,
+      "SIZE_56": 56
+    }
+  },
+  {
+    "name": "SMOL, MINI, SMALLER",
+    "values": {
+      "SMOL": "Smol",
+      "MINI": "Mini",
+      "SMALLER": "Smaller",
+      "SMALL": "Small",
+      "MEDIUM": "Medium",
+      "LARGE": "Large",
+      "LARGER": "Larger",
+      "XLARGE": "XLarge"
+    }
+  },
+  {
+    "name": "SPACE_0, SPACE_4, SPACE_6",
+    "values": {
+      "SPACE_0": 0,
+      "SPACE_4": 4,
+      "SPACE_6": 6,
+      "SPACE_8": 8,
+      "SPACE_10": 10,
+      "SPACE_12": 12,
+      "SPACE_16": 16,
+      "SPACE_20": 20,
+      "SPACE_24": 24,
+      "SPACE_26": 26,
+      "SPACE_30": 30,
+      "SPACE_32": 32,
+      "SPACE_40": 40,
+      "SPACE_48": 48,
+      "SPACE_64": 64,
+      "SPACE_80": 80,
+      "SPACE_96": 96,
+      "SPACE_128": 128,
+      "SPACE_160": 160,
+      "SPACE_192": 192,
+      "SPACE_XXS": "var(--space-xxs)",
+      "SPACE_XS": "var(--space-xs)",
+      "SPACE_SM": "var(--space-sm)",
+      "SPACE_MD": "var(--space-md)",
+      "SPACE_LG": "var(--space-lg)",
+      "SPACE_XL": "var(--space-xl)",
+      "SPACE_XXL": "var(--space-xxl)",
+      "SIZE_0": 0,
+      "SIZE_4": 4,
+      "SIZE_8": 8,
+      "SIZE_12": 12,
+      "SIZE_16": 16,
+      "SIZE_20": 20,
+      "SIZE_24": 24,
+      "SIZE_32": 32,
+      "SIZE_48": 48,
+      "SIZE_64": 64,
+      "SIZE_80": 80,
+      "SIZE_96": 96,
+      "SIZE_128": 128,
+      "SIZE_160": 160,
+      "SIZE_192": 192,
+      "SIZE_XXS": "var(--size-xxs)",
+      "SIZE_XS": "var(--size-xs)",
+      "SIZE_SM": "var(--size-sm)",
+      "SIZE_MD": "var(--size-md)",
+      "SIZE_LG": "var(--size-lg)",
+      "SIZE_XL": "var(--size-xl)",
+      "SIZE_XXL": "var(--size-xxl)",
+      "BREAKPOINT_480": 480,
+      "BREAKPOINT_640": 640,
+      "BREAKPOINT_768": 768,
+      "BREAKPOINT_1024": 1024,
+      "BREAKPOINT_1280": 1280,
+      "BREAKPOINT_1536": 1536,
+      "BREAKPOINT_1800": 1800,
+      "BREAKPOINT_2500": 2500,
+      "BREAKPOINT_XXS": "var(--breakpoint-xxs)",
+      "BREAKPOINT_XS": "var(--breakpoint-xs)",
+      "BREAKPOINT_SM": "var(--breakpoint-sm)",
+      "BREAKPOINT_MD": "var(--breakpoint-md)",
+      "BREAKPOINT_LG": "var(--breakpoint-lg)",
+      "BREAKPOINT_XL": "var(--breakpoint-xl)",
+      "BREAKPOINT_XXL": "var(--breakpoint-xxl)",
+      "BREAKPOINT_MAX": "var(--breakpoint-max)"
+    }
+  },
+  {
+    "name": "SUPPRESS_*",
+    "values": {
+      "SUPPRESS_JOIN_NOTIFICATIONS": 1,
+      "SUPPRESS_PREMIUM_SUBSCRIPTIONS": 2,
+      "SUPPRESS_GUILD_REMINDER_NOTIFICATIONS": 4,
+      "SUPPRESS_JOIN_NOTIFICATION_REPLIES": 8,
+      "SUPPRESS_ROLE_SUBSCRIPTION_PURCHASE_NOTIFICATIONS": 16,
+      "SUPPRESS_ROLE_SUBSCRIPTION_PURCHASE_NOTIFICATION_REPLIES": 32,
+      "SUPPRESS_CHANNEL_PROMPT_DEADCHAT": 128,
+      "SUPPRESS_VOICE_SESSION_NOTIFICATIONS": 512,
+      "SUPPRESS_GAMING_LEADERBOARD_NOTIFICATIONS": 1024,
+      "SUPPRESS_GUILD_SPACE_WHITEBOARD_NOTIFICATIONS": 2048,
+      "SUPPRESS_GUILD_SPACE_MUSIC_NOTIFICATIONS": 4096
+    }
+  },
+  {
+    "name": "TEXT, LINK, FREETEXT",
+    "values": {
+      "TEXT": 1,
+      "LINK": 2,
+      "FREETEXT": 3,
+      "LINE": 4,
+      "SQUARE": 5,
+      "CIRCLE": 6,
+      "POLYGON": 7,
+      "POLYLINE": 8,
+      "HIGHLIGHT": 9,
+      "UNDERLINE": 10,
+      "SQUIGGLY": 11,
+      "STRIKEOUT": 12,
+      "STAMP": 13,
+      "CARET": 14,
+      "INK": 15,
+      "POPUP": 16,
+      "FILEATTACHMENT": 17,
+      "SOUND": 18,
+      "MOVIE": 19,
+      "WIDGET": 20,
+      "SCREEN": 21,
+      "PRINTERMARK": 22,
+      "TRAPNET": 23,
+      "WATERMARK": 24,
+      "THREED": 25,
+      "REDACT": 26
+    }
+  },
+  {
+    "name": "TWILIGHT, PLUM, FIRE",
+    "values": {
+      "TWILIGHT": 1,
+      "PLUM": 2,
+      "FIRE": 3,
+      "GOLD_DUST": 4,
+      "MOSS": 5,
+      "JADE": 6,
+      "OBSIDIAN": 7,
+      "OCEAN": 8,
+      "DENIM": 9,
+      "BLURPLE": 10
+    }
+  },
+  {
+    "name": "UPDATE_USERS, USER_RESULTS, QUERY_SET",
+    "values": {
+      "UPDATE_USERS": "UPDATE_USERS",
+      "USER_RESULTS": "USER_RESULTS",
+      "QUERY_SET": "QUERY_SET",
+      "QUERY_CLEAR": "QUERY_CLEAR",
+      "REQUEST_DEBUG_STATE": "REQUEST_DEBUG_STATE",
+      "DEBUG_STATE": "DEBUG_STATE"
+    }
+  },
+  {
+    "name": "UPGRADE, CANCEL, UNVERIFIED",
+    "values": {
+      "UPGRADE": "imageUpgrade",
+      "CANCEL": "imageCancel",
+      "UNVERIFIED": "imageUnverified",
+      "UNCLAIMED": "imageUnclaimed",
+      "GRANDFATHERED": "imageCancel"
+    }
+  },
+  {
+    "name": "UPLOAD_ERROR, CLASSIFICATION_FAILED, LOW_SHARPNESS",
+    "values": {
+      "UPLOAD_ERROR": "UPLOAD_ERROR",
+      "CLASSIFICATION_FAILED": "CLASSIFICATION_FAILED",
+      "LOW_SHARPNESS": "LOW_SHARPNESS",
+      "GLARE_DETECTED": "GLARE_DETECTED",
+      "WRONG_DOCUMENT_SIDE": "WRONG_DOCUMENT_SIDE",
+      "ID_TYPE_UNACCEPTABLE": "ID_TYPE_UNACCEPTABLE",
+      "READABILITY_ISSUE": "READABILITY_ISSUE",
+      "RETRY_EXHAUSTED_CONTINUE_TO_BACK": "RETRY_EXHAUSTED_CONTINUE_TO_BACK",
+      "RETRY_EXHAUSTED_SKIP_BACK": "RETRY_EXHAUSTED_SKIP_BACK",
+      "NO_MORE_TRIES": "NO_MORE_TRIES",
+      "UNEXPECTED_ERROR": "UNEXPECTED_ERROR",
+      "NO_TOKEN": "NO_TOKEN",
+      "PERMISSION_DENIED": "PERMISSION_DENIED",
+      "USER_CANCELLED": "USER_CANCELLED",
+      "SERVER": "SERVER_ERROR"
+    }
+  },
+  {
+    "name": "UPLOAD_ERROR, CLASSIFICATION_FAILED, LOW_SHARPNESS",
+    "values": {
+      "UPLOAD_ERROR": "idv2.capture.processing.errors.upload.subtitle",
+      "CLASSIFICATION_FAILED": "idv2.capture.processing.errors.classification.subtitle",
+      "LOW_SHARPNESS": "idv2.capture.processing.errors.sharpness.subtitle",
+      "GLARE_DETECTED": "idv2.capture.processing.errors.glare.subtitle",
+      "WRONG_DOCUMENT_SIDE": "idv2.capture.processing.errors.wrongSide.front.subtitle",
+      "ID_TYPE_UNACCEPTABLE": "idv2.capture.processing.errors.unacceptable.subtitle",
+      "READABILITY_ISSUE": "idv2.capture.processing.errors.readability.subtitle",
+      "RETRY_EXHAUSTED_CONTINUE_TO_BACK": "idv2.capture.processing.errors.default.subtitle",
+      "RETRY_EXHAUSTED_SKIP_BACK": "idv2.capture.processing.errors.default.subtitle",
+      "NO_MORE_TRIES": "idv2.capture.processing.errors.default.subtitle",
+      "UNEXPECTED_ERROR": "idv2.capture.processing.errors.default.subtitle",
+      "NO_TOKEN": "idv2.capture.processing.errors.default.subtitle",
+      "PERMISSION_DENIED": "idv2.capture.processing.errors.default.subtitle",
+      "USER_CANCELLED": "idv2.capture.processing.errors.default.subtitle",
+      "SERVER_ERROR": "idv2.capture.processing.errors.default.subtitle"
+    }
+  },
+  {
+    "name": "UPLOAD_ERROR, CLASSIFICATION_FAILED, LOW_SHARPNESS",
+    "values": {
+      "UPLOAD_ERROR": "idv2.capture.processing.errors.upload.title",
+      "CLASSIFICATION_FAILED": "idv2.capture.processing.errors.classification.title",
+      "LOW_SHARPNESS": "idv2.capture.processing.errors.sharpness.title",
+      "GLARE_DETECTED": "idv2.capture.processing.errors.glare.title",
+      "WRONG_DOCUMENT_SIDE": "idv2.capture.processing.errors.wrongSide.title",
+      "ID_TYPE_UNACCEPTABLE": "idv2.capture.processing.errors.unacceptable.title",
+      "READABILITY_ISSUE": "idv2.capture.processing.errors.readability.title",
+      "RETRY_EXHAUSTED_CONTINUE_TO_BACK": "idv2.capture.processing.errors.default.title",
+      "RETRY_EXHAUSTED_SKIP_BACK": "idv2.capture.processing.errors.default.title",
+      "NO_MORE_TRIES": "idv2.capture.processing.errors.default.title",
+      "UNEXPECTED_ERROR": "idv2.capture.processing.errors.default.title",
+      "NO_TOKEN": "idv2.capture.processing.errors.default.title",
+      "PERMISSION_DENIED": "idv2.capture.processing.errors.default.title",
+      "USER_CANCELLED": "idv2.capture.processing.errors.default.title",
+      "SERVER_ERROR": "idv2.capture.processing.errors.default.title"
+    }
+  },
+  {
+    "name": "VISA, MASTERCARD, AMERICAN_EXPRESS",
+    "values": {
+      "VISA": "visa",
+      "MASTERCARD": "mastercard",
+      "AMERICAN_EXPRESS": "american-express",
+      "DINERS_CLUB": "diners-club",
+      "DISCOVER": "discover",
+      "JCB": "jcb",
+      "UNIONPAY": "unionpay",
+      "MAESTRO": "maestro",
+      "ELO": "elo",
+      "MIR": "mir",
+      "HIPER": "hiper",
+      "HIPERCARD": "hipercard"
+    }
+  },
+  {
+    "name": "VISA, MASTERCARD, DISCOVER",
+    "values": {
+      "VISA": "Visa",
+      "MASTERCARD": "MasterCard",
+      "DISCOVER": "Discover",
+      "AMERICAN_EXPRESS": "American Express"
+    }
+  },
+  {
+    "name": "VISA, MASTERCARD, DISCOVER",
+    "values": {
+      "VISA": "visa",
+      "MASTERCARD": "master",
+      "DISCOVER": "discover",
+      "AMERICAN_EXPRESS": "amex",
+      "DINERS": "diners",
+      "INTERNATIONAL_MAESTRO": "maestro",
+      "JCB": "jcb"
+    }
+  },
+  {
+    "name": "VISA, MASTERCARD, DISCOVER",
+    "values": {
+      "VISA": "visa",
+      "MASTERCARD": "mastercard",
+      "DISCOVER": "discover",
+      "AMERICAN_EXPRESS": "amex",
+      "INTERNATIONAL_MAESTRO": "maestro",
+      "ELO": "elo"
+    }
+  },
+  {
+    "name": "WRONG_DOCUMENT_SIDE, GLARE_DETECTED, LOW_SHARPNESS",
+    "values": {
+      "WRONG_DOCUMENT_SIDE": "wrongSide",
+      "GLARE_DETECTED": "glare",
+      "LOW_SHARPNESS": "blur",
+      "READABILITY_ISSUE": "notReadable",
+      "ID_TYPE_UNACCEPTABLE": "notAccepted",
+      "CLASSIFICATION_FAILED": "notAccepted",
+      "RETRY_EXHAUSTED_CONTINUE_TO_BACK": "failedExhausted",
+      "RETRY_EXHAUSTED_SKIP_BACK": "failedExhausted",
+      "NO_MORE_TRIES": "failedExhausted",
+      "NO_TOKEN": "noConnection",
+      "SERVER_ERROR": "noConnection",
+      "UPLOAD_ERROR": "failed",
+      "UNEXPECTED_ERROR": "failed",
+      "PERMISSION_DENIED": "failed",
+      "USER_CANCELLED": "failed"
+    }
+  },
+  {
+    "name": "XSMALL, SMALL, MEDIUM",
+    "values": {
+      "XSMALL": 0.8,
+      "SMALL": 1,
+      "MEDIUM": 2,
+      "LARGE": 4
+    }
+  },
+  {
+    "name": "Y_DURATION, Y_VALUE, Y_VALUE_MODIFIER",
+    "values": {
+      "Y_DURATION": 1500,
+      "Y_VALUE": -5,
+      "Y_VALUE_MODIFIER": -1,
+      "FIRE_COUNT": 10,
+      "FIRE_MIN_INTENSITY_FALLING": 0.8,
+      "FIRE_MAX_INTENSITY_FALLING": 1,
+      "FIRE_MIN_INTENSITY_RISING": 1,
+      "FIRE_MAX_INTENSITY_RISING": 1.2
+    }
+  },
+  {
+    "name": "Z_NO_FLUSH, Z_PARTIAL_FLUSH, Z_SYNC_FLUSH",
+    "values": {
+      "Z_NO_FLUSH": 0,
+      "Z_PARTIAL_FLUSH": 1,
+      "Z_SYNC_FLUSH": 2,
+      "Z_FULL_FLUSH": 3,
+      "Z_FINISH": 4,
+      "Z_BLOCK": 5,
+      "Z_TREES": 6,
+      "Z_OK": 0,
+      "Z_STREAM_END": 1,
+      "Z_NEED_DICT": 2,
+      "Z_ERRNO": -1,
+      "Z_STREAM_ERROR": -2,
+      "Z_DATA_ERROR": -3,
+      "Z_BUF_ERROR": -5,
+      "Z_NO_COMPRESSION": 0,
+      "Z_BEST_SPEED": 1,
+      "Z_BEST_COMPRESSION": 9,
+      "Z_DEFAULT_COMPRESSION": -1,
+      "Z_FILTERED": 1,
+      "Z_HUFFMAN_ONLY": 2,
+      "Z_RLE": 3,
+      "Z_FIXED": 4,
+      "Z_DEFAULT_STRATEGY": 0,
+      "Z_BINARY": 0,
+      "Z_TEXT": 1,
+      "Z_UNKNOWN": 2,
+      "Z_DEFLATED": 8
+    }
+  }
+]

@@ -1,0 +1,51 @@
+{
+  "id": "2026-07-premium-referral-incentives",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "referralRewardType": null,
+    "useAltReferralCardArt": false
+  },
+  "variants": [
+    {
+      "id": 0,
+      "label": "",
+      "config": {
+        "referralRewardType": null,
+        "useAltReferralCardArt": false
+      }
+    },
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "referralRewardType": "orbs",
+        "useAltReferralCardArt": false
+      }
+    },
+    {
+      "id": 2,
+      "label": "",
+      "config": {
+        "referralRewardType": "discount",
+        "useAltReferralCardArt": false
+      }
+    },
+    {
+      "id": 3,
+      "label": "",
+      "config": {
+        "referralRewardType": "orbs",
+        "useAltReferralCardArt": true
+      }
+    },
+    {
+      "id": 4,
+      "label": "",
+      "config": {
+        "referralRewardType": "discount",
+        "useAltReferralCardArt": true
+      }
+    }
+  ]
+}

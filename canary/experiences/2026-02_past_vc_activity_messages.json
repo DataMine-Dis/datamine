@@ -1,0 +1,17 @@
+{
+  "id": "2026-02_past_vc_activity_messages",
+  "scope": "guild",
+  "name": "Past VC Activity Messages",
+  "defaults": {
+    "enabled": false
+  },
+  "variants": [
+    {
+      "id": 1,
+      "label": "Show past VC activity messages in system channel",
+      "config": {
+        "enabled": true
+      }
+    }
+  ]
+}

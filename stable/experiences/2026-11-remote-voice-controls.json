@@ -1,0 +1,35 @@
+{
+  "id": "2026-11-remote-voice-controls",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "enabled": false,
+    "remoteControls": false
+  },
+  "variants": [
+    {
+      "id": 0,
+      "label": "",
+      "config": {
+        "enabled": false,
+        "remoteControls": false
+      }
+    },
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "enabled": true,
+        "remoteControls": false
+      }
+    },
+    {
+      "id": 2,
+      "label": "",
+      "config": {
+        "enabled": true,
+        "remoteControls": true
+      }
+    }
+  ]
+}

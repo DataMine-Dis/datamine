@@ -1,0 +1,17 @@
+{
+  "id": "2026-04_voice_call_trigger_point",
+  "scope": "guild",
+  "name": "Voice Call Trigger Point Experiment",
+  "defaults": {
+    "enabled": false
+  },
+  "variants": [
+    {
+      "id": 1,
+      "label": "Treatment",
+      "config": {
+        "enabled": true
+      }
+    }
+  ]
+}

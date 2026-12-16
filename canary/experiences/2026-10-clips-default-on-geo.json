@@ -1,0 +1,17 @@
+{
+  "id": "2026-10-clips-default-on-geo",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "allowDefaultOn": false
+  },
+  "variants": [
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "allowDefaultOn": true
+      }
+    }
+  ]
+}

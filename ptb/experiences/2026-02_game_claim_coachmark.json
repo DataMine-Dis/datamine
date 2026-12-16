@@ -1,0 +1,17 @@
+{
+  "id": "2026-02_game_claim_coachmark",
+  "scope": "guild",
+  "name": "Game Claim Coachmark",
+  "defaults": {
+    "enabled": false
+  },
+  "variants": [
+    {
+      "id": 1,
+      "label": "Enable Game Claim Coachmark",
+      "config": {
+        "enabled": true
+      }
+    }
+  ]
+}

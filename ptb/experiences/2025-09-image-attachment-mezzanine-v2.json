@@ -1,0 +1,33 @@
+{
+  "id": "2025-09-image-attachment-mezzanine-v2",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "enabled": false
+  },
+  "variants": [
+    {
+      "id": 0,
+      "label": "",
+      "config": {
+        "enabled": false
+      }
+    },
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "enabled": true,
+        "maxFileSizeBytes": 524288
+      }
+    },
+    {
+      "id": 2,
+      "label": "",
+      "config": {
+        "enabled": true,
+        "maxFileSizeBytes": 262144
+      }
+    }
+  ]
+}

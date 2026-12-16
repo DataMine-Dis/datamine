@@ -1,0 +1,19 @@
+{
+  "id": "2026-06-upscale-small-captured-frames",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "minCaptureWidth": 0,
+    "minCaptureHeight": 0
+  },
+  "variants": [
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "minCaptureWidth": 130,
+        "minCaptureHeight": 130
+      }
+    }
+  ]
+}

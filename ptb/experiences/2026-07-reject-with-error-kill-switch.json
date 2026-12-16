@@ -1,0 +1,17 @@
+{
+  "id": "2026-07-reject-with-error-kill-switch",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "migrationKilled": false
+  },
+  "variants": [
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "migrationKilled": true
+      }
+    }
+  ]
+}

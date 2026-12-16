@@ -1,0 +1,17 @@
+{
+  "id": "2026-05-distributed-clips",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "enableDistributedClips": false
+  },
+  "variants": [
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "enableDistributedClips": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "2026-08-automontage",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "enableAutomontage": false
+  },
+  "variants": [
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "enableAutomontage": true
+      }
+    }
+  ]
+}

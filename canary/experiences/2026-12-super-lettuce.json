@@ -1,0 +1,24 @@
+{
+  "id": "2026-12-super-lettuce",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "tc": null
+  },
+  "variants": [
+    {
+      "id": 0,
+      "label": "",
+      "config": {
+        "tc": null
+      }
+    },
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "tc": "sl-v1"
+      }
+    }
+  ]
+}

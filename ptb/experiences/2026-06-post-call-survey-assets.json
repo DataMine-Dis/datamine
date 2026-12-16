@@ -1,0 +1,24 @@
+{
+  "id": "2026-06-post-call-survey-assets",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "surveyEmojiKind": "face"
+  },
+  "variants": [
+    {
+      "id": 0,
+      "label": "",
+      "config": {
+        "surveyEmojiKind": "face"
+      }
+    },
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "surveyEmojiKind": "face-refresh"
+      }
+    }
+  ]
+}

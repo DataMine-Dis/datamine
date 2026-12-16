@@ -1,0 +1,17 @@
+{
+  "id": "2026-06-game-invites-channel",
+  "scope": "guild",
+  "name": "",
+  "defaults": {
+    "enabled": false
+  },
+  "variants": [
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "enabled": true
+      }
+    }
+  ]
+}

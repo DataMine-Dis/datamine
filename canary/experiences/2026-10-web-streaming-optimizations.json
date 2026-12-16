@@ -1,0 +1,66 @@
+{
+  "id": "2026-10-web-streaming-optimizations",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "degradationPreference": "default",
+    "motionContentHint": false,
+    "cpuFallback": false
+  },
+  "variants": [
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "degradationPreference": "maintain-framerate",
+        "motionContentHint": false,
+        "cpuFallback": false
+      }
+    },
+    {
+      "id": 2,
+      "label": "",
+      "config": {
+        "degradationPreference": "default",
+        "motionContentHint": true,
+        "cpuFallback": false
+      }
+    },
+    {
+      "id": 3,
+      "label": "",
+      "config": {
+        "degradationPreference": "maintain-framerate",
+        "motionContentHint": true,
+        "cpuFallback": false
+      }
+    },
+    {
+      "id": 4,
+      "label": "",
+      "config": {
+        "degradationPreference": "balanced",
+        "motionContentHint": false,
+        "cpuFallback": false
+      }
+    },
+    {
+      "id": 5,
+      "label": "",
+      "config": {
+        "degradationPreference": "maintain-resolution",
+        "motionContentHint": true,
+        "cpuFallback": false
+      }
+    },
+    {
+      "id": 6,
+      "label": "",
+      "config": {
+        "degradationPreference": "maintain-resolution",
+        "motionContentHint": true,
+        "cpuFallback": true
+      }
+    }
+  ]
+}

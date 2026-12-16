@@ -1,0 +1,19 @@
+{
+  "id": "2026-11-payment-element-accordion-layout",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "accordionLayout": false,
+    "compactAppearance": false
+  },
+  "variants": [
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "accordionLayout": true,
+        "compactAppearance": true
+      }
+    }
+  ]
+}

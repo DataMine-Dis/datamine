@@ -1,0 +1,32 @@
+{
+  "id": "2026-09-agc2-mobile",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "agc2Enabled": false,
+    "noiseCancellationDuringProcessing": false,
+    "vadKrispActivationThreshold": 0.5
+  },
+  "variants": [
+    {
+      "id": 1,
+      "label": "",
+      "config": "?"
+    },
+    {
+      "id": 2,
+      "label": "",
+      "config": "?"
+    },
+    {
+      "id": 3,
+      "label": "",
+      "config": "?"
+    },
+    {
+      "id": 4,
+      "label": "",
+      "config": "?"
+    }
+  ]
+}

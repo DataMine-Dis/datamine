@@ -1,0 +1,31 @@
+{
+  "id": "2026-09-silp-desktop-app-upsell",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "label": null
+  },
+  "variants": [
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "label": "download_discord_app"
+      }
+    },
+    {
+      "id": 2,
+      "label": "",
+      "config": {
+        "label": "download_app"
+      }
+    },
+    {
+      "id": 3,
+      "label": "",
+      "config": {
+        "label": "get_discord"
+      }
+    }
+  ]
+}

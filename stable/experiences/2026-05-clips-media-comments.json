@@ -1,0 +1,17 @@
+{
+  "id": "2026-05-clips-media-comments",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "enableMediaComments": false
+  },
+  "variants": [
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "enableMediaComments": true
+      }
+    }
+  ]
+}

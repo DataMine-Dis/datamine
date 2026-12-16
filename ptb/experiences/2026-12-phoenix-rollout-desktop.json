@@ -1,0 +1,31 @@
+{
+  "id": "2026-12-phoenix-rollout-desktop",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "forcedClient": null
+  },
+  "variants": [
+    {
+      "id": 0,
+      "label": "",
+      "config": {
+        "forcedClient": null
+      }
+    },
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "forcedClient": "phoenix"
+      }
+    },
+    {
+      "id": 2,
+      "label": "",
+      "config": {
+        "forcedClient": "legacy"
+      }
+    }
+  ]
+}

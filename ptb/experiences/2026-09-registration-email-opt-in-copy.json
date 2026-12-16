@@ -1,0 +1,17 @@
+{
+  "id": "2026-09-registration-email-opt-in-copy",
+  "scope": "installation",
+  "name": "",
+  "defaults": {
+    "trackingCopy": false
+  },
+  "variants": [
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "trackingCopy": true
+      }
+    }
+  ]
+}

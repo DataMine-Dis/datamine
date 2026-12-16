@@ -1,0 +1,84 @@
+{
+  "id": "2026-08-audio-fidelity",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "capSampleRate": false,
+    "capChannelCount": false,
+    "condition": "none"
+  },
+  "variants": [
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "capSampleRate": true,
+        "capChannelCount": false,
+        "condition": "krisp"
+      }
+    },
+    {
+      "id": 2,
+      "label": "",
+      "config": {
+        "capSampleRate": true,
+        "capChannelCount": false,
+        "condition": "noiseSuppression"
+      }
+    },
+    {
+      "id": 3,
+      "label": "",
+      "config": {
+        "capSampleRate": true,
+        "capChannelCount": false,
+        "condition": "echoCancellation"
+      }
+    },
+    {
+      "id": 4,
+      "label": "",
+      "config": {
+        "capSampleRate": true,
+        "capChannelCount": false,
+        "condition": "any"
+      }
+    },
+    {
+      "id": 5,
+      "label": "",
+      "config": {
+        "capSampleRate": true,
+        "capChannelCount": true,
+        "condition": "krisp"
+      }
+    },
+    {
+      "id": 6,
+      "label": "",
+      "config": {
+        "capSampleRate": true,
+        "capChannelCount": true,
+        "condition": "noiseSuppression"
+      }
+    },
+    {
+      "id": 7,
+      "label": "",
+      "config": {
+        "capSampleRate": true,
+        "capChannelCount": true,
+        "condition": "echoCancellation"
+      }
+    },
+    {
+      "id": 8,
+      "label": "",
+      "config": {
+        "capSampleRate": true,
+        "capChannelCount": true,
+        "condition": "any"
+      }
+    }
+  ]
+}

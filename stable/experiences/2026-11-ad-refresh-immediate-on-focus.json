@@ -1,0 +1,80 @@
+{
+  "id": "2026-11-ad-refresh-immediate-on-focus",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "enabled": false
+  },
+  "variants": [
+    {
+      "id": 0,
+      "label": "",
+      "config": {
+        "enabled": false
+      }
+    },
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "enabled": false
+      }
+    },
+    {
+      "id": 2,
+      "label": "",
+      "config": {
+        "enabled": true
+      }
+    },
+    {
+      "id": 3,
+      "label": "",
+      "config": {
+        "enabled": true
+      }
+    },
+    {
+      "id": 4,
+      "label": "",
+      "config": {
+        "enabled": true
+      }
+    },
+    {
+      "id": 5,
+      "label": "",
+      "config": {
+        "enabled": true
+      }
+    },
+    {
+      "id": 6,
+      "label": "",
+      "config": {
+        "enabled": true
+      }
+    },
+    {
+      "id": 7,
+      "label": "",
+      "config": {
+        "enabled": true
+      }
+    },
+    {
+      "id": 8,
+      "label": "",
+      "config": {
+        "enabled": true
+      }
+    },
+    {
+      "id": 9,
+      "label": "",
+      "config": {
+        "enabled": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "2026-04_guild_verification_role",
+  "scope": "guild",
+  "name": "Guild Verification Role",
+  "defaults": {
+    "enabled": false
+  },
+  "variants": [
+    {
+      "id": 1,
+      "label": "Enable verification role setting",
+      "config": {
+        "enabled": true
+      }
+    }
+  ]
+}

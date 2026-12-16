@@ -1,0 +1,24 @@
+{
+  "id": "2026-11-game-exit-promo-bloons",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "enabled": true
+  },
+  "variants": [
+    {
+      "id": 0,
+      "label": "",
+      "config": {
+        "enabled": true
+      }
+    },
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "enabled": false
+      }
+    }
+  ]
+}

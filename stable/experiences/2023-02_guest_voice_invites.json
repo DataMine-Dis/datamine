@@ -1,0 +1,17 @@
+{
+  "id": "2023-02_guest_voice_invites",
+  "scope": "guild",
+  "name": "Guest Voice Invites",
+  "defaults": {
+    "enabled": false
+  },
+  "variants": [
+    {
+      "id": 1,
+      "label": "Allow creation of guest voice invites",
+      "config": {
+        "enabled": true
+      }
+    }
+  ]
+}

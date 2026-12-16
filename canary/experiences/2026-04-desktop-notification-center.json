@@ -1,0 +1,39 @@
+{
+  "id": "2026-04-desktop-notification-center",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "notificationCenterVariant": null,
+    "entrypoint": null,
+    "filterStyle": null
+  },
+  "variants": [
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "notificationCenterVariant": "popout",
+        "entrypoint": "title-bar-left",
+        "filterStyle": "dropdown"
+      }
+    },
+    {
+      "id": 2,
+      "label": "",
+      "config": {
+        "notificationCenterVariant": "popout",
+        "entrypoint": "server-rail-top",
+        "filterStyle": "dropdown"
+      }
+    },
+    {
+      "id": 3,
+      "label": "",
+      "config": {
+        "notificationCenterVariant": "sidebar",
+        "entrypoint": "server-rail-top",
+        "filterStyle": "dropdown"
+      }
+    }
+  ]
+}

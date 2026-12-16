@@ -1,0 +1,35 @@
+{
+  "id": "2026-07-quest-home-default-banner-removal",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "showDefaultBanner": true,
+    "showHeroPlaceholder": true
+  },
+  "variants": [
+    {
+      "id": 0,
+      "label": "",
+      "config": {
+        "showDefaultBanner": true,
+        "showHeroPlaceholder": true
+      }
+    },
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "showDefaultBanner": false,
+        "showHeroPlaceholder": true
+      }
+    },
+    {
+      "id": 2,
+      "label": "",
+      "config": {
+        "showDefaultBanner": false,
+        "showHeroPlaceholder": false
+      }
+    }
+  ]
+}

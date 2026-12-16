@@ -1,0 +1,24 @@
+{
+  "id": "2026-02-longer-group-dm-invites",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "inviteMaxAgeSeconds": 86400
+  },
+  "variants": [
+    {
+      "id": 0,
+      "label": "",
+      "config": {
+        "inviteMaxAgeSeconds": 86400
+      }
+    },
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "inviteMaxAgeSeconds": 2419200
+      }
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "2026-11-nitro-default-sounds",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "placement": "off"
+  },
+  "variants": [
+    {
+      "id": 0,
+      "label": "",
+      "config": {
+        "placement": "off"
+      }
+    },
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "placement": "action_bar"
+      }
+    },
+    {
+      "id": 2,
+      "label": "",
+      "config": {
+        "placement": "picker_carousel"
+      }
+    },
+    {
+      "id": 3,
+      "label": "",
+      "config": {
+        "placement": "quick_access_takeover"
+      }
+    }
+  ]
+}

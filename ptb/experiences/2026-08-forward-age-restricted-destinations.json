@@ -1,0 +1,17 @@
+{
+  "id": "2026-08-forward-age-restricted-destinations",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "disableAgeRestrictedDestinations": false
+  },
+  "variants": [
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "disableAgeRestrictedDestinations": true
+      }
+    }
+  ]
+}

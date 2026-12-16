@@ -1,0 +1,48 @@
+{
+  "id": "2026-12-steam-friend-matching-desktop",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "enabled": false,
+    "entrypoint": "tile",
+    "rowStyle": "default"
+  },
+  "variants": [
+    {
+      "id": 0,
+      "label": "",
+      "config": {
+        "enabled": false,
+        "entrypoint": "tile",
+        "rowStyle": "default"
+      }
+    },
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "enabled": true,
+        "entrypoint": "tile",
+        "rowStyle": "default"
+      }
+    },
+    {
+      "id": 2,
+      "label": "",
+      "config": {
+        "enabled": true,
+        "entrypoint": "tile",
+        "rowStyle": "stacked"
+      }
+    },
+    {
+      "id": 3,
+      "label": "",
+      "config": {
+        "enabled": true,
+        "entrypoint": "inline_card",
+        "rowStyle": "default"
+      }
+    }
+  ]
+}

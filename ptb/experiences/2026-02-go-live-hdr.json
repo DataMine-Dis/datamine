@@ -1,0 +1,24 @@
+{
+  "id": "2026-02-go-live-hdr",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "hdrCaptureMode": "never"
+  },
+  "variants": [
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "hdrCaptureMode": "always"
+      }
+    },
+    {
+      "id": 2,
+      "label": "",
+      "config": {
+        "hdrCaptureMode": "permittedDevicesOnly"
+      }
+    }
+  ]
+}

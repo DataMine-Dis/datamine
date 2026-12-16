@@ -1,0 +1,24 @@
+{
+  "id": "2026-11-build-a-bear-images",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "canSaveImages": false
+  },
+  "variants": [
+    {
+      "id": 0,
+      "label": "",
+      "config": {
+        "canSaveImages": false
+      }
+    },
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "canSaveImages": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "2022-11_default_disable_mass_mention",
+  "scope": "guild",
+  "name": "Disable mass mentions for communities by default",
+  "defaults": {
+    "enabled": false
+  },
+  "variants": [
+    {
+      "id": 1,
+      "label": "Enabled",
+      "config": {
+        "enabled": true
+      }
+    }
+  ]
+}

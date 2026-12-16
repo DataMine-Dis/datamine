@@ -1,0 +1,24 @@
+{
+  "id": "2026-10-desktop-tti-perf",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "legacyOverlayWorker": false
+  },
+  "variants": [
+    {
+      "id": 0,
+      "label": "",
+      "config": {
+        "legacyOverlayWorker": false
+      }
+    },
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "legacyOverlayWorker": true
+      }
+    }
+  ]
+}

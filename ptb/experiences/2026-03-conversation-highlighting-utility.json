@@ -1,0 +1,24 @@
+{
+  "id": "2026-03-conversation-highlighting-utility",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "enabled": false
+  },
+  "variants": [
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "enabled": false
+      }
+    },
+    {
+      "id": 2,
+      "label": "",
+      "config": {
+        "enabled": true
+      }
+    }
+  ]
+}

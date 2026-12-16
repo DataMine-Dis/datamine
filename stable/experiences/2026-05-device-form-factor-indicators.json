@@ -1,0 +1,17 @@
+{
+  "id": "2026-05-device-form-factor-indicators",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "showDeviceFormFactorIndicators": false
+  },
+  "variants": [
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "showDeviceFormFactorIndicators": true
+      }
+    }
+  ]
+}

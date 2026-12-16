@@ -1,0 +1,17 @@
+{
+  "id": "2026-02-friends-list",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "hasFriendList": false
+  },
+  "variants": [
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "hasFriendList": true
+      }
+    }
+  ]
+}

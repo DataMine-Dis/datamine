@@ -1,0 +1,38 @@
+{
+  "id": "2026-10-windows-playout-buffer-duration",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "windowsOutputBufferDurationMs": null
+  },
+  "variants": [
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "windowsOutputBufferDurationMs": 30
+      }
+    },
+    {
+      "id": 2,
+      "label": "",
+      "config": {
+        "windowsOutputBufferDurationMs": 40
+      }
+    },
+    {
+      "id": 3,
+      "label": "",
+      "config": {
+        "windowsOutputBufferDurationMs": 50
+      }
+    },
+    {
+      "id": 4,
+      "label": "",
+      "config": {
+        "windowsOutputBufferDurationMs": 60
+      }
+    }
+  ]
+}

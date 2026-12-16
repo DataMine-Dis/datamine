@@ -1,0 +1,17 @@
+{
+  "id": "2026-09-request-to-stream-new-entry-point",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "showReminderPanel": false
+  },
+  "variants": [
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "showReminderPanel": true
+      }
+    }
+  ]
+}

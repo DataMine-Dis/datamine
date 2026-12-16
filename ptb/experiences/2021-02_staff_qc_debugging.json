@@ -1,0 +1,17 @@
+{
+  "id": "2021-02_staff_qc_debugging",
+  "scope": "user",
+  "name": "Display QS scores in results. Not a real experiment",
+  "defaults": {
+    "showScores": false
+  },
+  "variants": [
+    {
+      "id": 1,
+      "label": "Show scores in QS results",
+      "config": {
+        "showScores": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "2026-11-shop-promotion-expiry-refetch",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "enabled": false,
+    "maxJitterMs": 0
+  },
+  "variants": [
+    {
+      "id": 0,
+      "label": "",
+      "config": {
+        "enabled": false,
+        "maxJitterMs": 0
+      }
+    },
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "enabled": true,
+        "maxJitterMs": 30000
+      }
+    },
+    {
+      "id": 2,
+      "label": "",
+      "config": {
+        "enabled": true,
+        "maxJitterMs": 45000
+      }
+    },
+    {
+      "id": 3,
+      "label": "",
+      "config": {
+        "enabled": true,
+        "maxJitterMs": 60000
+      }
+    }
+  ]
+}

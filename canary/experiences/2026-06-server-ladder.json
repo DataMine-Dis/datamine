@@ -1,0 +1,19 @@
+{
+  "id": "2026-06-server-ladder",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "bitrate": 9000000,
+    "enabled": false
+  },
+  "variants": [
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "bitrate": 3500000,
+        "enabled": true
+      }
+    }
+  ]
+}

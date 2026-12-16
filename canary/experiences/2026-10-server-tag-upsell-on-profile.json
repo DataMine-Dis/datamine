@@ -1,0 +1,27 @@
+{
+  "id": "2026-10-server-tag-upsell-on-profile",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "enabled": false,
+    "ignoreSubscriptionPlatform": false
+  },
+  "variants": [
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "enabled": true,
+        "ignoreSubscriptionPlatform": false
+      }
+    },
+    {
+      "id": 2,
+      "label": "",
+      "config": {
+        "enabled": true,
+        "ignoreSubscriptionPlatform": true
+      }
+    }
+  ]
+}

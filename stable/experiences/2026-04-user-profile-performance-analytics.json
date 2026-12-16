@@ -1,0 +1,24 @@
+{
+  "id": "2026-04-user-profile-performance-analytics",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "performanceAnalyticsEnabled": false
+  },
+  "variants": [
+    {
+      "id": 0,
+      "label": "",
+      "config": {
+        "performanceAnalyticsEnabled": false
+      }
+    },
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "performanceAnalyticsEnabled": true
+      }
+    }
+  ]
+}

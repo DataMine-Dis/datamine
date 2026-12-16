@@ -1,0 +1,34 @@
+{
+  "id": "2025-08-voice-user-affinity",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "enabled": false
+  },
+  "variants": [
+    {
+      "id": 0,
+      "label": "",
+      "config": {
+        "enabled": false,
+        "sortType": null
+      }
+    },
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "enabled": true,
+        "sortType": "vc_probability"
+      }
+    },
+    {
+      "id": 2,
+      "label": "",
+      "config": {
+        "enabled": true,
+        "sortType": "communication_probability"
+      }
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "2026-09-try-display-name-style",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "placement": "off"
+  },
+  "variants": [
+    {
+      "id": 0,
+      "label": "",
+      "config": {
+        "placement": "off"
+      }
+    },
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "placement": "top_level_menu_item"
+      }
+    },
+    {
+      "id": 2,
+      "label": "",
+      "config": {
+        "placement": "submenu"
+      }
+    }
+  ]
+}

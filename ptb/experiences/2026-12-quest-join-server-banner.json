@@ -1,0 +1,24 @@
+{
+  "id": "2026-12-quest-join-server-banner",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "showBanner": false
+  },
+  "variants": [
+    {
+      "id": 0,
+      "label": "",
+      "config": {
+        "showBanner": false
+      }
+    },
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "showBanner": true
+      }
+    }
+  ]
+}

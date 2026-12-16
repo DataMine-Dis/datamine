@@ -1,0 +1,19 @@
+{
+  "id": "2026-03-content-inventory-memberlist-and-ranker",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "enabled": true,
+    "impressionCappingEnabled": true
+  },
+  "variants": [
+    {
+      "id": 0,
+      "label": "",
+      "config": {
+        "enabled": false,
+        "impressionCappingEnabled": false
+      }
+    }
+  ]
+}

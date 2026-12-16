@@ -1,0 +1,27 @@
+{
+  "id": "2026-09-voice-connect-feedback",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "rtcConnectionJoinSounds": false,
+    "showSelfConnectingUI": false
+  },
+  "variants": [
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "rtcConnectionJoinSounds": true,
+        "showSelfConnectingUI": false
+      }
+    },
+    {
+      "id": 2,
+      "label": "",
+      "config": {
+        "rtcConnectionJoinSounds": true,
+        "showSelfConnectingUI": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "id": "2026-06-quest-home-layout-visual-tweaks",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "enabled": false,
+    "variant": 0
+  },
+  "variants": [
+    {
+      "id": 0,
+      "label": "",
+      "config": {
+        "enabled": false,
+        "variant": 0
+      }
+    },
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "enabled": true,
+        "variant": 1
+      }
+    },
+    {
+      "id": 2,
+      "label": "",
+      "config": {
+        "enabled": true,
+        "variant": 2
+      }
+    },
+    {
+      "id": 3,
+      "label": "",
+      "config": {
+        "enabled": true,
+        "variant": 3
+      }
+    },
+    {
+      "id": 4,
+      "label": "",
+      "config": {
+        "enabled": true,
+        "variant": 4
+      }
+    }
+  ]
+}

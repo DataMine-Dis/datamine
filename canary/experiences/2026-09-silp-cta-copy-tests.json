@@ -1,0 +1,31 @@
+{
+  "id": "2026-09-silp-cta-copy-tests",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "variant": null
+  },
+  "variants": [
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "variant": "clarity"
+      }
+    },
+    {
+      "id": 2,
+      "label": "",
+      "config": {
+        "variant": "clarity_softer"
+      }
+    },
+    {
+      "id": 3,
+      "label": "",
+      "config": {
+        "variant": "low_commitment"
+      }
+    }
+  ]
+}

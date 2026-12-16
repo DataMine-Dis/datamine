@@ -1,0 +1,17 @@
+{
+  "id": "2021-12_inferno_spam_redaction",
+  "scope": "user",
+  "name": "Inferno Spam Redaction",
+  "defaults": {
+    "enabled": false
+  },
+  "variants": [
+    {
+      "id": 1,
+      "label": "Allow guild channel messages from spammers to be collapsed",
+      "config": {
+        "enabled": true
+      }
+    }
+  ]
+}

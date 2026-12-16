@@ -1,0 +1,17 @@
+{
+  "id": "2026-06-web-translate-dom-guard",
+  "scope": "installation",
+  "name": "",
+  "defaults": {
+    "enabled": true
+  },
+  "variants": [
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "enabled": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "2026-10-contextual-referrals-user-dm-sidebar",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "showEmbed": false
+  },
+  "variants": [
+    {
+      "id": 0,
+      "label": "",
+      "config": {
+        "showEmbed": false
+      }
+    },
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "showEmbed": true
+      }
+    }
+  ]
+}

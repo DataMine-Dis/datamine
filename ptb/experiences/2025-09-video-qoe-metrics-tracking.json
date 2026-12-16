@@ -1,0 +1,24 @@
+{
+  "id": "2025-09-video-qoe-metrics-tracking",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "externalAnalyticsEnabled": false
+  },
+  "variants": [
+    {
+      "id": 0,
+      "label": "",
+      "config": {
+        "externalAnalyticsEnabled": false
+      }
+    },
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "externalAnalyticsEnabled": true
+      }
+    }
+  ]
+}
