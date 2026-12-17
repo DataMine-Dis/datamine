@@ -5,7 +5,6 @@
   "qvx9E4": "Gifted {count}x",
   "0MB2C6": "Gifting Badge",
   "XTX3OO": "Give {count, plural, one {# gift} other {# gifts}} to unlock the {nextTier} badge next!",
-  "0N8fCf": "Oh hey, generous. You've sent enough gifts to earn a profile badge that levels up the more you give.",
   "QxRA6w": "Oh hey, generous. You've sent {giftCount, plural, one {# gift} other {# gifts}}, earning you a profile badge that levels up the more you give.",
   "DZnomS": "Send a Gift",
   "g86YiI": "Send a gift",
@@ -23,6 +22,7 @@
   "4Yp0mI": "Your badge progresses as you gift. Exceptions include when a gift is refunded or when fraud is detected.",
   "DDQMlx": "Your community is lucky to have you! You provide and give all the goodies. Keep the generosity up. We see you.",
   "roVAey": "Your Gifting Badge",
+  "QsbVMM": "{count, plural, one {# gift} other {# gifts}}",
   "iIpfQe": "{count}/{threshold, plural, one {# gift} other {# gifts}}",
   "0+xfd9": "{giftsRemaining, plural, one {# gift} other {# gifts}} away from the {nextTier} Badge!",
   "bwyQt8": "{tierName} Badge"

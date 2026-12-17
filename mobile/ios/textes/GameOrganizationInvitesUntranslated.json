@@ -21,6 +21,7 @@
   "sXbaMb": "Something went wrong",
   "8TGo9L": "Try again once a spot opens up.",
   "txHfjn": "Upon accepting the invite, {username} will automatically join the guild's linked server if not already a member. Your invite expires in {days} days.",
+  "yKyx41": "Your invite expires in {days, plural, one {# day} other {# days}}.",
   "i3axsB": "You’re in!",
   "VuENGl": "{count}/{max}",
   "NyR+6P": "{displayNoun, select, ALLIANCE {Add some friends so that you can invite them to this alliance!} CLAN {Add some friends so that you can invite them to this clan!} other {Add some friends so that you can invite them to this guild!}}",
