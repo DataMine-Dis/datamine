@@ -1,6 +1,7 @@
 {
   "9dS734": "Checkpoint QA",
   "j5X4PU": "Compact Assets",
+  "X1JWCe": "Hard resets your character and progress in the Checkpoint flow. Does not modify your stats. Used for QA only.",
   "FbmMyu": "No Character",
   "yLZjcu": "Open Checkpoint",
   "kPBZ5M": "Open Checkpoint (Fake Data)",
@@ -8,8 +9,6 @@
   "58TARv": "Open Checkpoint (Unavailable)",
   "BYW9oX": "Open Checkpoint (Zero Stats)",
   "r0B3ck": "Options",
-  "Q9JHSs": "Reset Character",
-  "WM19oT": "Reset Character + Progress",
-  "HYMZmZ": "Reset Progress",
+  "2DL3aX": "Reset Checkpoint",
   "kXGgZf": "Settings"
 }
