@@ -1,3 +1,12 @@
 {
+  "XBOX_APP_FOR_MOBILE": "Xbox app for mobile",
+  "XBOX_APP_REQUIRED_SUBHEADER": "Grab your headset and controller! The Xbox mobile app is required for audio on console.",
+  "XBOX_APP_STEP_ONE": "Have the mobile Xbox app installed",
+  "XBOX_APP_STEP_TWO": "Scan the QR code to join!",
+  "XBOX_DETAILS_TITLE_WAITING": "You'll be redirected to the official Xbox sign in page. Log in and click “accept.”",
+  "XBOX_REMOTE_CONNECTED": "Connected on **Xbox**",
+  "XBOX_REMOTE_CONNECTED_RAW": "Connected on Xbox",
+  "XBOX_TRANSFERRING_ELLIPSIS": "Transferring to Xbox…",
+  "XDG_MENU_PREFIX": ".local/share",
   "XDG_RUNTIME_DIR": "TMPDIR"
 }
