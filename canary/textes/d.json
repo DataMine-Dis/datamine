@@ -683,6 +683,7 @@
   "+sXN3T": "Discord can filter out some messages that contain spam. These messages go to your Spam inbox.",
   "kWnQIJ": "Discord can filter out some messages that contain spam. These messages go to your spam inbox.",
   "Pa62Es": "Discord can't display message formatting on this browser or device.",
+  "SW6Qfb": "Discord can't use the microphone on {deviceName}. Allow microphone access on that device to unmute.",
   "IfQUx+": "Discord cannot launch this game for you because you've lost entitlement to it. This can be for a variety of reasons, such as a lapsed Nitro subscription, a refund, or if the game has been removed from the Discord store. Please see this help article for more information or support.",
   "MM/7qx": "Discord cannot launch {applicationName} for you because you've lost entitlement to it. This can be for a variety of reasons, such as a lapsed Nitro subscription, a refund, or if {applicationName} has been removed from the Discord store. Please see this help article for more information or support.",
   "V41CAD": "Discord couldn't load its message display engine. Check your connection and reload Discord.",
