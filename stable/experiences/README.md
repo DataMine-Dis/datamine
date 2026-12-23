@@ -14,6 +14,7 @@
 | [2026-12-phoenix-rollout-desktop](2026-12-phoenix-rollout-desktop.json) |  | Utilisateur | 3 |
 | [2026-12-phoenix-nitro-marketing](2026-12-phoenix-nitro-marketing.json) |  | Utilisateur | 1 |
 | [2026-12-mega-lettuce](2026-12-mega-lettuce.json) |  | Utilisateur | 11 |
+| [2026-12-mana-global-banner-promotion](2026-12-mana-global-banner-promotion.json) |  | Utilisateur | 3 |
 | [2026-12-holiday-gift-card-marketing](2026-12-holiday-gift-card-marketing.json) |  | Utilisateur | 1 |
 | [2026-12-gift-nitro-expiration-winback](2026-12-gift-nitro-expiration-winback.json) |  | Utilisateur | 2 |
 | [2026-12-game-shop-layout-system](2026-12-game-shop-layout-system.json) |  | Utilisateur | 2 |
@@ -71,7 +72,6 @@
 | [2026-11-nitro-trials-brand-refresh](2026-11-nitro-trials-brand-refresh.json) |  | Utilisateur | 2 |
 | [2026-11-nitro-default-sounds](2026-11-nitro-default-sounds.json) |  | Utilisateur | 4 |
 | [2026-11-media-picture-in-picture](2026-11-media-picture-in-picture.json) |  | Utilisateur | 1 |
-| [2026-11-mana-global-banner](2026-11-mana-global-banner.json) |  | Utilisateur | 2 |
 | [2026-11-iar-guild-reporting-desktop](2026-11-iar-guild-reporting-desktop.json) |  | Utilisateur | 2 |
 | [2026-11-holiday-ringtone](2026-11-holiday-ringtone.json) |  | Utilisateur | 2 |
 | [2026-11-gifting-post-purchase-modal](2026-11-gifting-post-purchase-modal.json) |  | Utilisateur | 1 |
