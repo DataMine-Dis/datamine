@@ -17,7 +17,7 @@ Ce que Discord ajoute, change ou retire, build par build. Tout est écrit par le
 | [PTB](ptb) | La version bêta, entre Canary et Stable |  |
 | [Stable](stable) | La version que tout le monde utilise |  |
 | [Phoenix](phoenix) | La nouvelle appli de bureau, encore en test |  |
-| [Appli de bureau](appli) | Les versions, les modules et les fonctions de l'appli | [Appli PTB 1.0.237](appli/ptb/versions/2026-12/1.0.237.md) |
+| [Appli de bureau](appli) | Les versions, les modules et les fonctions de l'appli | [Appli Stable 1.0.177](appli/stable/versions/2026-12/1.0.177.md) |
 | [Mobile](mobile) | Les versions, les textes et les images d'iOS et d'Android | [Android 359.20](mobile/android/versions/2026-12/359.20.md) |
 | [Jeux](jeux) | Les jeux que Discord reconnaît quand ils sont lancés |  |
 | [Récaps](recaps) | Le bilan de chaque semaine, de chaque mois et de chaque année |  |
