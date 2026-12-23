@@ -5,6 +5,7 @@ Ce que Discord ajoute, change ou retire, build par build. Tout est écrit par le
 ## Dernières nouveautés
 
 <p>
+<a href="ptb/builds/2026-12/700817.md"><img src="ptb/builds/2026-12/images/700817.gif" alt="PTB 700817" width="49%"></a>
 <a href="jeux/ajouts/2026-12/2026-12-23-0511.md"><img src="jeux/ajouts/2026-12/images/2026-12-23-0511.gif" alt="67 jeux ajoutés" width="49%"></a>
 <a href="mobile/android/versions/2026-12/359.20.md"><img src="mobile/android/versions/2026-12/images/359.20.gif" alt="Android 359.20" width="49%"></a>
 <a href="mobile/ios/versions/2026-12/359.0.md"><img src="mobile/ios/versions/2026-12/images/359.0.gif" alt="iOS 359.0" width="49%"></a>
@@ -15,7 +16,7 @@ Ce que Discord ajoute, change ou retire, build par build. Tout est écrit par le
 | Dossier | Contenu | Dernière page |
 | --- | --- | --- |
 | [Canary](canary) | La version de test, mise à jour plusieurs fois par jour |  |
-| [PTB](ptb) | La version bêta, entre Canary et Stable |  |
+| [PTB](ptb) | La version bêta, entre Canary et Stable | [PTB 700817](ptb/builds/2026-12/700817.md) |
 | [Stable](stable) | La version que tout le monde utilise |  |
 | [Phoenix](phoenix) | La nouvelle appli de bureau, encore en test |  |
 | [Appli de bureau](appli) | Les versions, les modules et les fonctions de l'appli | [Appli Stable 1.0.177](appli/stable/versions/2026-12/1.0.177.md) |

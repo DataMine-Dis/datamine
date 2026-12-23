@@ -2,6 +2,14 @@
 
 La version bêta, entre Canary et Stable.
 
+## Dernières pages
+
+| Page | Date | Ce qui change |
+| --- | --- | --- |
+| [PTB 700817](builds/2026-12/700817.md) | 23 décembre 2026 à 17:06 | 1 expérience ajoutée, 1 retirée |
+
+Tous les mois : [décembre 2026](builds/2026-12)
+
 ## Données
 
 | Fichier | Contenu |
@@ -11,4 +19,4 @@ La version bêta, entre Canary et Stable.
 | [routes.json](routes.json) | 992 routes |
 | [enumerations.json](enumerations.json) | 78 énumérations |
 | [images.txt](images.txt) | 4 655 images |
-| [builds.csv](builds.csv) | 61 builds vus, même ceux où rien ne change |
+| [builds.csv](builds.csv) | 62 builds vus, même ceux où rien ne change |

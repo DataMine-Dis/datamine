@@ -1,0 +1,35 @@
+{
+  "id": "2026-12-mana-global-banner-promotion",
+  "scope": "user",
+  "name": "",
+  "defaults": {
+    "enabled": false,
+    "primaryActionVariant": "expressive"
+  },
+  "variants": [
+    {
+      "id": 0,
+      "label": "",
+      "config": {
+        "enabled": false,
+        "primaryActionVariant": "expressive"
+      }
+    },
+    {
+      "id": 1,
+      "label": "",
+      "config": {
+        "enabled": true,
+        "primaryActionVariant": "overlay-primary"
+      }
+    },
+    {
+      "id": 2,
+      "label": "",
+      "config": {
+        "enabled": true,
+        "primaryActionVariant": "expressive"
+      }
+    }
+  ]
+}
