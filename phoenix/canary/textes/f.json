@@ -201,6 +201,7 @@
   "FRIEND_IS_ONLINE_NOTIFICATIONS": "Friends Online",
   "FRIEND_ONLINE_NOTIFICATIONS_TITLE": "Friends come online",
   "FRIEND_REQUEST_ACCEPT_CONFIRMATION_MODAL_BODY": "This may be someone you don't know. You don't share any mutual friends or small mutual servers with them.",
+  "FRIEND_REQUEST_ACCEPT_CONFIRMATION_MODAL_HEADER": "Accept friend request?",
   "FRIEND_REQUEST_ACCEPTED_A11Y_ANNOUNCEMENT": "{username} has accepted your friend request",
   "FRIEND_REQUEST_CATEGORY_TITLE": "Friend Request Permissions",
   "FRIEND_REQUEST_FAILED_HEADER": "Friend request failed",
@@ -212,6 +213,8 @@
   "FRIEND_REQUEST_REQUIRES_EMAIL_VALIDATION_BUTTON": "Enter the verification zone.",
   "FRIEND_REQUEST_REQUIRES_EMAIL_VALIDATION_HEADER": "HOLD UP JUST A SEC.",
   "FRIEND_REQUESTS": "Friend Requests",
+  "FRIEND_REQUESTS_OTHER_MODAL_DESCRIPTION": "These requests are from accounts you've ignored, or that appear to be spam",
+  "FRIEND_REQUESTS_OTHER_MODAL_TITLE": "Other requests",
   "FRIEND_REQUESTS_WITH_COUNT": "{count, plural, one {Friend Request — #} other {Friend Requests — #}}",
   "FRIENDS_COLUMN_NAME": "Name"
 }

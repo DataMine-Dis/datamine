@@ -30,6 +30,7 @@
   "LINKED_GAME_ORGANIZATION_SELECT_GAME": "Select game",
   "LINKED_GAME_ORGANIZATION_WHAT_YOU_GET": "What you’ll get",
   "LINKED_LOBBY_STOP_SYNCING_ALERT_TITLE": "Remove Channel Link",
+  "LINKED_LOBBY_UNLINK_CHANNEL": "Unlink Channel",
   "LOCAL_MUTED": "Muted by you",
   "LOCAL_PUSH_NOTIFICATION_GUILD_VERIFICATION_BODY": "You can now talk in this server. Thanks for waiting!",
   "LOCAL_PUSH_NOTIFICATION_SCREENSHARE_NOT_SUPPORTED": "This application may not support screensharing.",

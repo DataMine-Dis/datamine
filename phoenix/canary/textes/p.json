@@ -126,6 +126,8 @@
   "PREMIUM_GUILD_USER_FEATURE_PROFILE_BADGE": "A shiny user profile badge that changes over time",
   "PREMIUM_GUILD_USER_FEATURE_SPECIAL_ROLE": "Special role only available to those who give a Boost",
   "PREMIUM_MARKETING_FEATURE_CUSTOM_APP_ICONS_TITLE": "Custom App Icons",
+  "PREMIUM_NOT_CLAIMED": "Claim your account first",
+  "PREMIUM_NOT_VERIFIED": "Verify your email first",
   "PREMIUM_NOT_VERIFIED_BODY": "Hey friend! If you want to make purchases, you’ll need to verify your email first.",
   "PREMIUM_PENDING_PLAN_CHANGE_CANCEL_BUTTON": "Cancel Plan Change",
   "PREMIUM_PENDING_PLAN_CHANGE_CANCEL_HEADER": "Cancel Subscription Plan Change",
