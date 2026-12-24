@@ -23,6 +23,7 @@
   "UPLOAD_AREA_INVALID_FILE_TYPE_TITLE": "Invalid file type",
   "UPLOAD_AREA_TOO_LARGE_HELP": "Max file size is {maxSize} please.",
   "UPLOAD_AREA_TOO_LARGE_HELP_PREMIUM_TIER_0_BETA": "Max file size is {maxSize} (Beta).",
+  "UPLOAD_AREA_UPLOAD_FAILED_TITLE": "Upload Failed",
   "UPLOAD_DEBUG_LOG_FAILURE": "Something went wrong and we were unable to upload your debug files. Please try again.",
   "UPLOAD_DEBUG_LOG_SUCCESS": "Success! Your debug logs have been uploaded to Discord Support.",
   "UPLOAD_DEBUG_LOG_SUCCESS_HEADER": "Upload Successful",

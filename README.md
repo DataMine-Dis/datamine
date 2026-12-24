@@ -7,8 +7,8 @@ Ce que Discord ajoute, change ou retire, build par build. Tout est écrit par le
 <p>
 <a href="phoenix/canary/builds/2026-12/102249.md"><img src="phoenix/canary/builds/2026-12/images/102249.gif" alt="Phoenix Canary 102249" width="49%"></a>
 <a href="recaps/semaines/2026-s52.md"><img src="recaps/semaines/images/2026-s52.gif" alt="Récap - Du 21 au 27 décembre" width="49%"></a>
+<a href="phoenix/ptb/builds/2026-12/102199.md"><img src="phoenix/ptb/builds/2026-12/images/102199.gif" alt="Phoenix PTB 102199" width="49%"></a>
 <a href="phoenix/canary/builds/2026-12/102198.md"><img src="phoenix/canary/builds/2026-12/images/102198.gif" alt="Phoenix Canary 102198" width="49%"></a>
-<a href="phoenix/canary/builds/2026-12/102196.md"><img src="phoenix/canary/builds/2026-12/images/102196.gif" alt="Phoenix Canary 102196" width="49%"></a>
 </p>
 
 ## Les dossiers

@@ -26,7 +26,6 @@
   "GAME_FRIEND": "Game Friend",
   "GAME_FRIEND_DM_SETTING_TITLE": "Allow friends from games to send direct messages and invites",
   "GAME_FRIEND_REQUEST_FAILED_HEADER": "Game Friend request failed",
-  "GAME_INVITE_CREATE_POST_DESCRIPTION_PLACEHOLDER": "Let players know what you're looking for",
   "GAME_INVITES_LAUNCH_GAME": "Launch Game",
   "GAME_LAUNCH_FAILED_LAUNCH_TARGET_NOT_FOUND": "Failed to launch game. Game executable was not found.",
   "GAME_LIBRARY_LAST_PLAYED_DAYS": "{time, plural, one {yesterday} other {# days ago}}",
