@@ -21,7 +21,7 @@ Ce que Discord ajoute, change ou retire, build par build. Tout est écrit par le
 | [Phoenix](phoenix) | La nouvelle appli de bureau, encore en test | [Phoenix Canary 102196](phoenix/canary/builds/2026-12/102196.md) |
 | [Appli de bureau](appli) | Les versions, les modules et les fonctions de l'appli | [Appli Stable 1.0.177](appli/stable/versions/2026-12/1.0.177.md) |
 | [Mobile](mobile) | Les versions, les textes et les images d'iOS et d'Android | [Android 359.20](mobile/android/versions/2026-12/359.20.md) |
-| [Jeux](jeux) | Les jeux que Discord reconnaît quand ils sont lancés | [67 jeux ajoutés](jeux/ajouts/2026-12/2026-12-23-0511.md) |
+| [Jeux](jeux) | Les jeux que Discord reconnaît quand ils sont lancés | [11 jeux ajoutés](jeux/ajouts/2026-12/2026-12-24-0502.md) |
 | [Récaps](recaps) | Le bilan de chaque semaine, de chaque mois et de chaque année |  |
 
 Une page par version où quelque chose change. À côté, les textes, les expériences et les routes au complet, en JSON.
