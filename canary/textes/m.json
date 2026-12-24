@@ -1542,6 +1542,7 @@
   "XSbQZZ": "{minutes, plural, one {# minute} other {# minutes}} left",
   "lW/66D": "{minutes, plural, one {# minute} other {# minutes}} {seconds, plural, one {# second} other {# seconds}}",
   "9GBidO": "{minutes, plural, one {# minute} other {# minutes}}, {seconds, plural, one {# second} other {# seconds}}",
+  "N3QD6W": "{minutes, plural, one {Checked # min ago} other {Checked # mins ago}}",
   "GqQ/Y9": "{minutes} {minutes, plural, one {minute} other {minutes}} ago",
   "odmpbP": "{minutes}M",
   "5AjG8l": "{minutes}m",

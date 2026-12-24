@@ -738,6 +738,7 @@
   "Y1OsON": "{hours, plural, one {# hour} other {# hours}} {minutes, plural, one {# minute} other {# minutes}}",
   "Y3YbJP": "{hours, plural, one {# hour} other {# hours}}*",
   "8qlkqW": "{hours, plural, one {# hour} other {# hours}}, {minutes, plural, one {# minute} other {# minutes}}, {seconds, plural, one {# second} other {# seconds}}",
+  "KctnEC": "{hours, plural, one {Checked # hr ago} other {Checked # hrs ago}}",
   "RZY+tX": "{hours} hour Marathon",
   "c5zfWZ": "{hours} {hours, plural, one {hour} other {hours}} ago",
   "hFDcmZ": "{hours} {hours, plural, one {hr} other {hrs}}",
