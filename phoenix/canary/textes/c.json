@@ -616,6 +616,8 @@
   "CONJURE_NOTHING_TO_PUBLISH": "Nothing to Add Yet",
   "CONJURE_NOTHING_TO_PUBLISH_BODY": "Describe your idea and try your app first",
   "CONJURE_OVERLAY_GAMES_PROMPT": "This overlay only runs in these games:",
+  "CONJURE_OVERLAY_SETTINGS_SECTION_PERSONAL": "Your Overlay Widgets",
+  "CONJURE_OVERLAY_SETTINGS_SECTION_SERVER": "Server Overlay Widgets",
   "CONJURE_PAGES_SHOW_ALL": "Show All",
   "CONJURE_PATCH_NOTE_DISMISS": "Dismiss",
   "CONJURE_PATCH_NOTE_TITLE": "Patch Note",

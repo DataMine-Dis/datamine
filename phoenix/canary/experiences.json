@@ -23,6 +23,7 @@
   "2026-12-mana-global-banner-promotion": [0,1,2],
   "2026-12-labs-test": [1],
   "2026-12-krisp-bf16-sgemv": [0,1],
+  "2026-12-ios-skip-image-paste-check": [0,1],
   "2026-12-ios-platform-aec-only": [0,1],
   "2026-12-holiday-gift-card-marketing": [1],
   "2026-12-gift-nitro-expiration-winback": [0,1],
