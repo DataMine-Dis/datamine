@@ -31,6 +31,7 @@
   "DESKTOP_CAMERA_CAUSE_SERVICE_ERROR": "the camera driver failed",
   "DESKTOP_CAMERA_COULD_NOT_START": "Your camera couldn't be started",
   "DESKTOP_CAMERA_STOPPED": "Your camera stopped",
+  "DESKTOP_CHECKOUT_SUBSCRIPTION_CHANGED": "Your subscription changed while checkout was open. Open checkout again to see your current plan.",
   "DESKTOP_CJK_FONT": "Noto Sans CJK JP",
   "DESKTOP_DEVTOOLS_ANALYTICS_PROPERTY_FILTER": "Filter properties",
   "DESKTOP_DEVTOOLS_ANALYTICS_SEARCH": "Search by event name",
