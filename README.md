@@ -6,9 +6,9 @@ Ce que Discord ajoute, change ou retire, build par build. Tout est écrit par le
 
 <p>
 <a href="phoenix/canary/builds/2026-12/102249.md"><img src="phoenix/canary/builds/2026-12/images/102249.gif" alt="Phoenix Canary 102249" width="49%"></a>
+<a href="recaps/semaines/2026-s52.md"><img src="recaps/semaines/images/2026-s52.gif" alt="Récap - Du 21 au 27 décembre" width="49%"></a>
 <a href="phoenix/canary/builds/2026-12/102198.md"><img src="phoenix/canary/builds/2026-12/images/102198.gif" alt="Phoenix Canary 102198" width="49%"></a>
 <a href="phoenix/canary/builds/2026-12/102196.md"><img src="phoenix/canary/builds/2026-12/images/102196.gif" alt="Phoenix Canary 102196" width="49%"></a>
-<a href="phoenix/canary/builds/2026-12/102191.md"><img src="phoenix/canary/builds/2026-12/images/102191.gif" alt="Phoenix Canary 102191" width="49%"></a>
 </p>
 
 ## Les dossiers
@@ -22,7 +22,7 @@ Ce que Discord ajoute, change ou retire, build par build. Tout est écrit par le
 | [Appli de bureau](appli) | Les versions, les modules et les fonctions de l'appli | [Appli Stable 1.0.177](appli/stable/versions/2026-12/1.0.177.md) |
 | [Mobile](mobile) | Les versions, les textes et les images d'iOS et d'Android | [Android 359.20](mobile/android/versions/2026-12/359.20.md) |
 | [Jeux](jeux) | Les jeux que Discord reconnaît quand ils sont lancés | [12 jeux ajoutés](jeux/ajouts/2026-12/2026-12-25-0503.md) |
-| [Récaps](recaps) | Le bilan de chaque semaine, de chaque mois et de chaque année |  |
+| [Récaps](recaps) | Le bilan de chaque semaine, de chaque mois et de chaque année | [Du 21 au 27 décembre](recaps/semaines/2026-s52.md) |
 
 Une page par version où quelque chose change. À côté, les textes, les expériences et les routes au complet, en JSON.
 
