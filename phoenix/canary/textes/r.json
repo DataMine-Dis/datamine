@@ -21,6 +21,8 @@
   "READ_MESSAGE_HISTORY": "Read Message History",
   "READ_POST_HISTORY": "Read Post History",
   "RECENT_AVATARS_DELETE_A11Y_ANNOUNCEMENT": "Avatar removed",
+  "RECENT_AVATARS_DELETE_CONFIRMATION_BODY": "Are you sure you want to remove this avatar?",
+  "RECENT_AVATARS_DELETE_CONFIRMATION_TITLE": "Remove Avatar",
   "RECENT_AVATARS_DELETE_ERROR": "Removing the avatar failed. Please try again later.",
   "REDESIGN_CLEAR_INCOMING_REQUESTS_BODY": "This will clear {incomingRequestCount, plural, one {# incoming friend request} other {# incoming friend requests}}. The {incomingRequestCount, plural, one {user} other {# users}} who sent them won't be informed.",
   "REDESIGN_CLEAR_INCOMING_REQUESTS_TITLE": "Are you sure?",

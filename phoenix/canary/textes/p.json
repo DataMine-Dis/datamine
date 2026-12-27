@@ -72,8 +72,6 @@
   "PREMIUM_GROUP_INVITE_EMBED_SENDER_MESSAGE": "You invited {receiverName} to your {premiumGroupProductName}.",
   "PREMIUM_GROUP_INVOICE_LABEL_MONTHLY": "{premiumGroupProductName} Monthly",
   "PREMIUM_GROUP_SELECT_FRIENDS_HEADER": "Invite plan members",
-  "PREMIUM_GROUP_SUBSCRIBE_DISABLED_ERROR_BODY": "You’re currently on a free trial subscription. You’ll need to wait for the trial to end before upgrading your plan.",
-  "PREMIUM_GROUP_SUBSCRIBE_DISABLED_ERROR_HEADER": "Can’t join {premiumGroupProductName}",
   "PREMIUM_GUILD_COOLDOWN_AVAILABLE_COUNTDOWN_DAYS": "Cooldown! Boost cannot be moved for {days, plural, one {# day} other {# days}}.",
   "PREMIUM_GUILD_COOLDOWN_AVAILABLE_COUNTDOWN_HOURS": "Cooldown! Boost cannot be moved for {hours, plural, one {# hour} other {# hours}} and {minutes, plural, one {# minute} other {# minutes}}.",
   "PREMIUM_GUILD_COOLDOWN_AVAILABLE_COUNTDOWN_MINUTES": "Cooldown! Boost cannot be moved for {minutes, plural, one {# minute} other {# minutes}}.",
@@ -221,6 +219,7 @@
   "PROFILE_PRIVACY_TITLE": "Share my full profile with",
   "PROFILE_UPDATES_NOTIFICATIONS": "Profile Updates",
   "PROFILE_UPDATES_NOTIFICATIONS_TITLE": "Friends update their profile",
+  "PROMOTION_CONFIRM_UPGRADE_HEADER": "You have an active subscription!",
   "PROVISIONAL_ACCOUNT": "Provisional Account",
   "PTT_NOT_SUPPORTED_PLAYSTATION": "Push to Talk isn’t supported on PlayStation",
   "PTT_NOT_SUPPORTED_XBOX": "Push to Talk isn’t supported on Xbox"

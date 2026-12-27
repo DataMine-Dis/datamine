@@ -38,6 +38,8 @@
   "TIGGER_PAWTECT_AGE_GROUP": "Age group",
   "TIGGER_PAWTECT_GENERIC_ERROR": "Oops, something went wrong",
   "TIMEOUT_ERROR": "Operation took too long to complete, please try again.",
+  "TIMESTAMP_EDITOR_INSERT_TITLE": "Insert timestamp",
+  "TIMESTAMP_EDITOR_TITLE": "Edit timestamp",
   "TIMESTAMP_HOUR_CYCLE": "Time format",
   "TIMESTAMP_HOUR_CYCLE_AUTO": "Auto",
   "TIMESTAMP_LAST_WEEK": "Last week",

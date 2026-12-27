@@ -176,7 +176,6 @@
   "DESKTOP_NO_VOICE_ENGINE": "No Voice Engine",
   "DESKTOP_NOTIFICATIONS_ENABLE": "Enable Desktop Notifications",
   "DESKTOP_RECIPIENTS_WILL_LAND_IN_CHANNEL_NAME": "Recipients will land in #{channel_name}",
-  "DESKTOP_SETTINGS_PERMISSIONS_DELETE_BODY": "Are you sure you want to delete {name} permissions? This action cannot be undone.",
   "DESKTOP_THREAD_TRACKER_CLOSE_OTHERS_BODY": "Someone else asked for this thread. Close it and leave it anyway?",
   "DESKTOP_THREAD_TRACKER_CLOSE_OTHERS_TITLE": "Not Your Thread",
   "DEVELOPER_APPLICATION_TEST_MODE": "Application Test Mode",
