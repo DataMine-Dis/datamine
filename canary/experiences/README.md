@@ -26,6 +26,7 @@
 | [2026-12-desktop-channel-tabs](2026-12-desktop-channel-tabs.json) |  | Utilisateur | 3 |
 | [2026-12-custom-typing-indicator-desktop](2026-12-custom-typing-indicator-desktop.json) |  | Utilisateur | 3 |
 | [2026-12-contextual-mention-badge-colors](2026-12-contextual-mention-badge-colors.json) |  | Utilisateur | 3 |
+| [2026-12-conjure-connected-apps-panel](2026-12-conjure-connected-apps-panel.json) |  | Utilisateur | 1 |
 | [2026-12-community-account-link-onboarding](2026-12-community-account-link-onboarding.json) |  | Serveur | 2 |
 | [2026-12-clear-fetching-offer-cache](2026-12-clear-fetching-offer-cache.json) |  | Utilisateur | 2 |
 | [2026-12-call-live-reporting-v1](2026-12-call-live-reporting-v1.json) |  | Utilisateur | 2 |
