@@ -1,7 +1,4 @@
 {
-  "OAUTH2_CAN_READ_NOTICE": "This application **can** read your messages but **can not** send messages as you.",
-  "OAUTH2_CAN_READ_SEND_NOTICE": "This application **can** read and send messages as you.",
-  "OAUTH2_CANNOT_READ_SEND_NOTICE": "This application **cannot** read your messages or send messages as you.",
   "OAUTH2_CONNECT_ACCOUNT_LABEL": "Connect Account",
   "OAUTH2_FAKE_SCOPE_1": "Bake a cake",
   "OAUTH2_FAKE_SCOPE_2": "Buy you a nice seafood dinner",

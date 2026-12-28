@@ -119,6 +119,7 @@
   "USER_SETTINGS_EXACT_SEARCH_RESULT_COUNT": "Show exact search result counts",
   "USER_SETTINGS_EXPERIENCE_SECTION": "Experience",
   "USER_SETTINGS_GAMES_AND_APPS_SECTION": "Games & Apps",
+  "USER_SETTINGS_GAMES_INSTALL_LOCATION_REMOVE": "Remove Location",
   "USER_SETTINGS_GAMES_INSTALL_LOCATION_SPACE": "{available} available of {total}",
   "USER_SETTINGS_GAMES_REMOVE_LOCATION_BODY": "Are you sure you want to remove this installation location?",
   "USER_SETTINGS_IGNORED_USERS": "Ignored accounts",
