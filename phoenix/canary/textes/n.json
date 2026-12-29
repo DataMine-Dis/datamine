@@ -77,7 +77,7 @@
   "NSFW_DM_COMMANDS_HEADER_MOBILE_V2": "Enable age-restricted commands",
   "NSFW_DM_COMMANDS_TITLE": "Allow access to age-restricted commands from apps in DMs",
   "NSFW_GUILDS_TOGGLE_HEADER": "Allow access to age-restricted servers on iOS",
-  "NUF_CHANNEL_PROMPT_TOPIC_PLACEHOLDER": "Drawing, climbing, memes, etc.",
+  "NSFW_SERVER_TITLE": "Age-Restricted Server",
   "NUF_CREATE_SERVER_CUSTOMIZE_HEADER": "Customize Your Server",
   "NUF_DESKTOP_TEMPLATES_TITLE": "Create Your First Discord Server",
   "NUM_ATTACHMENTS": "{count, plural, one {# file} other {# files}}",

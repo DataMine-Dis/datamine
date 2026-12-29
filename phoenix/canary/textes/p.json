@@ -129,6 +129,7 @@
   "PREMIUM_NOT_VERIFIED_BODY": "Hey friend! If you want to make purchases, you’ll need to verify your email first.",
   "PREMIUM_PENDING_PLAN_CHANGE_CANCEL_BUTTON": "Cancel Plan Change",
   "PREMIUM_PENDING_PLAN_CHANGE_CANCEL_HEADER": "Cancel Subscription Plan Change",
+  "PREMIUM_PROFILE_CUSTOMIZATION_UPSELL_HEADER": "Wanna upload your own banner?",
   "PREMIUM_RESTORE_SUBSCRIPTION_IOS": "Restore App Store Subscriptions",
   "PREMIUM_RESUME_CONFIRMATION_TITLE": "Welcome back to Nitro",
   "PREMIUM_SETTINGS_ACCOUNT_HOLD_INFO": "Your subscription is **on hold**. Please update your payment info or your subscription will end on {endDate, date, medium}.",
