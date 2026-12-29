@@ -36,6 +36,7 @@
   "2026-12-desktop-channel-tabs": [0,1,2],
   "2026-12-custom-typing-indicator-desktop": [0,1,2],
   "2026-12-contextual-mention-badge-colors": [0,1,2],
+  "2026-12-conjure-connected-apps-panel": [1],
   "2026-12-community-account-link-onboarding": [0,1],
   "2026-12-chat-layout-setting": [1,2,3],
   "2026-12-call-live-reporting-v1": [0,1],

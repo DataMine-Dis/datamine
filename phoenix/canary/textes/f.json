@@ -167,6 +167,8 @@
   "FORM_REQUIRED_ERROR": "This field is required.",
   "FORM_THREAD_AUTO_ARCHIVE_SECTION_LABEL": "Hide After Inactivity",
   "FORM_THREAD_STARTER_MESSAGE_PLACEHOLDER": "Enter a message to start the conversation!",
+  "FORUM_CHANNEL_ONBOARDING_DEFAULT_REACTION_MODAL_DESCRIPTION": "Pick a default emoji that your members will use to react to a post from this channel.",
+  "FORUM_CHANNEL_ONBOARDING_DEFAULT_REACTION_MODAL_TITLE": "Choose a default reaction",
   "FORUM_CHANNEL_ONBOARDING_PERMISSION_MODAL_TITLE": "Who can create a post?",
   "FORUM_CHANNEL_SETTINGS_DEFAULT_LAYOUT": "Default Layout",
   "FORUM_CHANNEL_TAG_FILTERING": "Tag Matching",

@@ -1426,6 +1426,7 @@
   "CONJURE_SUBAGENT_STOPPED": "Stopped {task}",
   "CONJURE_TABLE_EXPAND": "Expand Table",
   "CONJURE_TABLE_MODAL_TITLE": "Table",
+  "CONJURE_TARGET_USER_NAME": "Personal",
   "CONJURE_THINKING_ACTIVE": "Thinking…",
   "CONJURE_THINKING_PROGRESS": "Conjuring…",
   "CONJURE_THOUGHT_FOR_HOURS": "Thought for {hours, plural, one {# hour} other {# hours}} {minutes, plural, one {# minute} other {# minutes}}",
