@@ -613,6 +613,15 @@
     }
   },
   {
+    "name": "NEEDS_INPUT, UNREAD, WORKING",
+    "values": {
+      "NEEDS_INPUT": 0,
+      "UNREAD": 1,
+      "WORKING": 2,
+      "IDLE": 3
+    }
+  },
+  {
     "name": "NETWORK_EMPTY, NETWORK_IDLE, NETWORK_LOADING",
     "values": {
       "NETWORK_EMPTY": 0,
