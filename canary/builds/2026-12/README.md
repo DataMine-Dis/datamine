@@ -2,6 +2,7 @@
 
 | Page | Date | Ce qui change |
 | --- | --- | --- |
+| [Canary 701690](701690.md) | 29 décembre 2026 à 11:00 | 5 textes ajoutés |
 | [Canary 701670](701670.md) | 29 décembre 2026 à 08:22 | 1 texte modifié - 1 énumération ajoutée |
 | [Canary 701645](701645.md) | 29 décembre 2026 à 06:08 | 1 texte ajouté, 1 retiré |
 | [Canary 701641](701641.md) | 29 décembre 2026 à 05:21 | 4 textes ajoutés |
