@@ -1,3 +1,16 @@
 {
-  "YES_TEXT": "Yes"
+  "YES_TEXT": "Yes",
+  "YOU_ARE_GAME_FRIENDS_FROM": "You are Game Friends from $[](applicationName).",
+  "YOU_ARE_GAME_FRIENDS_FROM_2": "You are Game Friends from $[](applicationName) and $[](applicationName2).",
+  "YOUR_EMAIL": "Your Email",
+  "YOUR_NAME": "Your Name",
+  "YOUR_PAYMENT_METHOD_HAS_BEEN_SAVED": "Your payment method has been saved",
+  "YOUR_TOTAL_HAS_BEEN_UPDATED": "Your total has been updated",
+  "YOURE_VIEWING_OLDER_MESSAGES": "You're Viewing Older Messages",
+  "YT_CARD_BENTO_CTA": "Unlock Offer",
+  "YT_HERO_BENTO_TITLE": "Level up your YouTube with Premium",
+  "YT_REWARD_MODAL_CARD_BODY_V2": "Eligible users get {discountPercentage}% off YouTube Premium for {months} months. New to YouTube Premium? Your first month’s on us.",
+  "YT_REWARD_MODAL_CARD_TITLE": "20% Off For 6 Months",
+  "YT_REWARD_MODAL_HEADER_TEXT_V2": "Offers vary by eligibility. Redeem with a single-use code. [Terms apply]({helpCenterUrl}).",
+  "YT_REWARD_MODAL_HEADER_TITLE": "YouTube Premium Reward"
 }
