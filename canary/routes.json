@@ -27,6 +27,7 @@
   {"path":"/age-verification/verify/v2","method":"POST","body":["method","vendor"]},
   {"path":"/agent/cancel-setup-request","method":"POST","query":["id"]},
   {"path":"/agent/cover-screenshot","method":"GET"},
+  {"path":"/agent/cover-state","method":"POST","body":["cleared"]},
   {"path":"/agent/database/restore","method":"POST","body":["environment","timestampMs"]},
   {"path":"/agent/database/restore-points","method":"GET","query":["environment"]},
   {"path":"/agent/database/restore-points","method":"POST"},

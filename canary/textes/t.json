@@ -1468,7 +1468,6 @@
   "lXk2SU": "This role is set as the server's verification role. Deleting it will remove the verification role requirement.",
   "H7coX+": "This role will be removed from this product upon saving your changes. You will not be able to undo this once finalized. To add a new role, save and re-open this product's edit mode.",
   "G0aq7i": "This runtime reported no CPU figures on its tail events, typical in local dev. Deployed workers report real values.",
-  "eQFG7M": "This screenshot shows what you see in your preview. Once you add it, anyone can see it.",
   "/xRF2B": "This Section Could Be Better",
   "HcbnMM": "This section could be better",
   "nDFUWV": "This section has deliberately long copy too, so the card can be checked at narrow widths. A real lab would explain here, in a sentence or two, exactly what changes in Discord when the lab is on, and what goes back to normal when it is off.",
