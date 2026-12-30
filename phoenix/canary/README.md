@@ -6,6 +6,7 @@ La nouvelle appli de bureau, encore en test.
 
 | Page | Date | Ce qui change |
 | --- | --- | --- |
+| [Phoenix Canary 102294](builds/2026-12/102294.md) | 30 décembre 2026 à 21:53 | 1 texte ajouté |
 | [Phoenix Canary 102293](builds/2026-12/102293.md) | 30 décembre 2026 à 19:58 | 1 texte retiré |
 | [Phoenix Canary 102292](builds/2026-12/102292.md) | 30 décembre 2026 à 17:23 | 2 textes retirés |
 | [Phoenix Canary 102291](builds/2026-12/102291.md) | 30 décembre 2026 à 15:21 | 2 textes ajoutés, 1 modifié, 3 retirés |
@@ -32,6 +33,6 @@ Tous les mois : [décembre 2026](builds/2026-12)
 | Fichier | Contenu |
 | --- | --- |
 | [experiences.json](experiences.json) | 481 expériences |
-| [textes](textes) | 16 415 textes, en anglais |
+| [textes](textes) | 16 416 textes, en anglais |
 | [routes.json](routes.json) | 486 routes |
 | [images.json](images.json) | 1 715 images |

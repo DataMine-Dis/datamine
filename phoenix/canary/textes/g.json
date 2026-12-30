@@ -1070,6 +1070,7 @@
   "GUILD_PRODUCT_CARD_HIDDEN_ROLE_SCREEN_READER": "Role:",
   "GUILD_PRODUCT_CARD_PURCHASED": "Purchased",
   "GUILD_PRODUCT_CARD_SEE_FULL_DESCRIPTION": "See full description",
+  "GUILD_PRODUCT_CARD_TYPE_DOWNLOADABLE": "Downloadable",
   "GUILD_PRODUCT_CARD_TYPE_DOWNLOADABLE_AND_ROLE": "Downloadable + Role",
   "GUILD_PRODUCT_CONFIRMATION_MODAL_BODY_ATTACHMENT": "You can download your purchase now or anytime in the product embed card.",
   "GUILD_PRODUCT_CONFIRMATION_MODAL_BODY_INTRO": "Your purchase of $[{productName}](emphasisHook) was successful!",
