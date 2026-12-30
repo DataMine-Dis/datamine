@@ -2,6 +2,8 @@
 
 Ce que Discord ajoute, change ou retire, build par build. Tout est écrit par le bot du serveur [discord.gg/datamine](https://discord.gg/datamine), dès qu'une version sort.
 
+**[dataminer.fr](https://dataminer.fr/)** explique tout en français, avec les expériences filmées dans le vrai Discord.
+
 ## Dernières nouveautés
 
 <p>
