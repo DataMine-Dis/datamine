@@ -15,7 +15,7 @@ Ce que Discord ajoute, change ou retire, build par build. Tout est écrit par le
 
 | Dossier | Contenu | Dernière page |
 | --- | --- | --- |
-| [Canary](canary) | La version de test, mise à jour plusieurs fois par jour | [Canary 701758](canary/builds/2026-12/701758.md) |
+| [Canary](canary) | La version de test, mise à jour plusieurs fois par jour | [Canary 701767](canary/builds/2026-12/701767.md) |
 | [PTB](ptb) | La version bêta, entre Canary et Stable | [PTB 700817](ptb/builds/2026-12/700817.md) |
 | [Stable](stable) | La version que tout le monde utilise | [Stable 700817](stable/builds/2026-12/700817.md) |
 | [Phoenix](phoenix) | La nouvelle appli de bureau, encore en test | [Phoenix Canary 102280](phoenix/canary/builds/2026-12/102280.md) |
