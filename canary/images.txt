@@ -223,7 +223,6 @@ https://canary.discord.com/assets/0ba35734ebd55cee.svg
 https://canary.discord.com/assets/0bc2f3b609d0b51d.svg
 https://canary.discord.com/assets/0bc5c6bc9704e0cc.svg
 https://canary.discord.com/assets/0bc6aa1200c9b6b6.svg
-https://canary.discord.com/assets/0bdd7f26e3f4aaee.svg
 https://canary.discord.com/assets/0be6fddb2793410a.svg
 https://canary.discord.com/assets/0bf3d8979a798140.svg
 https://canary.discord.com/assets/0bf43112d718c599.svg
@@ -260,7 +259,6 @@ https://canary.discord.com/assets/0d96ba3273adbf63.svg
 https://canary.discord.com/assets/0d9f1d82569ca091.svg
 https://canary.discord.com/assets/0da00b0fec31ced4.svg
 https://canary.discord.com/assets/0da1aba282c7ef8f.svg
-https://canary.discord.com/assets/0da80174cfb077d1.svg
 https://canary.discord.com/assets/0db1703425e7631d.svg
 https://canary.discord.com/assets/0db19ec964fc0955.svg
 https://canary.discord.com/assets/0dbebb1dde8de002.svg
@@ -328,7 +326,6 @@ https://canary.discord.com/assets/110e79c79791da76.svg
 https://canary.discord.com/assets/111d5b0a7ff8aaff.svg
 https://canary.discord.com/assets/114c16871750c76a.svg
 https://canary.discord.com/assets/115d34c31a877beb.svg
-https://canary.discord.com/assets/117acaa3d70dbb9b.svg
 https://canary.discord.com/assets/11833fd950290841.svg
 https://canary.discord.com/assets/1193db09539bf991.svg
 https://canary.discord.com/assets/11a283123e03bf2c.svg
@@ -559,7 +556,6 @@ https://canary.discord.com/assets/1d03f12a68d2fe8e.svg
 https://canary.discord.com/assets/1d1b8f27473fc4b8.svg
 https://canary.discord.com/assets/1d1d9fe4e3477e80.svg
 https://canary.discord.com/assets/1d37291dfb15cfc8.svg
-https://canary.discord.com/assets/1d5ba0c176f722a6.svg
 https://canary.discord.com/assets/1d65569abe4bd117.svg
 https://canary.discord.com/assets/1d65c51101bb317a.svg
 https://canary.discord.com/assets/1d66a3e9bc8d7fee.svg
@@ -650,7 +646,6 @@ https://canary.discord.com/assets/2155cd09097917bd.svg
 https://canary.discord.com/assets/2165ccbd5c60b5b3.svg
 https://canary.discord.com/assets/216b229211ac9b86.svg
 https://canary.discord.com/assets/216b71901a4416a8.svg
-https://canary.discord.com/assets/21730c60a9ff2770.svg
 https://canary.discord.com/assets/21780237ddb5a32a.png
 https://canary.discord.com/assets/219b57c92438dc25.svg
 https://canary.discord.com/assets/21b4b3df977ee3e5.svg
@@ -661,7 +656,6 @@ https://canary.discord.com/assets/21f0b23b6bdb34b8.svg
 https://canary.discord.com/assets/21f5a5ed99c27d76.svg
 https://canary.discord.com/assets/22003cce98799326.svg
 https://canary.discord.com/assets/22060f02ea963ef3.svg
-https://canary.discord.com/assets/223526fa2aba438e.svg
 https://canary.discord.com/assets/223ab0cfb67de5d7.svg
 https://canary.discord.com/assets/224b5d4c6dbd257a.svg
 https://canary.discord.com/assets/224f56365db6763e.svg
@@ -880,7 +874,6 @@ https://canary.discord.com/assets/2e11e389ab32c546.svg
 https://canary.discord.com/assets/2e1abc3e2f91faae.svg
 https://canary.discord.com/assets/2e1d374238012cc2.svg
 https://canary.discord.com/assets/2e3269cd12e72f8c.svg
-https://canary.discord.com/assets/2e342380accdf348.svg
 https://canary.discord.com/assets/2e436ad59249a420.svg
 https://canary.discord.com/assets/2e44c929023f5913.svg
 https://canary.discord.com/assets/2e4e1c5f5cde3f15.svg
@@ -1538,7 +1531,6 @@ https://canary.discord.com/assets/535b1441a4166f9f.svg
 https://canary.discord.com/assets/53641d0496c85aec.svg
 https://canary.discord.com/assets/536d2b96eef9832c.svg
 https://canary.discord.com/assets/53728a8572402a56.png
-https://canary.discord.com/assets/5376689c2c66db14.svg
 https://canary.discord.com/assets/5378685c427a8638.svg
 https://canary.discord.com/assets/538c55d6349da6c5.svg
 https://canary.discord.com/assets/53a86861edcd61f9.svg
@@ -1846,7 +1838,6 @@ https://canary.discord.com/assets/6446faea65f88f9b.svg
 https://canary.discord.com/assets/644ad4d4a83a1ffa.svg
 https://canary.discord.com/assets/64625ad8ea879e78.svg
 https://canary.discord.com/assets/646a62b7c6056b78.svg
-https://canary.discord.com/assets/646ee385ee6f2531.svg
 https://canary.discord.com/assets/64a3062175c34dab.svg
 https://canary.discord.com/assets/64a47ba893401c1c.svg
 https://canary.discord.com/assets/64c7816b3a8d3f74.svg
@@ -3697,7 +3688,6 @@ https://canary.discord.com/assets/c92298c1780aebbe.svg
 https://canary.discord.com/assets/c9472479df5fecb0.svg
 https://canary.discord.com/assets/c957b614ecec8594.png
 https://canary.discord.com/assets/c964a32be92b5a8c.svg
-https://canary.discord.com/assets/c992f9ed52d6632b.svg
 https://canary.discord.com/assets/c99e08e853413cf0.svg
 https://canary.discord.com/assets/c9a0d25ac3c5577a.svg
 https://canary.discord.com/assets/c9afbd40301a1840.svg
@@ -3823,7 +3813,6 @@ https://canary.discord.com/assets/d0bee4a25b3cee09.svg
 https://canary.discord.com/assets/d0e59fc58dca4521.svg
 https://canary.discord.com/assets/d0f129a0c1627f7a.png
 https://canary.discord.com/assets/d0f7fa72a2ca6388.png
-https://canary.discord.com/assets/d0fbea9967acbe81.svg
 https://canary.discord.com/assets/d108b9aedb841063.svg
 https://canary.discord.com/assets/d117ed9744852447.svg
 https://canary.discord.com/assets/d1217885d1e8cfd1.svg
@@ -3856,7 +3845,6 @@ https://canary.discord.com/assets/d2c5474df2e3a692.png
 https://canary.discord.com/assets/d2c72b99cad484f3.svg
 https://canary.discord.com/assets/d2de573c80eb944d.svg
 https://canary.discord.com/assets/d2e2beaf4011e17c.svg
-https://canary.discord.com/assets/d2e8eff3436bb13f.svg
 https://canary.discord.com/assets/d2f9c44af5fc9a0d.svg
 https://canary.discord.com/assets/d2fd197aafcca091.svg
 https://canary.discord.com/assets/d341ef291be7c84a.svg
@@ -4258,6 +4246,7 @@ https://canary.discord.com/assets/ea080e8ff72d1a31.svg
 https://canary.discord.com/assets/ea08bfae3e0ab96d.svg
 https://canary.discord.com/assets/ea162bab9a413a12.svg
 https://canary.discord.com/assets/ea1c712fa1f994a5.svg
+https://canary.discord.com/assets/ea493503bf99eb0f.webp
 https://canary.discord.com/assets/ea53cc5b01fad8fd.svg
 https://canary.discord.com/assets/ea6005b0771c9114.svg
 https://canary.discord.com/assets/ea84771ce00bb471.svg

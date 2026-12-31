@@ -2,6 +2,7 @@
 
 | Page | Date | Ce qui change |
 | --- | --- | --- |
+| [Canary 701853](701853.md) | 31 décembre 2026 à 01:39 | 84 textes ajoutés, 4 modifiés, 38 retirés - 1 visuel ajouté, 12 retirés |
 | [Canary 701843](701843.md) | 31 décembre 2026 à 00:35 | 4 textes modifiés |
 | [Canary 701827](701827.md) | 30 décembre 2026 à 21:48 | 11 textes ajoutés, 19 retirés |
 | [Canary 701803](701803.md) | 30 décembre 2026 à 10:30 | 3 textes ajoutés, 1 retiré |
