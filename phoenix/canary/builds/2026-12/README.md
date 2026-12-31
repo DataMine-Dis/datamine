@@ -2,6 +2,7 @@
 
 | Page | Date | Ce qui change |
 | --- | --- | --- |
+| [Phoenix Canary 102309](102309.md) | 31 décembre 2026 à 19:46 | 2 textes retirés |
 | [Phoenix Canary 102308](102308.md) | 31 décembre 2026 à 17:57 | 15 textes ajoutés, 1 modifié, 8 retirés |
 | [Phoenix Canary 102307](102307.md) | 31 décembre 2026 à 16:03 | 10 textes ajoutés, 12 retirés |
 | [Phoenix Canary 102306](102306.md) | 31 décembre 2026 à 13:48 | 5 textes modifiés |

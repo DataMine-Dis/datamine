@@ -848,6 +848,7 @@
   "COLLECTIBLES_COLLECTING": "Collecting",
   "COLLECTIBLES_COLLECTION_SALE_HERO_CTA": "Shop the Sale",
   "COLLECTIBLES_COLLECTION_SALE_HERO_DISCOUNT": "Get {percent, number}% off {collectionName} items!",
+  "COLLECTIBLES_COUNTDOWN_TIMER_A11Y_LABEL": "Time remaining: {days} days, {hours} hours, {minutes} minutes",
   "COLLECTIBLES_CTA_GO_TO_SHOP": "Go to Shop",
   "COLLECTIBLES_DAYS_LEFT": "{days} days left",
   "COLLECTIBLES_DAYS_LEFT_IN_SHOP": "{days} days left in Shop",
