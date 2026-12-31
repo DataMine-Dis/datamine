@@ -115,6 +115,7 @@
   "frameView.enter",
   "frameView.onCursor",
   "frameView.onExit",
+  "frameView.onExitFullscreen",
   "frameView.onFocus",
   "frameView.onLoad",
   "frameView.onMessage",
