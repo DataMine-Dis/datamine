@@ -336,7 +336,6 @@
   "ROLE_EDIT_CONNECTIONS_CONTROLS_REQUIREMENTS": "Requirements",
   "ROLE_EDIT_MEMBERS_MISSING": "Not all members are shown, use Search to find specific members",
   "ROLE_EDIT_MEMBERS_NO_SEARCH_RESULTS": "No members were found. $[Add members to this role.](addMembersHook)",
-  "ROLE_EDIT_TAB_DISPLAY": "Display",
   "ROLE_EDIT_TAB_MANAGE_MEMBERS": "Manage Members",
   "ROLE_EDIT_TAB_MEMBERS_WITH_LIST": "Manage Members ({numMembers})",
   "ROLE_EDIT_TAB_PERMISSIONS": "Permissions",
