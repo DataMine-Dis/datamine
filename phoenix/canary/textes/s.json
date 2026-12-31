@@ -1120,7 +1120,6 @@
   "SWITCH_ACCOUNTS_MANAGE_ACCOUNTS": "Manage Accounts",
   "SWITCH_ACCOUNTS_MENU_ITEM_TITLE": "Switch Accounts",
   "SWITCH_ACCOUNTS_MODAL_SUBHEADER": "Switch accounts, sign in, sign out, go wild.",
-  "SWITCH_ACCOUNTS_REMOVE_ACCOUNT": "Log out",
   "SWITCH_ACCOUNTS_TOAST_LOGIN_ERROR": "Switch failed, sorry :(",
   "SWITCH_ACCOUNTS_TOAST_LOGIN_SUCCESS": "Switched to {username}",
   "SWITCH_SUBSYSTEM": "Change Audio Subsystem",
