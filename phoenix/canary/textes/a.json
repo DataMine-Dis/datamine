@@ -358,6 +358,7 @@
   "APP_CHANNEL_APPLICATION_UNSUPPORTED_SURFACE_NOT_SUPPORTED": "This app doesn’t support App Channels.",
   "APP_CHANNEL_APPLICATION_UNSUPPORTED_UNKNOWN": "This app is not available.",
   "APP_CHANNEL_BACK_TO_APP": "Back to App",
+  "APP_CHANNEL_CANNOT_SWAP_APPLICATION": "To change this channel’s app, you need the {permissions} {count, plural, one {permission} other {permissions}}.",
   "APP_CHANNEL_CLOSE_APP": "Close App",
   "APP_CHANNEL_FRAME_ERROR_TITLE": "Couldn’t load this app",
   "APP_CHANNEL_FRAME_POPPED_OUT": "This app is open in another window.",

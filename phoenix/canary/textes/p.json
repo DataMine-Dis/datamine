@@ -492,7 +492,6 @@
   "PREMIUM_GUILD_INCLUDED": "Included in Boosting",
   "PREMIUM_GUILD_NUM_MONTH_GUILD_SUBSCRIPTIONS": "**{num}** × {num, plural, one {Server Boost} other {Server Boosts}} Monthly",
   "PREMIUM_GUILD_NUM_MONTH_GUILD_SUBSCRIPTIONS_UNFORMATTED": "{num} × {num, plural, one {Server Boost} other {Server Boosts}} Monthly",
-  "PREMIUM_GUILD_NUM_MULTI_MONTHS_GUILD_SUBSCRIPTIONS": "**{num}** × {num, plural, one {Server Boost} other {Server Boosts}} {intervalCount} Month",
   "PREMIUM_GUILD_NUM_YEAR_GUILD_SUBSCRIPTIONS": "**{num}** × {num, plural, one {Server Boost} other {Server Boosts}} Yearly",
   "PREMIUM_GUILD_NUM_YEAR_GUILD_SUBSCRIPTIONS_UNFORMATTED": "{num} × {num, plural, one {Server Boost} other {Server Boosts}} Yearly",
   "PREMIUM_GUILD_PERKS_MODAL_BUTTON_SUBSCRIBE_THIS_SERVER": "Boost This Server",

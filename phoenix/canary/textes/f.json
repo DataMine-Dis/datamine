@@ -234,6 +234,7 @@
   "FAVORITES_GUILD_PRUNE_ARCHIVED_OR_DAYS_OPTION": "{days, plural, one {When archived or after # day without activity} other {When archived or after # days without activity}}",
   "FAVORITES_GUILD_PRUNE_SCOPE": "Remove from",
   "FAVORITES_GUILD_PRUNE_TIMING": "Remove read threads",
+  "FAVORITES_GUILD_PRUNE_TIMING_DESCRIPTION": "Threads with unread messages are never removed.",
   "FAVORITES_GUILD_PRUNE_WHEN_ARCHIVED": "When archived",
   "FAVORITES_GUILD_SETTINGS_TOGGLE_SUBTITLE": "Your Favorites stay saved, even if you toggle this off. [Learn more]({helpCenterLink}).",
   "FAVORITES_GUILD_SETTINGS_TOGGLE_TITLE": "Show Favorites server",
