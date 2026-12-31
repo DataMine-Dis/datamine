@@ -118,7 +118,6 @@
   "EMBEDDED_ACTIVITIES_UNLIMITED_PARTICIPANTS_SHORT": "Unlimited",
   "EMBEDDED_ACTIVITIES_UNLIMITED_PLAYERS": "Unlimited Players",
   "EMBEDDED_ACTIVITIES_USE_ACTIVITY_URL_OVERRIDE": "Use Activity URL Override",
-  "EMBEDDED_ACTIVITIES_USERNAME_AND_OTHERS": "{username} & {count, plural, one {# other} other {# others}}",
   "EMBEDDED_ACTIVITIES_VC_TILE_ENTRY_POINT_TITLE": "Looking for something to do?\nStart a game or video playlist instantly.",
   "EMBEDDED_ACTIVITY_CHANGE_CONFIRM_TITLE": "You sure?",
   "EMBEDDED_ACTIVITY_CURRENT_APPLICATION_CHANNEL_DEFAULT": "its current channel",

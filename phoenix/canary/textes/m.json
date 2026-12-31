@@ -95,6 +95,7 @@
   "MEDIA_VIEWER_CTA_ZOOM_IN": "Zoom In",
   "MEDIA_VIEWER_MODAL_ALT_TEXT": "Media Viewer Modal",
   "MEMBER_ACTION_CHAT": "Send a message",
+  "MEMBER_ACTION_COMPLETE_EMPTY_STATE": "You're all set!",
   "MEMBER_ACTION_COMPLETE_EMPTY_STATE_CTA": "Explore the Server",
   "MEMBER_ACTION_COMPLETE_MODAL_TEXT_WITH_COUNT": "You've explored {count} starter channels, great job!",
   "MEMBER_ACTIONS_NEXT_STEP": "Next: {step}",
