@@ -419,6 +419,7 @@
   "DESKTOP_DEVTOOLS_CLIPS_SEND_TEST_SIGNALS": "Send Test Signals",
   "DESKTOP_DEVTOOLS_CLIPS_SETTINGS": "Clips Settings",
   "DESKTOP_DEVTOOLS_CLIPS_SIGNAL_DISTRIBUTED": "Distributed",
+  "DESKTOP_DEVTOOLS_CLIPS_SIGNAL_MANUAL": "Manual",
   "DESKTOP_DEVTOOLS_CLIPS_STAFF_BYPASS_ACTIVE": "staff bypass active: {value}",
   "DESKTOP_DEVTOOLS_CLIPS_STASH_CONFIRM_BODY": "Every gaming session will be stashed to your Desktop (inside the \\`decider_stash\\` folder) when it ends. This setting is not persistent — it resets to off each time Discord launches.",
   "DESKTOP_DEVTOOLS_CLIPS_STASH_CONFIRM_TITLE": "Stash all gaming sessions?",

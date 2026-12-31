@@ -25,6 +25,7 @@
   "OAUTH2_EXTERNAL_DEEP_LINK_WARNING": "We've beamed the info to your Discord app. You can now either complete authorization in the app or continue here, but either way make sure to keep this tab open! You will be returning to it shortly.",
   "OAUTH2_EXTERNAL_ERROR_CLOSED": "Authorization flow cancelled because your browser window was closed.",
   "OAUTH2_EXTERNAL_ERROR_UNKNOWN": "There was a problem completing your connection. Please return to your browser and try again.",
+  "OAUTH2_EXTERNAL_SUCCESS_DESC": "Return to your browser to finish setting up your connection.",
   "OAUTH2_EXTERNAL_SUCCESS_HEADER": "Connect to **{appName}**",
   "OAUTH2_FAKE_SCOPE_1": "Bake a cake",
   "OAUTH2_FAKE_SCOPE_2": "Buy you a nice seafood dinner",
