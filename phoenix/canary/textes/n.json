@@ -145,7 +145,6 @@
   "NOTICE_CORRUPT_INSTALLATION_HELP_LINK_TEXT": "Help!",
   "NOTICE_DETECTED_OFF_PLATFORM_NO_PREMIUM_PERK_MESSAGE": "Play **{applicationName}**? Get a free *{skuName}*!",
   "NOTICE_DETECTED_OFF_PLATFORM_PREMIUM_PERK_BUTTON": "Redeem Now",
-  "NOTICE_DETECTED_OFF_PLATFORM_PREMIUM_PERK_MESSAGE": "Play **{applicationName}**? Redeem your free *{skuName}* Nitro perk!",
   "NOTICE_DISPATCH_API_ERROR": "Oh no, it looks like the Discord servers are having issues. Please try again in a little bit.",
   "NOTICE_DISPATCH_APPLICATION_LOCK_FAILED": "Discord is already performing an operation on this game. Ensure that no other Discord clients are running.",
   "NOTICE_DISPATCH_ERROR": "Oh no, an error has occurred.",

@@ -103,6 +103,7 @@
   "INSTANT_INVITE_EXPIRATION_MINUTES": "Invite expires in {numMinutes, plural, one {# minute} other {# minutes}}",
   "INSTANT_INVITE_EXPIRED": "The invite is invalid or has expired.",
   "INSTANT_INVITE_EXPIRES": "Expires",
+  "INSTANT_INVITE_GUILD_MEMBERS_TOTAL": "{count, plural, one {# Member} other {# Members}}",
   "INSTANT_INVITE_HIDDEN": "Hidden; Use copy button",
   "INSTANT_INVITE_INVITE_CODE": "Invite Code",
   "INSTANT_INVITE_INVITE_SOURCE": "Invite Source",

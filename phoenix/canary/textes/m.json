@@ -364,6 +364,7 @@
   "MESSAGE_REQUEST_ACCEPT": "Accept DM",
   "MESSAGE_REQUEST_ACCEPT_CONFIRMATION_BODY": "They're not on your friends list. Click 'Confirm' below if you're sure you want to speak to them in a DM.",
   "MESSAGE_REQUEST_ACCEPT_CONFIRMATION_TITLE": "Are you sure you know this person?",
+  "MESSAGE_REQUEST_IGNORE": "Ignore",
   "MESSAGE_REQUEST_REQUEST_ERROR_ALERT_TITLE": "Uh oh! Something went wrong while updating this message request. Please wait a moment and try again.",
   "MESSAGE_REQUEST_TAP_TO_PREVIEW": "Tap to preview",
   "MESSAGE_REQUESTS_CHANNEL_SIDEBAR_HAM_HEADER": "Was this message spam? Let us know and help improve Discord’s spam filtering.",
