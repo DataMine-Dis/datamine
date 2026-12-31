@@ -6,6 +6,7 @@ La version de test, mise à jour plusieurs fois par jour.
 
 | Page | Date | Ce qui change |
 | --- | --- | --- |
+| [Canary 701947](builds/2026-12/701947.md) | 31 décembre 2026 à 10:20 | 1 texte ajouté |
 | [Canary 701942](builds/2026-12/701942.md) | 31 décembre 2026 à 09:23 | 5 textes ajoutés, 5 modifiés, 4 retirés |
 | [Canary 701896](builds/2026-12/701896.md) | 31 décembre 2026 à 04:28 | 1 texte retiré |
 | [Canary 701890](builds/2026-12/701890.md) | 31 décembre 2026 à 03:44 | 64 textes ajoutés - 25 visuels ajoutés, 11 retirés |
@@ -35,7 +36,6 @@ La version de test, mise à jour plusieurs fois par jour.
 | [Canary 701318](builds/2026-12/701318.md) | 25 décembre 2026 à 01:17 | 4 textes ajoutés, 1 retiré |
 | [Canary 701297](builds/2026-12/701297.md) | 24 décembre 2026 à 21:58 | 8 textes ajoutés, 1 modifié, 3 retirés |
 | [Canary 701224](builds/2026-12/701224.md) | 24 décembre 2026 à 05:39 | 2 textes ajoutés, 3 modifiés, 3 retirés |
-| [Canary 701215](builds/2026-12/701215.md) | 24 décembre 2026 à 05:18 | 5 textes modifiés |
 
 Tous les mois : [décembre 2026](builds/2026-12)
 
@@ -44,8 +44,8 @@ Tous les mois : [décembre 2026](builds/2026-12)
 | Fichier | Contenu |
 | --- | --- |
 | [experiences](experiences) | 402 expériences, une par fichier |
-| [textes](textes) | 37 011 textes, en anglais |
+| [textes](textes) | 37 012 textes, en anglais |
 | [routes.json](routes.json) | 988 routes |
 | [enumerations.json](enumerations.json) | 80 énumérations |
 | [images.txt](images.txt) | 4 658 images |
-| [builds.csv](builds.csv) | 2 631 builds vus, même ceux où rien ne change |
+| [builds.csv](builds.csv) | 2 632 builds vus, même ceux où rien ne change |
