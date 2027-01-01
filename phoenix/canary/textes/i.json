@@ -76,6 +76,7 @@
   "INCODE_PROCESSING": "Processing",
   "INCOMING_CALL": "Incoming Call",
   "INCOMING_CALL_ELLIPSIS": "Incoming Call...",
+  "INCOMING_FRIEND_REQUEST_ACCEPTED_SUBLABEL_A11Y": "{name} is now your friend!",
   "INCOMING_VIDEO_CALL_ELLIPSIS": "Incoming Video Call...",
   "INDICATE_RSVP": "Interested",
   "INLINE_ATTACHMENT_MEDIA": "When uploaded directly to Discord",
