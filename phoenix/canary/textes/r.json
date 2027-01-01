@@ -153,6 +153,7 @@
   "REMOVE_GAME_FRIEND": "Remove Game Friend",
   "REMOVE_GAME_FRIEND_CONFIRMATION": "Are you sure you want to remove **{name}** from your Game Friends in **{gameName}**?",
   "REMOVE_GAME_FRIEND_TITLE": "Remove '{name}'",
+  "REMOVE_ICON": "Remove Icon",
   "REMOVE_KEYBIND": "Remove Keybind",
   "REMOVE_MESSAGE_ATTACHMENT": "Remove Message Attachment",
   "REMOVE_REACTION": "Remove Reaction",

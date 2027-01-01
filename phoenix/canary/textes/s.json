@@ -106,6 +106,7 @@
   "SCHEDULE_DURATION_HOURS": "{hours, number} {hours, plural, one {hr} other {hrs}}",
   "SCHEDULE_EVENT": "Create Event",
   "SCHEDULE_EVENT_DESCRIPTION": "Schedule a Stage for a future date.",
+  "SCHEDULED_MESSAGE_ATTACHMENT_COUNT": "{count, plural, one {# attachment} other {# attachments}}",
   "SCHEDULED_MESSAGE_CANCEL": "Cancel scheduled message",
   "SCHEDULED_MESSAGE_CHANNEL_NOT_FOUND": "Scheduled message's channel not found.",
   "SCHEDULED_MESSAGE_EDIT_TIME": "Edit schedule time",

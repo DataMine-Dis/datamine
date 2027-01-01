@@ -15,6 +15,7 @@
   "MANAGE_SPONSORED_CONTENT_ROW_TITLE": "Manage Sponsored Content",
   "MANAGE_SPONSORED_CONTENT_SCREEN_DESCRIPTION": "Discord allows you to control seeing Sponsored Content associated with certain topics. If you hide a topic below, then you will see no Sponsored Content from the topic. Discord’s Ad Policy will control certain content you see regardless of these selections. [Learn more]({helpdeskArticle})",
   "MANAGE_SPONSORED_CONTENT_SCREEN_TITLE": "Manage Sponsored Content",
+  "MANAGE_SPONSORED_CONTENT_TOPICS_SEARCH_PLACEHOLDER": "Search…",
   "MANAGE_THREADS": "Manage Threads",
   "MANAGE_THREADS_AND_FORUM_POSTS": "Manage Threads and Posts",
   "MANAGE_WEBHOOKS": "Manage Webhooks",
