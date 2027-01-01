@@ -113,6 +113,7 @@
   "frameView.create",
   "frameView.destroy",
   "frameView.enter",
+  "frameView.focusOwner",
   "frameView.onCursor",
   "frameView.onExit",
   "frameView.onExitFullscreen",
