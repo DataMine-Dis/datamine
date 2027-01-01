@@ -7,6 +7,7 @@ Ce que Discord ajoute, change ou retire, build par build. Tout est écrit par le
 ## Dernières nouveautés
 
 <p>
+<a href="canary/builds/2027-01/702059-apres-702061.md"><img src="canary/builds/2027-01/images/702059-apres-702061.gif" alt="Canary 702059 (retour arrière)" width="49%"></a>
 <a href="phoenix/canary/builds/2027-01/102335.md"><img src="phoenix/canary/builds/2027-01/images/102335.gif" alt="Phoenix Canary 102335" width="49%"></a>
 <a href="appli/canary/versions/2027-01/1.0.1445-r5.md"><img src="appli/canary/versions/2027-01/images/1.0.1445-r5.gif" alt="Appli Canary 1.0.1445" width="49%"></a>
 <a href="appli/canary/versions/2026-12/1.0.1445-r4.md"><img src="appli/canary/versions/2026-12/images/1.0.1445-r4.gif" alt="Appli Canary 1.0.1445" width="49%"></a>
@@ -16,7 +17,7 @@ Ce que Discord ajoute, change ou retire, build par build. Tout est écrit par le
 
 | Dossier | Contenu | Dernière page |
 | --- | --- | --- |
-| [Canary](canary) | La version de test, mise à jour plusieurs fois par jour | [Canary 702060](canary/builds/2027-01/702060.md) |
+| [Canary](canary) | La version de test, mise à jour plusieurs fois par jour | [Canary 702059 (retour arrière)](canary/builds/2027-01/702059-apres-702061.md) |
 | [PTB](ptb) | La version bêta, entre Canary et Stable | [PTB 700817](ptb/builds/2026-12/700817.md) |
 | [Stable](stable) | La version que tout le monde utilise | [Stable 700817](stable/builds/2026-12/700817.md) |
 | [Phoenix](phoenix) | La nouvelle appli de bureau, encore en test | [Phoenix Canary 102337](phoenix/canary/builds/2027-01/102337.md) |
