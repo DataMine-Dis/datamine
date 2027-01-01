@@ -1713,6 +1713,7 @@
   "faHmO3": "This will remove this attachment from this message permanently.",
   "WH+Gba": "This will remove your guardian connection with this account.",
   "F2lccv": "This will remove {username} as your connected guardian",
+  "M7H3sJ": "This will replace everything in this project with {fileName}. Previous versions stay in History. If you just want Conjure to use what’s inside a .zip or .tar without replacing your app, attach it to a message instead.",
   "26A0Df": "This will replace existing schedules. You can only set one downtime period per day. Saving this will replace the current schedule(s) on:",
   "GzMFnb": "This will send a connection request to your teen, like magic!",
   "J7ZLML": "This will send a connection request to your teen, like magic.",
