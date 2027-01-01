@@ -52,7 +52,6 @@
   {"path":"/channels/{id}/application-command-index"},
   {"path":"/channels/{id}/attachments"},
   {"path":"/channels/{id}/blocked-user-warning-dismissal"},
-  {"path":"/channels/{id}/boosts"},
   {"path":"/channels/{id}/call"},
   {"path":"/channels/{id}/call/ring"},
   {"path":"/channels/{id}/call/stop-ringing"},

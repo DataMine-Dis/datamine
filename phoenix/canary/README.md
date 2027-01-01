@@ -6,6 +6,7 @@ La nouvelle appli de bureau, encore en test.
 
 | Page | Date | Ce qui change |
 | --- | --- | --- |
+| [Phoenix Canary 102335](builds/2027-01/102335.md) | 1er janvier 2027 à 03:22 | 1 route retirée |
 | [Phoenix Canary 102318](builds/2027-01/102318.md) | 1er janvier 2027 à 01:13 | 9 textes ajoutés, 4 retirés - 1 image ajoutée |
 | [Phoenix Canary 102310](builds/2026-12/102310.md) | 31 décembre 2026 à 21:40 | 1 texte ajouté |
 | [Phoenix Canary 102309](builds/2026-12/102309.md) | 31 décembre 2026 à 19:46 | 2 textes retirés |
@@ -35,7 +36,6 @@ La nouvelle appli de bureau, encore en test.
 | [Phoenix Canary 102200](builds/2026-12/102200.md) | 24 décembre 2026 à 08:47 | 11 textes ajoutés, 5 modifiés, 41 retirés |
 | [Phoenix Canary 102198](builds/2026-12/102198.md) | 24 décembre 2026 à 06:11 | 2 expériences ajoutées - 10 textes ajoutés, 3 modifiés - 1 image ajoutée |
 | [Phoenix Canary 102196](builds/2026-12/102196.md) | 24 décembre 2026 à 02:42 | 1 expérience ajoutée - 2 textes ajoutés, 1 retiré |
-| [Phoenix Canary 102191](builds/2026-12/102191.md) | 23 décembre 2026 à 23:03 | 1 expérience ajoutée, 4 retirées - 26 textes ajoutés, 2 modifiés, 1 retiré - 1 image ajoutée, 1 retirée |
 
 Tous les mois : [janvier 2027](builds/2027-01), [décembre 2026](builds/2026-12)
 
@@ -45,5 +45,5 @@ Tous les mois : [janvier 2027](builds/2027-01), [décembre 2026](builds/2026-12)
 | --- | --- |
 | [experiences.json](experiences.json) | 481 expériences |
 | [textes](textes) | 16 425 textes, en anglais |
-| [routes.json](routes.json) | 486 routes |
+| [routes.json](routes.json) | 485 routes |
 | [images.json](images.json) | 1 716 images |
