@@ -400,7 +400,6 @@
   "MESSAGES_SEND_SEPARATELY": "Send ({count, number})",
   "MESSAGING_PERMISSIONS": "Messaging Permissions",
   "META_HORIZON": "Meta Horizon",
-  "META_QUEST": "PLAYSTATION",
   "METHOD_NO_LONGER_AVAILABLE": "This method is no longer available.",
   "METHODS_LOAD_ERROR": "Something went wrong loading verification methods. Please try again.",
   "MFA_SMS_AUTH": "SMS Backup Authentication",
