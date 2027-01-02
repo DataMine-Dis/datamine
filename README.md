@@ -19,7 +19,7 @@ Ce que Discord ajoute, change ou retire, build par build. Tout est écrit par le
 | [Canary](canary) | La version de test, mise à jour plusieurs fois par jour | [Canary 702182](canary/builds/2027-01/702182.md) |
 | [PTB](ptb) | La version bêta, entre Canary et Stable | [PTB 700817](ptb/builds/2026-12/700817.md) |
 | [Stable](stable) | La version que tout le monde utilise | [Stable 700817](stable/builds/2026-12/700817.md) |
-| [Phoenix](phoenix) | La nouvelle appli de bureau, encore en test | [Phoenix Canary 102363](phoenix/canary/builds/2027-01/102363.md) |
+| [Phoenix](phoenix) | La nouvelle appli de bureau, encore en test | [Phoenix Canary 102364](phoenix/canary/builds/2027-01/102364.md) |
 | [Appli de bureau](appli) | Les versions, les modules et les fonctions de l'appli | [Appli Canary 1.0.1445](appli/canary/versions/2027-01/1.0.1445-r5.md) |
 | [Mobile](mobile) | Les versions, les textes et les images d'iOS et d'Android | [Android 359.20](mobile/android/versions/2026-12/359.20.md) |
 | [Jeux](jeux) | Les jeux que Discord reconnaît quand ils sont lancés | [10 jeux ajoutés](jeux/ajouts/2027-01/2027-01-02-0503.md) |

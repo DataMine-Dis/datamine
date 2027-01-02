@@ -488,6 +488,7 @@
   "APPLICATION_CONTEXT_MENU_APPLICATION_ID": "Application ID",
   "APPLICATION_CONTEXT_MENU_BRANCH_ID": "Branch ID",
   "APPLICATION_CONTEXT_MENU_LAUNCH_OPTIONS": "Show Launch Options",
+  "APPLICATION_CONTEXT_MENU_SHOW": "Show Game in Library",
   "APPLICATION_EMBED_AGE_RESTRICTED_BLOCKED_CHANNEL": "This app contains age-restricted content and will not be displayed in spaces that aren't marked as age-restricted.",
   "APPLICATION_EMBED_AGE_RESTRICTED_BLOCKED_UNDERAGE": "This app contains age-restricted content and will not be displayed.",
   "APPLICATION_GUILD_SELECTOR_CHOOSE_A_SERVER": "Choose a server for this subscription. Only apps added to servers may be upgraded.",
