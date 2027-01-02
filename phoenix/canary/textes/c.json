@@ -1832,6 +1832,7 @@
   "CONJURE_INSTALL_SCOPE_LABEL": "Who is this for?",
   "CONJURE_INTRO_POPOVER_TAGLINE": "Customize your Discord",
   "CONJURE_INVITE_ALLOW_COLLABORATORS": "Allow collaborators",
+  "CONJURE_INVITE_COLLABORATOR_LIST": "Collaborators",
   "CONJURE_INVITE_DESCRIPTION": "Work on this project with people in your server.",
   "CONJURE_INVITE_OWNER_NAME": "{name} (You)",
   "CONJURE_INVITE_ROLE_SEARCH": "Add a role",
