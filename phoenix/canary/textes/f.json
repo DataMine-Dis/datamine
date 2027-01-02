@@ -471,7 +471,6 @@
   "FORM_LABEL_MUTE_SERVER_DESCRIPTION": "Muting a server prevents unread indicators and notifications from appearing unless you are mentioned.",
   "FORM_LABEL_NEW_PASSWORD": "New Password",
   "FORM_LABEL_NEWS_CHANNEL": "Announcement Channel",
-  "FORM_LABEL_NOTHING": "Nothing",
   "FORM_LABEL_NSFW_CHANNEL": "Age-Restricted Channel",
   "FORM_LABEL_NSFW_SERVER": "Age-Restricted Server",
   "FORM_LABEL_ONLY_MENTIONS_PLAIN": "Only @mentions",

@@ -221,7 +221,6 @@
   "USER_PROFILE_EDITING_NITRO_FIELDS_NOTICE": "Fields marked $[nitroIcon](nitroIconHook) are exclusive to Nitro.",
   "USER_PROFILE_EDITING_NO_SERVER_TAG": "No Server Tag",
   "USER_PROFILE_EDITING_NO_SERVER_TAGS_AVAILABLE": "You don't have any Server Tags to choose from.",
-  "USER_PROFILE_EDITING_NOT_SET_A11Y": "Not set",
   "USER_PROFILE_EDITING_NOT_SET_PER_SERVER_A11Y": "Defaulting to your main profile, {value}",
   "USER_PROFILE_EDITING_NOTICE_DISMISS_BUTTON_LABEL": "Dismiss notice",
   "USER_PROFILE_EDITING_PANEL_ANIMATED_AVATAR": "Animated Avatar",

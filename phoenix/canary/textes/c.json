@@ -24,7 +24,6 @@
   "CALL_TILE_A11Y_LABEL_USER": "Call tile, {username}",
   "CALL_TILE_POPOUT_STREAM": "Pop Out Stream",
   "CALL_TILE_POPOUT_USER": "Pop Out User",
-  "CALL_TILE_POPOUT_VIDEO": "Pop Out Video",
   "CALL_TRANSFER_CONNECTED_ON": "Connected on {deviceName}",
   "CALL_TRANSFER_DEVICE_ANDROID_TABLET": "Android Phone",
   "CALL_TRANSFER_DEVICE_LAPTOP": "Linux Laptop",
