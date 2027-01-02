@@ -6,6 +6,7 @@ Les jeux que Discord reconnaît quand ils sont lancés.
 
 | Page | Date | Ce qui change |
 | --- | --- | --- |
+| [10 jeux ajoutés](ajouts/2027-01/2027-01-02-0503.md) | 2 janvier 2027 à 05:03 | 9 sur Steam |
 | [Mystery Avatar Tiles](ajouts/2027-01/2027-01-01-0502.md) | 1er janvier 2027 à 05:02 | Ajouté à la liste des jeux de Discord |
 | [41 jeux ajoutés](ajouts/2026-12/2026-12-31-0506.md) | 31 décembre 2026 à 05:06 | 28 sur Steam, 2 sur Xbox |
 | [42 jeux ajoutés](ajouts/2026-12/2026-12-30-0507.md) | 30 décembre 2026 à 05:07 | 39 sur Steam, 3 sur Xbox, 1 sur Epic Games |
@@ -19,4 +20,4 @@ Tous les mois : [janvier 2027](ajouts/2027-01), [décembre 2026](ajouts/2026-12)
 
 | Fichier | Contenu |
 | --- | --- |
-| [liste](liste) | 25 457 jeux |
+| [liste](liste) | 25 467 jeux |
